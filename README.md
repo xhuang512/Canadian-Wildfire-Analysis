@@ -1,7 +1,7 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/B-RmQUtj)
 # Group TheVizzionaries - {Short Title of your project}
 
-- Your title can change over time.
+- Your title can change over time. 
 
 ## Describe your dataset in about 150-200 words
 
@@ -9,7 +9,23 @@
 
 ## Describe your topic/interest in about 150-200 words
 
-{Add a description of what you're interested in exploring here}
+*Geospacial Data*
+   - Popularity of pick up location/drop off locations (hot spots for taxis?)
+   - What locations have the most surcharge?
+
+*Temporal Data*
+   - What months are most popular? Does geospacial data change by month?
+
+*Wallet Share Data* 
+   - Are extra miscellaneous surchages affected by passenger count? What about trip distance?
+   - Does passenger count and/or toll amount affect fare amount?
+
+*Satisfaction/Quality* 
+   - Time taken/distance (km)
+   - Does this ^ vary during the time of day, and is this positively related to toll amount
+      - Low time taken/distance (km) and low toll amount we'd categorize as higher satisfaction/    quality
+      - Does this have any connection to wallet share data?
+
 
 ## Team Members
 
