@@ -5,11 +5,19 @@
 
 ## Describe your dataset in about 150-200 words
 
+The data shows the information about the trips made by green taxi in New York City in the year 2023.
+
+| variable | meaning | Attribute type | cardinality
 {Add a description of your dataset here, including the source}
 
 ## Describe your topic/interest in about 150-200 words
 
 {Add a description of what you're interested in exploring here}
+
+Geospatial data
+Temporal Data
+Fare Data
+Surcharge, tip, tax data
 
 ## Team Members
 
