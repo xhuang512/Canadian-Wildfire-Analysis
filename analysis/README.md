@@ -1,6 +1,6 @@
 # Analysis Files
 
-- `ColdHarbour/analysis1.ipynb` : Teammate 1 should have Jupyter Notebook work stored here. Remember to change the header in this file to your names or an alias. Feel free to change the name of the folder but don't change the name of this file.
+- `ColdHarbour/analysis1.ipynb` : Blake Taylor
 - `Lucknow/analysis2.ipynb` : Daphne
 - `Huang/analysis3.ipynb` : Xinghao Huang
 - `Wellington/analysis4.ipynb` : Chriscenci Susanto
