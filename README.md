@@ -8,7 +8,23 @@
 
 ## Describe your topic/interest in about 150-200 words
 
-{Add a description of what you're interested in exploring here}
+*Geospacial Data*
+   - Popularity of pick up location/drop off locations (hot spots for taxis?)
+   - What locations have the most surcharge?
+
+*Temporal Data*
+   - What months are most popular? Does geospacial data change by month?
+
+*Wallet Share Data* 
+   - Are extra miscellaneous surchages affected by passenger count? What about trip distance?
+   - Does passenger count and/or toll amount affect fare amount?
+
+*Satisfaction/Quality* 
+   - Time taken/distance (km)
+   - Does this ^ vary during the time of day, and is this positively related to toll amount
+      - Low time taken/distance (km) and low toll amount we'd categorize as higher satisfaction/    quality
+      - Does this have any connection to wallet share data?
+
 
 
 ## Team Members
