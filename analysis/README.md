@@ -1,7 +1,7 @@
 # Analysis Files
 
 - `ColdHarbour/analysis1.ipynb` : Blake Taylor
-- `Lucknow/analysis2.ipynb` : Daphne
+- `Lucknow/analysis2.ipynb` : Daphne Tian
 - `Huang/analysis3.ipynb` : Xinghao Huang
 - `Wellington/analysis4.ipynb` : Chriscenci Susanto
 - `/ungraded/` : Anything you don't want to be marked or looked at can be placed in this folder.   
