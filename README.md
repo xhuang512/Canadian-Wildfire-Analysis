@@ -3,12 +3,14 @@
 
 
 ## Describe your dataset in about 150-200 words
+The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The dataset contains information pertaining to forest fires from 1930-2023, for the purposes of our analysis we are focusing on years 2000-2023.
 
+The CNFDB is maintained through a collaborative effort involving all Canadian fire management agencies, with data compilation coordinated at the national level (accessible through https://cwfis.cfs.nrcan.gc.ca). Fire data is collected by individual provincial, territorial, and Parks Canada agencies, including field personnel, fire crews, pilots, and photo interpreters document fire locations and perimeters during and after fire events. This raw data is then processed by digitizers and analysts before being standardized and integrated into the national database. The database serves multiple critical purposes including national-scale mapping, statistical and spatial analysis, and research on natural disturbance patterns in Canadian forests. The compilation was partially funded by several Canadian government programs focused on energy, climate change, and environmental research (ENFOR, Program on Energy Research and Development, Climate Change Action Fund, and Action Plan 2000), reflecting its importance for understanding fire patterns in relation to broader environmental and resource management concerns.
 
 
 ## Describe your topic/interest in about 150-200 words
 
-{Add a description of what you're interested in exploring here}
+
 
 
 ## Team Members
@@ -16,7 +18,8 @@
 - Blake Taylor: background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).
 - Xinghao Huang: background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.
 - Daphne Tian: background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.
-- Chriscenci Susanto: 
+- Chriscenci Susanto:  background in Statistics and Data Science. Particularly interested in temporal and geographic patterns of wildfire distribution across Canadian Provinces/Territories.
+
 
 
 ## Images
