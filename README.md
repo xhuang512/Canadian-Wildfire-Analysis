@@ -1,6 +1,8 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/B-RmQUtj)
-# Group TheVizzionaries
+# Group TheVizzionaries - Reborn
 
+## Important Note
+After submitting PM2, our original GitHub Classroom repository was accidentally deleted, which unfortunately affected the grading of PM2 since our submitted work could not be accessed. After consulting with the teaching team, we were instructed to create a new repository and continue the project from there. Fortunately, a local backup preserved most of our latest work. It took some time to figure out the new setup, but we were able to restore the project and continue moving forward.
 
 ## Describe your dataset in about 150-200 words
 The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The dataset contains information pertaining to forest fires from 1930-2023, for the purposes of our analysis we are focusing on years 2000-2023.
