@@ -294,20 +294,78 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Find Anomalies (Spatial-Temporal): Which provinces show unusually high or unusually low fire activity in certain years?
     - Identify Outliers (Cause Frequency): Are there provinces where a single fire cause overwhelmingly dominates compared to others?
     - Cluster (Spatial Patterns): Do clusters of high fire activity appear in certain geographic regions during specific years?
-- Suitability: This view is well-suited for the intended analytic tasks because
+
+#### The Actual Visualization
+![Dashboard 1 Demo](../images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard1XH.gif?v=2)
+
+*Note: The gif is 46 seconds in total*
+
+#### View Description
+- This view consists of two coordinated visualizations arranged in a left–right layout:
+- Chart 1 – Geographic Map (Left):
+    - Mark: Filled geographic shapes (provinces) + point marks (fire events)
+    - Channels Exploited:
+        - Position (X, Y): Latitude & longitude - quantitative spatial encoding that accurately places fire events geographically.
+        - Color (Province fill): Selection state (full highlight for selected province; muted gray for others).
+        - Color (Fire points): Fire cause (nominal).
+        - Opacity: Used to fade points outside the selected province or year – effective for focus + context.
+        - Tooltip (point): Display summary information about year, month, cause, fire size, and agency/province.
+- Chart 2 - Fire Cause Frequency Bar Chart (Right):
+    - Mark: Bar
+    - Channels Exploited:
+        - Position (X): Fire cause (nominal).
+        - Position (Y): Frequency of fire cause (quantitative).
+        - Color: Fire cause (nominal).
+        - Tooltip: Display summary ifnormation about cause, frequency, and average fire size.
+- Suitability: These choices are well-suited for the intended analytic tasks because:
     - Geographic map captures spatial fire patterns, enabling clear comparison of where events occur across provinces.
     - Point marks encode individual fire events, providing precise geographic placement of each record on the map.
     - The bar chart effectively summarizes cause distributions, allowing comparison of how fire frequency varies between different fire causes.
     - Connection between map and bar chart reinforce cross-view relationships, helping users connect spatial patterns with cause distributions.
+    - Opacity adjustments reduce clutter while highlighting relevant marks, ensuring that selected regions and causes remain visually dominant.
+    - Tooltips provide additional information, enabling detailed inspection of individual fire events or cause summaries without cluttering the visualization.
+ 
+#### Interaction and Characteristics
+- Province Selection (Click):
+    - Type: Point selection on categorical geographic units (province polygons).
+    - Scope: Affects both the geographic fire-event map and the fire-cause summary bar chart.
+    - Feedback:
+        - Selected provinces highlight in yellow/gold and others become muted gray.
+        - Only fire events from the selected province(s) remain fully visible.
+        - The bar chart updates to show cause distribution within the selected province(s).
+    - Enables:
+        - Linking spatial patterns with cause patterns through coordinated filtering.
+        - Intuitive geographic drill-down, letting users focus on a single region without losing the broader spatial 
+- Year Slider (Global Temporal Control):
+    - Type: Numeric/temporal parameter bound to a slider.
+    - Scope: Filters both map points and bar-chart counts.
+    - Feedback:
+        - Fire points on the map update instantly to reflect the chosen year.
+        - The bar chart redisplays cause frequency for that year.
+    - Enables:
+        - Year-by-year exploration of spatial + causal patterns.
+- Show All Years Checkbox (Global Override):
+    - Type: Boolean parameter with checkbox binding.
+    - Scope: Overrides temporal filtering for all charts.
+    - Feedback:
+        - When checked, all years are shown simultaneously.
+        - When unchecked, charts revert to year-specific filtering.
+    - Enables:
+        - Quick comparison between overall patterns and specific-year patterns.
 
-#### The Actual Visualization
-![Dashboard 1 Demo](../images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard1XH.gif)
-
-*Note: The gif is 56 seconds in total*
-
-#### View Description
-
-
+#### Critique of View
+- Strengths:
+    - The geographic map accurately places fire events using latitude–longitude, supporting intuitive regional comparison and clear spatial reasoning.
+    - Opacity and province-fill highlighting provide strong visual feedback, making it easy for users to see which region is selected and how the data updates.
+    - Fire-cause colors remain fixed across all filters, reducing cognitive load and ensuring consistent interpretation even when categories are absent in a selection.
+    - The bar chart effectively aggregates fire-cause frequencies, turning many event-level points into a clear categorical summary for the chosen province and year.
+    - Coordinated updates between the map and bar chart reinforce cross-view relationships, helping users connect geographic patterns with cause distributions.
+- Weaknesses:
+    - High-density regions (e.g., BC, AB) suffer from point overlap, making it harder to perceive local hotspots or clusters of events.
+    - Non-selected provinces fade strongly, which may be confused with missing data instead of intentional de-emphasis.
+    - Interaction is one-directional, where province clicks update the bar chart, but clicking a cause in the bar chart does not highlight corresponding map points.
+    - Year selection only allows one year at a time, limiting exploration of multi-year or decade-level trends.
+    - The visualization uses a 20,000-record sample from a ~500,000-record dataset, and the sample may not be fully representative, especially for small provinces or rare fire causes.
 ## Team Member 3
 
 ## Team Member 4
