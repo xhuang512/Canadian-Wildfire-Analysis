@@ -112,7 +112,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Immediate Feedback: Visual responses occur instantaneously
     - Cascading Filters: Multiple filters can be active simultaneously (decade AND brush AND month)
 
-![Dashboard1 Demo](Dashboard1BT.gif)
+![Dashboard 1 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard1BT.gif)
 
 *Note: The gif is 53 seconds in total*
 
@@ -224,7 +224,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Multiple Selection Support: Heatmap allows shift+click for multi-cell selection
     - Coordinated Views: All three charts respond to shared filters
 
-![Dashboard2 Demo](Dashboard2BT.gif)
+![Dashboard 2 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard2New-BT.gif)
 
 *Note: The gif is 56 seconds in total*
 
