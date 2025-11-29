@@ -1,20 +1,28 @@
 # Project Milestone 3 - The Vizzionaries Report
 
-**Important Note**
+## Important Note
 - After the submission of our PM2, our repository was accidentally wiped from the Github Classroom. As a result, we were not able to receive detailed feedback until around a week later (as it took the TA's some time to grade ours). We were able to get feedback from Dr. K (thank you for staying late during Lab), but this posed some challenges when making improvements for PM3. We have incorporated the feedback she mentioned to us, but were unable to get the full detailed breakdown rubric in time for us to implement some of these changes.
 - Additionally, since our repository was deleted, we have been manually making edits to this file as opposed to making pull requests from the Github repository. We are awaiting a response in regards to our repository and will try to make the necessary changes by the due date.
+- (UPDATE ON Nov,28) After consulting with the teaching team, we were instructed to create a new repository and continue the project from there. Fortunately, a local backup preserved most of our latest work. It took some time to figure out the new setup, but we were able to restore the project and continue moving forward.
 
-### Members:
+## Members:
 - Blake Taylor 51738490
 - Daphne Tian 78295474
 - Chriscenci Susanto 17538422
 - Xinghao Huang 81848509
 
 
-### Overview (<500 words) Audience, Dataset, General takeaways
-...
-...
-...
+## Overview (<500 words) Audience, Dataset, General takeaways
+
+
+### Dataset Description
+The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset with observations between 1940 and 2023.
+
+### Intended Audience
+Our intended audience is the general Canadian public. These are people who are curious about wildfires in their country or even concerned citizens wanting to understand fire patterns in their region. We expect this project will help Canadians visualize and understand where and when major wildfires have occurred across the country, turning complex national fire data into meaningful and interpretable plots. By presenting this information in an engaging, interactive format, we aim to increase public awareness of Canada’s fire history and patterns. This understanding is particularly relevant given increased public attention to wildfire seasons and their impact on communities, air quality, and ecosystems.
+
+### General Takaways
+(TO BE CONTINUED)
 
 | **Attribute Name** | **Attribute Type** | **Data Semantics** | **Cardinality** |
 |--------------------|--------------------|--------------------|-----------------|
@@ -37,12 +45,13 @@
 | **REP_DATE** | Temporal | Date fire was reported (if applicable) | 18,212 unique values |
 | **OUT_DATE** | Temporal | Date fire was declared out | 12,393 unique values |
 | **ATTK_DATE** | Temporal | Date fire suppression began | 60 unique values |
+<br>
 
-### Blake Taylor - Temporal and Size Analysis of Canadian Wildfire's
+## Blake Taylor - Temporal and Size Analysis of Canadian Wildfire's
 
-#### View 1: Canadian Wildfire Frequency and Geographic Distribution Explorer (1950-2023)
+### View 1: Canadian Wildfire Frequency and Geographic Distribution Explorer (1950-2023)
 
-##### Questions and Low-Level Tasks
+#### Questions and Low-Level Tasks
 - Analytic Question 1: "How have wildfire frequency and spatial distribution patterns evolved across Canada over the past seven decades?"
 - Tasks:
     - Characterize Distribution (Temporal): How does fire frequency distribute across years from 1950 to 2023?
@@ -56,8 +65,13 @@
 
 The line chart effectively shows temporal trends and anomalies over 70+ years. The bar chart reveals seasonal patterns and supports comparison across months. The map of Canada enables spatial pattern recognition. Coordinated filtering across all three views supports complex multi-attribute exploration. Interactive selections allow users to drill down from overview to specific subsets of the data.
 
+#### The Actual Visualization
+![Dashboard 1 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard1BT.gif)
 
-##### View Description
+*Note: The gif is 53 seconds in total*
+
+
+#### View Description
 - The dashboard consists of three coordinated visualizations arranged in a left panel (stacked vertically) and right panel layout.
 - Chart 1 - Line Chart (Top Left):
     - Mark: Line with point marks
@@ -84,7 +98,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
 
 
 
-##### Interaction and Characteristics
+#### Interaction and Characteristics
 - Decade Filter (Dropdown Selection):
     - Type: Point selection with dropdown binding
     - Scope: Global - affects all three views
@@ -112,16 +126,12 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Immediate Feedback: Visual responses occur instantaneously
     - Cascading Filters: Multiple filters can be active simultaneously (decade AND brush AND month)
 
-![Dashboard 1 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard1BT.gif)
-
-*Note: The gif is 53 seconds in total*
-
-##### Important Note for Dashboard 1
+#### Important Note for Dashboard 1
 - AI models were used to assist in debugging some parts of the plots. Primarily with the map of Canada, as the method for getting the map following the Altair documentation was not working properly (and very low resolution).
 - Additionally, assistance was used to implement some of the bi-directional interactivity (bar chart and line graph)
 - The far North of Canada was cut off due to there not being any points from that region. Cutting it off allows us to zoom closer into the central provinces/territories where fires are most prominent. 
 
-##### Critique of Dashboard 1
+#### Critique of Dashboard 1
 - Strengths:
     1. Effective Multi-Scale Exploration: Supports analysis from decade-level down to specific month-year combinations
     2. Strong Spatial Context: Canadian map with province boundaries significantly improve geographic interpretation
@@ -139,9 +149,9 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
 - Accessibility Issues:
     1. Our colour scheme of oranges and blue may be challenging for colour-blind users. Perhaps we can add an option to change colours for different colour blind types.
 
-#### View 2: Wildfire Size Distribution and Lifecycle Timing Analysis
+### View 2: Wildfire Size Distribution and Lifecycle Timing Analysis
 
-##### Questions and Low-Level Tasks
+#### Questions and Low-Level Tasks
 - Analytic Question 2: "What is the relationship between fire size, seasonal timing, and fire duration patterns?"
 - Tasks:
     - Characterize Distribution (Fire Size): How do fire sizes distribute across months? (mean vs median via boxplot statistics)
@@ -158,8 +168,14 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Overlaid area chart directly compares two temporal distributions
     - Heatmap excels at revealing year-month clusters and anomalies
     - Log scale handles extreme fire size range (5+ orders of magnitude)
+ 
+#### The Actual Visualization
+![Dashboard 2 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard2New-BT.gif)
 
-##### View 2 Description
+*Note: The gif is 56 seconds in total*
+
+
+#### View 2 Description
 - The dashboard consists of three coordinated visualizations in a 2x1 grid layout (two charts on top, heatmap spanning bottom).
 - Chart 1 - Fire Size Distribution (Top Left):
     - Toggle between two views:
@@ -197,7 +213,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
         - Color: Sequential orange scheme - fire count (quantitative)
         - Opacity: Bimodal - full (1.0) for selected cells, very low (0.15) for non-selected
 
-##### Interaction and Characteristics
+#### Interaction and Characteristics
 - Interaction Techniques:
     - Strip Plot View Toggle (Checkbox):
         - Type: Parameter-based view switching
@@ -224,16 +240,12 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Multiple Selection Support: Heatmap allows shift+click for multi-cell selection
     - Coordinated Views: All three charts respond to shared filters
 
-![Dashboard 2 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard2New-BT.gif)
-
-*Note: The gif is 56 seconds in total*
-
-##### Important Note for Dashboard 2
+#### Important Note for Dashboard 2
 - AI models were used to assist in debugging some parts of the plots. In particular, assistance was used to create the strip plot (incorporating jitter) and axis debugging for the bar + strip plot. 
 - After filtering for valid fire sizes (SIZE_HA) the total fire count went from 19835 rows to 18075. This means that 1760 fires were excluded from this analysis.
 - Some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the "Reported vs. Out" area chart. While it may seem like a lot of fires haven't been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.
 
-##### Critique of View
+#### Critique of View
 - Strengths:
     - Useful Toggle Design: The boxplot/strip plot toggle supports both statistical overview and detailed inspection within the box.
     - Log Scale Handling: Appropriate use of log scale that handles large outliers of fire size within a clear view.
@@ -264,13 +276,41 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
         - Suggestion: Increase size of heatmap (which may require a larger screen) or add year range slider.
 - Accessibility Limitations:
     - Orange sequential scheme may be problematic for colorblind users
-    - Log scale may be barrier for general audience
+    - Log scale may be barrier for general audience <br>
 
-### Team Member 2
+## Xinghao Huang - Understanding Fire Severity Across Canada
 
-### Team Member 3
+### View 1: Wildfire Event Frequency Over Time by Fire Cause
 
-### Team Member 4
+#### Questions and Low-Level Tasks
+
+- Analytic Question 1 "How do wildfire sizes vary across regions and causes, and how do these patterns change over time"
+- Tasks:
+    - Characterize Distribution (Fire Event Frequency): How are wildfire events distributed geographically across Canada?
+    - Compare (Regional Differences): How does fire activity differ between provinces? 
+    - Characterize (Cause Composition): What is the breakdown of fire causes within a selected province? 
+    - Compare (Regional Fire Cause Contrast): How does the proportion of different fire causes differ within a province? 
+    - Filter (Temporal Exploration): How does the spatial distribution of fire events change over time?
+    - Find Anomalies (Spatial-Temporal): Which provinces show unusually high or unusually low fire activity in certain years?
+    - Identify Outliers (Cause Frequency): Are there provinces where a single fire cause overwhelmingly dominates compared to others?
+    - Cluster (Spatial Patterns): Do clusters of high fire activity appear in certain geographic regions during specific years?
+- Suitability: This view is well-suited for the intended analytic tasks because
+    - Geographic map captures spatial fire patterns, enabling clear comparison of where events occur across provinces.
+    - Point marks encode individual fire events, providing precise geographic placement of each record on the map.
+    - The bar chart effectively summarizes cause distributions, allowing comparison of how fire frequency varies between different fire causes.
+    - Connection between map and bar chart reinforce cross-view relationships, helping users connect spatial patterns with cause distributions.
+
+#### The Actual Visualization
+![Dashboard 1 Demo](../images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard1XH.gif)
+
+*Note: The gif is 56 seconds in total*
+
+#### View Description
+
+
+## Team Member 3
+
+## Team Member 4
 
 
 ```python
