@@ -482,6 +482,14 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Some extreme fire events could be visually crowded near the upper end of the size scale, reducing clarity for those specific points.
     - If users apply multiple filters in sequence (brush + province + severity), interaction states may become harder to interpret without resetting.
     - The view uses a 20,000-record sample from a ~500,000-record dataset, and the sample may not be fully representative, especially some provinces that were filtered out intentionally.
+  
+#### Individual Summary
+I chose fire severity as my project theme, but the process ended up being more challenging than I expected. Our dataset only included a few variables that were directly related to severity, mainly fire size and fire cause. Looking back, the theme could have been narrowed or reframed to be something like frequency patterns or temporal trends, which might have offered more flexibility and more diverse analysis opportunities.
+
+Because the usable attributes for this theme were limited, especially with many nominal variables, it was difficult to design multiple views with clearly different formats. To overcome this, I drew inspiration from earlier assignments and quizzes. View 1 was adapted from my Design Lab/Artifact II, where I transformed a blueprint-style map into a fully interactive map. For View 2, I replaced one of the bar charts with a lollipop chart based on an idea from Quiz 4, which added variety while preserving the analytical goal. Applying concepts from across the course helped me build a more balanced set of visualizations.
+
+A key takeaway from this milestone is that designing a visualization from scratch is much harder than implementing one from instructions. Turning sketches into functional Altair code involved many unexpected issues, which highlighted how essential strong design and implementation skills are. If I were to restart, I would spend more time refining the design before coding. In practice, I frequently had to redesign during implementation, adjusting layouts and debugging errors in a repeated cycle. This back-and-forth made the process challenging and time-consuming. But it was beneficial to realize this point throughout the process.
+
 
 ## Team Member 3
 
