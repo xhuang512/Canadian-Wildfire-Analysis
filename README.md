@@ -20,7 +20,7 @@ The CNFDB is maintained through a collaborative effort involving all Canadian fi
 - Blake Taylor: background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).
 - Xinghao Huang: background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.
 - Daphne Tian: background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.
-- Chriscenci Susanto:  background in Statistics and Data Science. Particularly interested in temporal and geographic patterns of wildfire distribution across Canadian Provinces/Territories.
+- Chriscenci Susanto:  background in Statistics and Data Science. Particularly interested in duration and geographic patterns of wildfire distribution across Canadian Provinces/Territories.
 
 
 
