@@ -284,7 +284,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
 
 #### Questions and Low-Level Tasks
 
-- Analytic Question 1 "How do wildfire sizes vary across regions and causes, and how do these patterns change over time"
+- Analytic Question 1 "How do wildfire frequency vary across regions and causes, and how do these patterns change over time"
 - Tasks:
     - Characterize Distribution (Fire Event Frequency): How are fire events distributed geographically across Canada?
     - Compare (Regional Differences): How does fire activity differ between provinces in terms of fire cause? 
