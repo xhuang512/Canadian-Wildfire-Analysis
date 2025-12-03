@@ -19,7 +19,7 @@ The Canadian National Fire Database (CNFDB) is a comprehensive collection of for
 Our intended audience is the general Canadian public. These are people who are curious about wildfires in their country or even concerned citizens wanting to understand fire patterns in their region. We expect this project will help Canadians visualize and understand where and when major wildfires have occurred across the country, turning complex national fire data into meaningful and interpretable plots. By presenting this information in an engaging, interactive format, we aim to increase public awareness of Canada’s fire history and patterns. This understanding is particularly relevant given increased public attention to wildfire seasons and their impact on communities, air quality, and ecosystems.
 
 ### General Takaways
-The data tells a story of transformation in Canada's fire landscape. We are on a downtrend with fewer fires are occurring, but when they do ignite, they're burning with greater intensity across larger areas. These findings reveal the need for fire management strategies that prioritize containment capabilities over frequency-based resource planning. Additionally, some crucial attributes were missing values, highlighting the imporance of proper data collection strategies when dealing with data that has real-world impacts.
+The data tells a story of transformation in Canada's fire landscape. We are on a downtrend with fewer fires are occurring, but when they do ignite, they're burning with greater intensity across larger areas, with certain causes, such as human and natural, showing a stronger association with these more severe events. These findings reveal the need for fire management strategies that prioritize containment capabilities over frequency-based resource planning. Additionally, some crucial attributes were missing values, highlighting the imporance of proper data collection strategies when dealing with data that has real-world impacts.
 
 | **Attribute Name** | **Attribute Type** | **Data Semantics** | **Cardinality** |
 |--------------------|--------------------|--------------------|-----------------|
@@ -275,6 +275,16 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Orange sequential scheme may be problematic for colorblind users
     - Log scale may be barrier for general audience <br>
 
+#### Individual Summary:
+I focused on temporal and size patterns of Canadian wildfires, examining how fire frequency, size, and duration have evolved from 1950-2023. I did encounter some technical challenges that shaped my final deliverables (particularly regarding the map of Canada and lack of interactivity within it).
+
+The first view successfully addresses temporal exploration through coordinated filtering across a line chart, bar chart, and geographic map. The bi-directional interactions work well for drilling down from decade-level patterns to specific momnth-year combinations. The addition of a sample filter was a crucial improvement, solving the olverplotting issue in sense regions such as BC and Alberta.
+
+The second view proved to be more technically complicated. The boxplot to strip-plot toggle shows both statistical summaries and individual fire distributions, but I had to sacrifice interactability on that plot due to JavaScript layering conflicts. This trade-off was necessary, due to the other interactive elements the user can use with the other plots. The "Reported vs. Out" area chart exposed a significant data quality issue with many fires lacking proper date records. I chose to visualize this rather than hide / aggregate it because it highlights real gaps in wildfire data collection and emphasizes the importance of proper data collection for high-level analysis. 
+
+My biggest lession I learned was that design complexity escalates quickly with coordinated views. I underestimated how interactions can compound debugging time. If restarting, I would prototype interactions earlier with smaller / more basic graphs, tackling them one graph at a time. 
+
+
 ## Xinghao Huang - Understanding Fire Severity Across Canada
 
 ### View 1: Wildfire Event Frequency Over Time by Fire Cause
@@ -492,7 +502,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
 #### Individual Summary
 I chose fire severity as my project theme, but the process ended up being more challenging than I expected. Our dataset only included a few variables that were directly related to severity, mainly fire size and fire cause. Looking back, the theme could have been narrowed or reframed to be something like frequency patterns or temporal trends, which might have offered more flexibility and more diverse analysis opportunities.
 
-Because the usable attributes for this theme were limited, especially with many nominal variables, it was difficult to design multiple views with clearly different formats. To overcome this, I drew inspiration from earlier assignments and quizzes. View 1 was adapted from my Design Lab/Artifact II, where I transformed a blueprint-style map into a fully interactive map. For View 2, I replaced one of the bar charts with a lollipop chart based on an idea from Quiz 4, which added variety while preserving the analytical goal. Applying concepts from across the course helped me build a more balanced set of visualizations.
+Because the usable attributes in the dataset were limited and many were nominal, it was challenging to create multiple views that felt meaningfully different. To address this, I explored alternative ways to represent similar information while maintaining analytical clarity. The first view evolved from an earlier map concept into a fully interactive spatial visualization, while the second view incorporates a lollipop chart to provide a distinct comparison structure without losing interpretability. By drawing on a range of visualization ideas and adapting them to the dataset, I was able to assemble a more balanced and diverse set of views.
 
 A key takeaway from this milestone is that designing a visualization from scratch is much harder than implementing one from instructions. Turning sketches into functional Altair code involved many unexpected issues, which highlighted how essential strong design and implementation skills are. If I were to restart, I would spend more time refining the design before coding. In practice, I frequently had to redesign during implementation, adjusting layouts and debugging errors in a repeated cycle. This back-and-forth made the process challenging and time-consuming. But it was beneficial to realize this point throughout the process.
 
