@@ -305,7 +305,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
 #### The Actual Visualization
 ![Dashboard 1 Demo](../images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard1XH.gif?v=2)
 
-*Note: The gif is 46 seconds in total*
+*Note: The gif is 59 seconds in total*
 
 #### View Description
 - This view consists of two visualizations arranged in a left–right layout:
