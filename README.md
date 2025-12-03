@@ -28,6 +28,10 @@ The CNFDB is maintained through a collaborative effort involving all Canadian fi
 
 {You should use this area to add a screenshot of an interesting view, and eventually, of your dashboard}
 
+Temporal Analysis Dashboard:
+![Dashboard 1 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard1BT.gif)
+![Dashboard 2 Demo](../images/Blake%20Taylor%20Dashboard%20Gif/Dashboard2BT.gif)
+
 ## Package requirements
 
 ## References
