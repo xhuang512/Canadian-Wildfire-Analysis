@@ -12,17 +12,14 @@
 - Xinghao Huang 81848509
 
 
-## Overview (<500 words) Audience, Dataset, General takeaways
-
-
 ### Dataset Description
-The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset with observations between 1940 and 2023.
+The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset (n = 20,000) with observations between 1950 and 2023.
 
 ### Intended Audience
 Our intended audience is the general Canadian public. These are people who are curious about wildfires in their country or even concerned citizens wanting to understand fire patterns in their region. We expect this project will help Canadians visualize and understand where and when major wildfires have occurred across the country, turning complex national fire data into meaningful and interpretable plots. By presenting this information in an engaging, interactive format, we aim to increase public awareness of Canada’s fire history and patterns. This understanding is particularly relevant given increased public attention to wildfire seasons and their impact on communities, air quality, and ecosystems.
 
 ### General Takaways
-(TO BE CONTINUED)
+The data tells a story of transformation in Canada's fire landscape. We are on a downtrend with fewer fires are occurring, but when they do ignite, they're burning with greater intensity across larger areas. These findings reveal the need for fire management strategies that prioritize containment capabilities over frequency-based resource planning. Additionally, some crucial attributes were missing values, highlighting the imporance of proper data collection strategies when dealing with data that has real-world impacts.
 
 | **Attribute Name** | **Attribute Type** | **Data Semantics** | **Cardinality** |
 |--------------------|--------------------|--------------------|-----------------|
