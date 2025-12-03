@@ -275,6 +275,16 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - Orange sequential scheme may be problematic for colorblind users
     - Log scale may be barrier for general audience <br>
 
+#### Individual Summary:
+I focused on temporal and size patterns of Canadian wildfires, examining how fire frequency, size, and duration have evolved from 1950-2023. I did encounter some technical challenges that shaped my final deliverables (particularly regarding the map of Canada and lack of interactivity within it).
+
+The first view successfully addresses temporal exploration through coordinated filtering across a line chart, bar chart, and geographic map. The bi-directional interactions work well for drilling down from decade-level patterns to specific momnth-year combinations. The addition of a sample filter was a crucial improvement, solving the olverplotting issue in sense regions such as BC and Alberta.
+
+The second view proved to be more technically complicated. The boxplot to strip-plot toggle shows both statistical summaries and individual fire distributions, but I had to sacrifice interactability on that plot due to JavaScript layering conflicts. This trade-off was necessary, due to the other interactive elements the user can use with the other plots. The "Reported vs. Out" area chart exposed a significant data quality issue with many fires lacking proper date records. I chose to visualize this rather than hide / aggregate it because it highlights real gaps in wildfire data collection and emphasizes the importance of proper data collection for high-level analysis. 
+
+My biggest lession I learned was that design complexity escalates quickly with coordinated views. I underestimated how interactions can compound debugging time. If restarting, I would prototype interactions earlier with smaller / more basic graphs, tackling them one graph at a time. 
+
+
 ## Xinghao Huang - Understanding Fire Severity Across Canada
 
 ### View 1: Wildfire Event Frequency Over Time by Fire Cause
