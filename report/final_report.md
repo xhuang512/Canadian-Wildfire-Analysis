@@ -334,6 +334,13 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
         - Linking spatial patterns with cause patterns of the selected provinces, which ensures users focus on a single region without losing the broader spatial details.
         - Allows users to look closely at one selected province and see a detailed breakdown of fire events by cause.
         - Filters the data and understands how different fire causes contribute to the overall distribution in that province.
+- Cause Selection (Click):
+	- Type: Point selection on fire cause
+	- Scope: Affects the points on the map.
+	- Feedback: When a cause is clicked in the bar chart, all fire events with that cause are highlighted in their assigned color on the map. The non-selected fire events fade on the map.
+	- Enables:
+		- Allows users to directly compare the spatial distribution of fires by cause.
+		- Makes it easy to spot geographic clustering for each cause (e.g., lightning-heavy regions).
 - Year Slider (Global Temporal Control):
     - Type: Numeric/temporal parameter bound to a slider.
     - Scope: Filters both map points and bar-chart counts.
@@ -366,10 +373,12 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
     - The bar chart effectively summarizes the frequency of each fire caused by the selected provinces.
     - The interaction between the map and the bar chart strengthens the connection between spatial patterns and cause distributions, helping users understand how different regions relate to specific fire causes.
     - Users can choose to view either the overall distribution or the detailed distribution for a specific year, depending on what they prefer to explore.
+    - The ability to click either a cause in the bar chart or a fire event on the map and have both views update simultaneously creates a strong sense of coordination between spatial and categorical attributes. This reduces cognitive load by eliminating the need for users to manually cross-reference causes between views.
+
 - Weaknesses:
     - In high-density regions (like BC and AB), many points appear very close to each other, making it difficult to distinguish individual fire events or inspect them by hovering.
     - Fire events from non-selected provinces remain visible and can still be inspected by hovering, which may distract users and affect how they perceive the fire events within the selected province.
-    - Interaction is one-directional, where province clicks update the bar chart, but clicking a cause in the bar chart does not highlight corresponding map points.
+    - Two-way linking may momentarily confuse users, as it is not always obvious whether the map or the bar chart triggered the current highlight state.
     - Year selection only allows one year at a time, which limits the ability to explore multi-year or decade-level trends. Users must remember the distributions from different years if they want to compare them across time.
     - Comparing the overall distribution with a specific year is not intuitive because both views cannot be shown at the same time, and users must go back and forth between them to see the differences.
     - The view uses a 20,000-record sample from a ~500,000-record dataset, and the sample may not be fully representative, especially some provinces that were filtered out intentionally.
