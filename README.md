@@ -32,6 +32,10 @@ Temporal Analysis Dashboard:
 ![Dashboard 1 Demo](images/Blake%20Taylor%20Dashboard%20Gif/Dashboard1BT.gif)
 ![Dashboard 2 Demo](images/Blake%20Taylor%20Dashboard%20Gif/Dashboard2BT.gif)
 
+Severity Analysis Dashboard:
+![Dashboard 1 Demo](images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard1XH.gif)
+![Dashboard 2 Demo](images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard2XH.gif)
+
 ## Package requirements
 - Pandas
 - Altair
