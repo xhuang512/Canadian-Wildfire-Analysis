@@ -540,7 +540,7 @@ This wrangling is effectively a re-coding scheme: deciding what gets merged, wha
 The heatmap effectively shows within-type response composition (rows sum to 100%) and surfaces how dominated most types are by “unspecified / blank.” The normalized stacked bar chart gives a concise 1D summary of the same composition. The top-k bar chart grounds relative shares in raw counts, making the dominance of “Other/Admin → unspecified / blank” obvious. Coordinated filtering and highlighting across the three views support multi-step reasoning: from overall composition → a single type or response → specific high-volume pairs.
 
 #### The Actual Visualization
-![Dashboard 1 Demo](../images/Daphne_Dashboard1.gif)
+![Dashboard 1 Demo](../images/Daphne%20Tian%20Dashboard%20Gif/Daphne_Dashboard1.gif)
 
 *Note: The gif shows dropdown filters, the “hide ‘unspecified / blank’” checkbox, and linked highlighting across the three Q1 charts.*
 
@@ -652,7 +652,7 @@ The heatmap effectively shows within-type response composition (rows sum to 100%
 The difference heatmap focuses directly on the zone-effect question by encoding Protected − Unprotected in percentage points. The Cleveland dot panels show the underlying shares by zone, revealing whether apparent differences are practically meaningful or just noise on top of an almost-all-unspecified distribution. The paired zone heatmaps provide a compact overview of the full zone × type × response composition.
 
 #### The Actual Visualization
-![Dashboard 2 Demo](../images/Daphne_Dashboard2.gif)
+![Dashboard 2 Demo](../images/Daphne%20Tian%20Dashboard%20Gif/Daphne_Dashboard2.gif) 
 
 *Note: The gif shows toggling of “unspecified / blank” and “unknown” zone, plus how the three Q2 charts update together.*
 
