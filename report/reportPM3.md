@@ -519,7 +519,7 @@ The raw NFDB fields for fire type, response, and protection zone are a tangle of
    - specified_total (fires with non-blank responses)  
    - spec_pct (specified_total / type_total)  
 
-   These are used in tooltips and labels, and they motivated adding “other / administrative,” “unspecified / blank,” and “unknown” zones as explicit categories instead of silently dropping them.
+   These are used in tooltips and for row sorting, and they motivated adding “other / administrative,” “unspecified / blank,” and “unknown” zones as explicit categories instead of silently dropping them.
 
 This wrangling is effectively a re-coding scheme: deciding what gets merged, what stays separate, and how missing or ambiguous values are surfaced in the visualization.
 
@@ -550,18 +550,16 @@ The heatmap effectively shows within-type response composition (rows sum to 100%
     - Mark: Rectangles with overlaid text labels on larger shares.
     - Channels Exploited:
         - Position (X): RESPONSE_LABEL (nominal), ordered by a stable response order.
-        - Position (Y): y_label (nominal), which combines FIRE_TYPE_CLEAN with sample size and percent coded.
+        - Position (Y): y_label (nominal), which is the cleaned fire type name, ordered by overall frequency and dominant non-blank response when blanks are hidden.
         - Color: share_within_type (0–1), using a sequential cividis scale to encode the share of fires within that type using that response.
         - Text: share_within_type as a 0–100% label, shown only when the share is ≥ 15% to avoid clutter.
         - Opacity: Full for selected cells/types/responses; reduced when not selected.
     - Tooltips:
         - Fire type
         - Response label
-        - Short response description
         - Share within fire type (row %)
         - Cell count
         - Type total
-        - Percent coded (non-blank)
 - Chart 2 – Normalized Stacked Bar Chart (Top Right):
     - Mark: Bars with stack="normalize".
     - Channels Exploited:
@@ -631,7 +629,7 @@ The heatmap effectively shows within-type response composition (rows sum to 100%
     5. Top-k view grounds proportions in raw counts and makes the dominance of “Other/Admin → unspecified / blank” immediately clear.
 - Weaknesses:
     1. Limited meaningful variation: because most fire types are overwhelmingly “unspecified / blank,” patterns among the coded responses are relatively small.
-    2. Data-quality information (like percent coded) is mostly in tooltips; there are no explicit per-row annotations beyond the y-axis labels.
+    2. 2. Data-quality information like percent coded is mostly in tooltips and in the background wrangling; it is not fully visible in the axes.
     3. The view is non-temporal, so any change over time in response strategy or coding quality is invisible.
     4. Small slivers of non-blank responses may still be difficult for some colour-blind users to distinguish, even with reasonable palettes.
 
