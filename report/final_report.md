@@ -1,4 +1,4 @@
-# Project Milestone 3 - The Vizzionaries Report
+# Project Final Report - The Vizzionaries
 
 ## Important Note
 - After the submission of our PM2, our repository was accidentally wiped from the Github Classroom. As a result, we were not able to receive detailed feedback until around a week later (as it took the TA's some time to grade ours). We were able to get feedback from Dr. K (thank you for staying late during Lab), but this posed some challenges when making improvements for PM3. We have incorporated the feedback she mentioned to us, but were unable to get the full detailed breakdown rubric in time for us to implement some of these changes.
