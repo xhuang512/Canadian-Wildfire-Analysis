@@ -1077,3 +1077,23 @@ View 1 uses three complementary perspectives (map, timeline, stacked bars) becau
 View 2 prioritizes aggregated trends. Small multiples show monthly patterns through means, raw counts would be unreadable. The bar chart answers "which provinces have longer fires?" but hides distribution shape. The scatter plot encodes three dimensions but struggles with dense clusters.
 
 What I learned is that visualization is about choosing which questions to answer well and which tradeoffs to accept. View 1 prioritizes "where and when" with detail but sacrifices precision. View 2 prioritizes "how much" through aggregation but loses individual stories. If I started again, I'd explicitly communicate limitations, overlap indicators or sample size warnings. The dashboards reveal the inherent complexity of analyzing spatiotemporal data across heterogeneous regions.
+
+##  Summary (Group Cohesive Summary of Project Deliverable)
+Our project brings together four different perspectives on Canadian wildfires, and the combined result is a much fuller understanding than any single theme could provide. Although each of us approached the dataset with a different question in mind, our views ended up supporting one another and revealing a multi-layered story about how wildfires behave, why they occur, how long they last, and how agencies respond to them.
+
+Blake’s work sets the foundation by showing when and where fires occur. His temporal and spatial patterns highlight long-term declines in total fire counts, strong seasonal peaks in the summer months, and consistent geographic clustering, especially in western provinces. These broad trends provide essential context for the rest of the team’s views.
+
+Building on that, Xinghao explores why fires occur and how severe they become. His cause-based and severity-focused views show that ignition types vary widely by region, and that average fire size differs not only across provinces but also across causes. His severity lens helps explain why some regions, despite having fewer fires, still face significant wildfire impact.
+
+Daphne brings in the management perspective by examining response strategies across fire types and protection zones. Her work reveals that agencies do not respond uniformly; operational decisions vary widely. And, importantly, a large portion of the response data is missing or inconsistently coded. Her findings make it clear that interpreting wildfire patterns requires acknowledging the limitations and inconsistencies in the underlying administrative records.
+
+Meanwhile, Chriscenci adds a temporal depth that links physical and operational patterns together. Her duration analyses show that fires burn for very different lengths of time depending on the province, season, and year, and that duration does not always align with severity or frequency. Her findings highlight how certain regions face longer-burning fires and how seasonal timing affects both duration and spread.
+
+When we combine these perspectives, several themes consistently emerge:
+- Wildfire activity is shifting over time. There were fewer fires overall, but often larger or longer-lasting ones.
+- Regional variation is substantial, shaping everything from causes to duration to severity.
+- Causes and severity are closely tied to geography, reinforcing the need to view wildfires as region-specific phenomena.
+- Response strategies depend heavily on both fire type and protection zone, and data limitations influence what we can reliably conclude.
+- Fire duration shows that wildfire impact cannot be assessed by size or frequency alone.
+
+Together, our four approaches build a shared narrative: Canada’s wildfire landscape is shaped by the interactions between physical patterns (frequency, severity, duration), human factors (cause, management strategies), and substantial data-quality challenges. By integrating our different views, we gained a clearer and more balanced understanding of the dataset, and our final deliverable reflects the strength of approaching a complex issue from multiple angles rather than a single lens.
