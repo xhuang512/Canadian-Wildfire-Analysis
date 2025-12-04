@@ -309,6 +309,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
 
 #### View Description
 - This view consists of two visualizations arranged in a left–right layout:
+
 - Chart 1 – Layered Geographic Point Map (Left):
     - Mark: Filled geographic shapes (provinces) + point marks (individual fire events)
     - Channels Exploited:
@@ -317,6 +318,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
         - Color (Fire points): Fire cause (nominal).
         - Opacity: Used to fade points outside the selected province or year.
         - Tooltip (point): Display summary information about year, month, cause, fire size, and agency/province.
+
 - Chart 2 - Fire Cause Frequency Bar Chart (Right):
     - Mark: Bar
     - Channels Exploited:
@@ -324,6 +326,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
         - Position (Y): Frequency of fire cause (quantitative).
         - Color: Fire cause (nominal).
         - Tooltip: Display summary information about cause, frequency, and average fire size.
+
 - Suitability: These choices are well-suited for the intended analytic tasks because:
     - Geographic map captures spatial fire patterns and enables clear comparison of where events occur across provinces.
     - Point marks encode individual fire events and provides precise geographic placement of each record on the map.
@@ -344,6 +347,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
         - Linking spatial patterns with cause patterns of the selected provinces, which ensures users focus on a single region without losing the broader spatial details.
         - Allows users to look closely at one selected province and see a detailed breakdown of fire events by cause.
         - Filters the data and understands how different fire causes contribute to the overall distribution in that province.
+
 - Cause Selection (Click):
 	- Type: Point selection on fire cause
 	- Scope: Affects the points on the map.
@@ -351,6 +355,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
 	- Enables:
 		- Allows users to directly compare the spatial distribution of fires by cause.
 		- Makes it easy to spot geographic clustering for each cause (e.g., lightning-heavy regions).
+
 - Year Slider (Global Temporal Control):
     - Type: Numeric/temporal parameter bound to a slider.
     - Scope: Filters both map points and bar-chart counts.
@@ -360,6 +365,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
     - Enables:
         - Allows users to explore how the spatial distribution of fire events changes year by year.
         - Helps users focus on the frequency distribution of the selected provinces within a specific year by updating the bar chart
+
 - Show All Years Checkbox (Global Override):
     - Type: Boolean parameter with checkbox binding.
     - Scope: Overrides temporal filtering for all charts.
@@ -418,6 +424,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
 
 #### View Description
 - This view consists of three visualizations arranged in a vertical-plus-horizontal layout, with a jittered strip plot at the top and two bar charts placed side-by-side under the jittered strip plot.”
+
 - Chart 1 - Jittered Strip Plot: Fire Size by Province (Top)
     - Mark: Circle
     - Channels Exploited: 
@@ -427,6 +434,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
         - Color: Fire Cause (Nominal).
         - Tooltip: Display summary information about province/agency, fire cause, and fire size.
         - Opacity: Full opacity for selected points and faded (opacity = 0) for non-selected points.
+
 - Chart 2 - Bar chart: Average Fire Size by Province (Bottom Left)
     - Mark: Bar
     - Channels Exploited:
@@ -434,6 +442,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
         - Position (Y): Province/agency (Nominal).
         - Tooltip: Display summary information about province/agency and average fire size.
         - Color: Use Altair default blue color for the selected province and gray for non-selected provinces.
+
 - Chart 3 - Lollipop Chart: Average Fire Size by Cause 
 	- Mark: Rule + Circle
 	- Channels Exploited:
@@ -455,6 +464,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
     - Enables:
         - Focuses on specific ranges (e.g., only small fires or only large/extreme events).
         - Helps identify whether unusually severe fires cluster within certain provinces or causes.
+
 - Cause Click Selection (Fire Cause Filters)  
     - Type: Single point selection on fire cause
     - Scope: Affects the jitter strip and lollipop chart.
@@ -462,6 +472,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
     - Enables:
         - Direct comparison across causes by isolating one cause at a time.
         - Helps detect which categories produce unusually large or severe fires.
+
 - Province Click Selection (Province/Agency Filters)
 	- Type: Single province selection
 	- Scope: Affects the jitter strip and bar chart
@@ -469,6 +480,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
 	- Enables:
         - Regional comparisons on severity and fire size.
         - Identification of provinces with extreme behavior compared to national patterns.
+  
 - Severity Dropdown (Global Severity Filters)
 	- Type:  Dropdown menu for switching between severity groups such as small, medium, large, or extreme fires.
 	- Scope:  Filters every visualization based on the selected severity class.
@@ -490,6 +502,7 @@ My biggest lession I learned was that design complexity escalates quickly with c
     - Consistent color encoding across views enhances readability, making it easier to track causes and interpret linked interactions.
     - Opacity is used effectively for filtering, reducing clutter and making selected events more visually salient.
     - Linked interactions across all three views help users connect individual events to broader provincial and cause-based patterns, improving interpretability.
+
 - Weaknesses:
     - Severity classes cannot be viewed side-by-side, so users must switch manually between categories, making direct comparison harder.
     - The overall distribution contains many overlapping points, which can be overwhelming and harder to interpret without filtering.
