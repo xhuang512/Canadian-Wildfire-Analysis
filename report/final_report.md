@@ -786,6 +786,8 @@ What I learned is that good visualization is inseparable from data semantics. Yo
 ## Team Member 4
 
 
+## Group Cohesive Summary of Project Deliverable
+
 ```python
 
 ```
