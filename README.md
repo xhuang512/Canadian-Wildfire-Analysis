@@ -36,6 +36,10 @@ Severity Analysis Dashboard:
 ![Dashboard 1 Demo](images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard1XH.gif)
 ![Dashboard 2 Demo](images/Xinghao%20Huang%20Dashboard%20Gif/Dashboard2XH.gif)
 
+Fire response Dashboard:
+![Dashboard 1 Demo](images/Daphne%20Tian%20Dashboard%20Gif/Daphne_Dashboard1.gif)
+![Dashboard 2 Demo](images/Daphne%20Tian%20Dashboard%20Gif/Daphne_Dashboard2.gif)
+
 ## Package requirements
 - Pandas
 - Altair
