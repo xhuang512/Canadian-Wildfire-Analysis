@@ -1053,6 +1053,14 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<script>
+// Request the migrated pages even when the browser cached the template.
+for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
+  if (/\/lens[1-4]\.html$/.test(link.pathname)) {
+    link.search = '?v=9db7e46';
+  }
+}
+</script>
 
 
 
