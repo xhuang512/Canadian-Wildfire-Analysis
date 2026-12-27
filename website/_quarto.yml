@@ -5,8 +5,7 @@ project:
     - charts/
 
 website:
-  #TODO: update title
-  title: "{{Project Title}}" 
+  title: "The Vizzionaries Reborn"
   
   sidebar:
     style: "docked"
@@ -15,21 +14,20 @@ website:
       - text: "Introduction"
         href: index.qmd
         
-      # TODO: update this section according to your findings
-      - section: "Findings"
+      - section: "Four Analytical Lenses"
         contents:
-          - text: "{{Page 1 Title}}"
+          - text: "Temporal and Size Analysis"
             href: lens1.qmd
-          - text: "{{Page 2 Title}}"
+          - text: "Understanding Fire Severity"
             href: lens2.qmd
-          - text: "{{Page 3 Title}}"
+          - text: "Wildfire Response Strategy"
             href: lens3.qmd
-          - text: "{{Page 4 Title}}"
+          - text: "Wildfire Duration"
             href: lens4.qmd
 
-      - text: "{{Project Limitations}}"
+      - text: "Project Limitations"
         href: limitations.qmd
-      - text: "{{References & Sources}}"
+      - text: "References & Sources"
         href: reference.qmd
 
 format:

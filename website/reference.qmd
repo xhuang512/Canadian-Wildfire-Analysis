@@ -1,3 +1,11 @@
 ---
-title: "References"
+title: "References & Sources"
 ---
+
+## Data Source
+
+- Canadian Wildland Fire Information System, [Canadian National Fire Database](https://cwfis.cfs.nrcan.gc.ca/home)
+
+## Dataset Documentation
+
+- Canadian Forest Service, [National Fire Database point shapefile metadata](https://cwfis.cfs.nrcan.gc.ca/downloads/nfdb/fire_pnt/current_version/NFDB_point_shapefile_metadata.pdf)

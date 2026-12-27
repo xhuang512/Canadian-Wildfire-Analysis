@@ -2,55 +2,73 @@
 title: "Introduction"
 ---
 
-TODO: 2–3 sentences framing the "hook" (the top of the Martini stem). What does the raw/unfiltered data seem to say at first glance, and why is that first impression misleading or incomplete? This sets up the central tension your guided narrative will resolve before handing control over to the reader.
+## Project Background
 
-TODO: 2–3 sentences describing what dataset you're using and how the Martini Glass structure unfolds (e.g., "This project explores X to uncover Y, beginning with a tightly guided, author-driven walkthrough of key findings along the stem before opening up into an interactive exploration tool at the bowl where you can test your own questions").
+The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The dataset contains information pertaining to forest fires from 1930-2023, for the purposes of our analysis we are focusing on years 2000-2023.
 
-## The Dataset
+The CNFDB is maintained through a collaborative effort involving all Canadian fire management agencies, with data compilation coordinated at the national level (accessible through https://cwfis.cfs.nrcan.gc.ca). Fire data is collected by individual provincial, territorial, and Parks Canada agencies, including field personnel, fire crews, pilots, and photo interpreters document fire locations and perimeters during and after fire events. This raw data is then processed by digitizers and analysts before being standardized and integrated into the national database. The database serves multiple critical purposes including national-scale mapping, statistical and spatial analysis, and research on natural disturbance patterns in Canadian forests. The compilation was partially funded by several Canadian government programs focused on energy, climate change, and environmental research (ENFOR, Program on Energy Research and Development, Climate Change Action Fund, and Action Plan 2000), reflecting its importance for understanding fire patterns in relation to broader environmental and resource management concerns.
 
-TODO: 1 short paragraph. Where did this data come from, what does it capture, and over what scope/time window?
+## Dataset Description
 
-TODO: List out the 2–4 attributes that matter most to your story, in the same style as below. Group them by theme if it helps (e.g. "Spatial attributes" vs. "Engineered/derived attributes").
+The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset (n = 20,000) with observations between 1950 and 2023.
 
-**field_name_1:** What it measures and why it matters to the story.
+## Intended Audience
 
-**field_name_2:** What it measures and why it matters to the story.
+Our intended audience is the general Canadian public. These are people who are curious about wildfires in their country or even concerned citizens wanting to understand fire patterns in their region. We expect this project will help Canadians visualize and understand where and when major wildfires have occurred across the country, turning complex national fire data into meaningful and interpretable plots. By presenting this information in an engaging, interactive format, we aim to increase public awareness of Canada’s fire history and patterns. This understanding is particularly relevant given increased public attention to wildfire seasons and their impact on communities, air quality, and ecosystems.
 
-**field_name_3:** What it measures and why it matters to the story.
+## General Takaways
 
-## Dataset Information
+The data tells a story of transformation in Canada's fire landscape. We are on a downtrend with fewer fires are occurring, but when they do ignite, they're burning with greater intensity across larger areas, with certain causes, such as human and natural, showing a stronger association with these more severe events. These findings reveal the need for fire management strategies that prioritize containment capabilities over frequency-based resource planning. Additionally, some crucial attributes were missing values, highlighting the imporance of proper data collection strategies when dealing with data that has real-world impacts.
 
-**Dataset:** TODO — dataset name
+## Dataset Attributes
 
-**Source:** TODO — organization/provider
+| **Attribute Name** | **Attribute Type** | **Data Semantics** | **Cardinality** |
+|--------------------|--------------------|--------------------|-----------------|
+| **NFDBFIREID** | Nominal | Constructed ID combining province-year-fire_id | 436,564 |
+| **SRC_AGENCY** | Nominal | Province/Territory/parks code | 13 (BC, AB, SK, MB, ON, QC, NS, NB, NL, YT, NT, PEI, PC) |
+| **NAT_PARK** | Nominal | National park identifier (if applicable) | 48 unique values |
+| **FIRE_ID** *(Recurring fire?)* | Ordinal | Constructed ID of year-fire_id. Fire identifier | 329,627 unique values |
+| **FIRENAME** | Nominal | Name or location description of fire (if applicable) | 28,913 unique values |
+| **YEAR** | Quantitative / Temporal | Calendar year of fire occurrence | 80 unique years [1950–2024] |
+| **MONTH** | Quantitative | Month of fire occurrence | 12 [1–12] |
+| **DAY** | Quantitative | Day of fire occurrence | ~31 [1–31] |
+| **LATITUDE** | Quantitative | Geographic coordinate (North–South) | Continuous [-16.03 – 90.00] |
+| **LONGITUDE** | Quantitative | Geographic coordinate (East–West) | Continuous [-180.00 – 180.00] |
+| **SIZE_HA** | Quantitative | Fire size in hectares | [0.001–44.5+] |
+| **CAUSE** | Nominal | Specific fire cause category <br> 5 unique values [H, H-PB, N, RE, U] <br> H = Human <br> H-PB = Human Prescribed Burn <br> N = Natural <br> RE = Reignition <br> U = Undetermined |  |
+| **FIRE_TYPE** | Ordinal / Nominal | Type of fire event (different from severity; if includes severity, then ordinal) <br> 27 unique values [Fire, IFR, PB, 4, 5, Grass, Forest, Other, Wildfire, Mutual Aid, Dump, 99, Type 3, Type 5, Type 4, Type 1, Type 2, Ground, Surface, Crown, Req For Assist, Request for Assist, 1, 2, 3, Prescribed Burn, OFR] |  |
+| **RESPONSE** | Nominal / Ordinal? | Response type to fire (might be ordinal as response can escalate in priority) <br> 10 unique values [FUL, MON, MOD, MNP, MDP, No Action, Actioned, Limited Action, SUP, PRO] <br> (Could split into another ordinal column) |  |
+| **PROTZONE** | Nominal | Protection zone classification | 37 unique values |
+| **PRESCRIBED** *(Filtered version of FIRE_TYPE)* | Ordinal | Whether fire was a prescribed burn <br> 3 unique values [N/A, No, PB] |  |
+| **REP_DATE** | Temporal | Date fire was reported (if applicable) | 18,212 unique values |
+| **OUT_DATE** | Temporal | Date fire was declared out | 12,393 unique values |
+| **ATTK_DATE** | Temporal | Date fire suppression began | 60 unique values |
 
-**URL:** TODO — link to raw data
+## Team Members
 
-**License:** TODO
+- Blake Taylor: background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).
+- Xinghao Huang: background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.
+- Daphne Tian: background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.
+- Chriscenci Susanto: background in Statistics and Data Science. Particularly interested in duration and geographic patterns of wildfire distribution across Canadian Provinces/Territories.
 
-**Date Accessed:** TODO
+## Four Analytical Lenses
 
-**Time Period:** TODO
+Our project brings together four different perspectives on Canadian wildfires, and the combined result is a much fuller understanding than any single theme could provide. Although each of us approached the dataset with a different question in mind, our views ended up supporting one another and revealing a multi-layered story about how wildfires behave, why they occur, how long they last, and how agencies respond to them.
 
-TODO: List out all attributes in the dataset
+Blake’s work sets the foundation by showing when and where fires occur. His temporal and spatial patterns highlight long-term declines in total fire counts, strong seasonal peaks in the summer months, and consistent geographic clustering, especially in western provinces. These broad trends provide essential context for the rest of the team’s views.
 
-| Attribute Name | Attribute Type | Data Semantics | Cardinality |
-| :--- | :--- | :--- | :---: |
-| **TODO** | Quantitative / Categorical (Nominal/Ordinal) | TODO description | TODO |
-| **TODO** | Quantitative / Categorical (Nominal/Ordinal) | TODO description | TODO |
-| **TODO** | Quantitative / Categorical (Nominal/Ordinal) | TODO description | TODO |
+Building on that, Xinghao explores why fires occur and how severe they become. His cause-based and severity-focused views show that ignition types vary widely by region, and that average fire size differs not only across provinces but also across causes. His severity lens helps explain why some regions, despite having fewer fires, still face significant wildfire impact.
 
+Daphne brings in the management perspective by examining response strategies across fire types and protection zones. Her work reveals that agencies do not respond uniformly; operational decisions vary widely. And, importantly, a large portion of the response data is missing or inconsistently coded. Her findings make it clear that interpreting wildfire patterns requires acknowledging the limitations and inconsistencies in the underlying administrative records.
 
-## Impact and Utility
+Meanwhile, Chriscenci adds a temporal depth that links physical and operational patterns together. Her duration analyses show that fires burn for very different lengths of time depending on the province, season, and year, and that duration does not always align with severity or frequency. Her findings highlight how certain regions face longer-burning fires and how seasonal timing affects both duration and spread.
 
-TODO: 1–2 sentences on who benefits from this analysis and why (e.g. planners, analysts, decision-makers in your domain).
+When we combine these perspectives, several themes consistently emerge:
 
-To guide the reader down the stem of the Martini structure, this story addresses the following questions before opening up to free exploration:
+- Wildfire activity is shifting over time. There were fewer fires overall, but often larger or longer-lasting ones.
+- Regional variation is substantial, shaping everything from causes to duration to severity.
+- Causes and severity are closely tied to geography, reinforcing the need to view wildfires as region-specific phenomena.
+- Response strategies depend heavily on both fire type and protection zone, and data limitations influence what we can reliably conclude.
+- Fire duration shows that wildfire impact cannot be assessed by size or frequency alone.
 
-### TODO: Research Question 1
-
-TODO: 2–3 sentences previewing what section 1 (chart1) will reveal.
-
-### TODO: Research Question 2
-
-TODO: 2–3 sentences previewing what section 2 (chart2) will reveal.
+Together, our four approaches build a shared narrative: Canada’s wildfire landscape is shaped by the interactions between physical patterns (frequency, severity, duration), human factors (cause, management strategies), and substantial data-quality challenges. By integrating our different views, we gained a clearer and more balanced understanding of the dataset, and our final deliverable reflects the strength of approaching a complex issue from multiple angles rather than a single lens.

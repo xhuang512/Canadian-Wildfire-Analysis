@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Limitations – {{Project Title}}</title>
+<title>Project Limitations – The Vizzionaries Reborn</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -90,7 +90,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./limitations.html">{{Project Limitations}}</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./limitations.html">Project Limitations</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -102,7 +102,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">{{Project Title}}</a> 
+      <a href="./">The Vizzionaries Reborn</a> 
     </div>
       </div>
     <div class="sidebar-menu-container"> 
@@ -116,31 +116,31 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-1-label">Findings</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Four Analytical Lenses</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./lens1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">{{Page 1 Title}}</span></a>
+ <span class="menu-text">Temporal and Size Analysis</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./lens2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">{{Page 2 Title}}</span></a>
+ <span class="menu-text">Understanding Fire Severity</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./lens3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">{{Page 3 Title}}</span></a>
+ <span class="menu-text">Wildfire Response Strategy</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./lens4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">{{Page 4 Title}}</span></a>
+ <span class="menu-text">Wildfire Duration</span></a>
   </div>
 </li>
       </ul>
@@ -148,13 +148,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./limitations.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">{{Project Limitations}}</span></a>
+ <span class="menu-text">Project Limitations</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./reference.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">{{References &amp; Sources}}</span></a>
+ <span class="menu-text">References &amp; Sources</span></a>
   </div>
 </li>
     </ul>
@@ -168,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Limitations</h1>
+<h1 class="title">Project Limitations</h1>
 </div>
 
 
@@ -185,9 +185,41 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>TODO: Address the limitations and trade-offs that were considered</p>
+<section id="dataset-coverage" class="level2">
+<h2 class="anchored" data-anchor-id="dataset-coverage">Dataset Coverage</h2>
+<p>The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset (n = 20,000) with observations between 1950 and 2023.</p>
+</section>
+<section id="missing-and-inconsistent-records" class="level2">
+<h2 class="anchored" data-anchor-id="missing-and-inconsistent-records">Missing and Inconsistent Records</h2>
+<section id="blake-taylor" class="level3">
+<h3 class="anchored" data-anchor-id="blake-taylor">Blake Taylor</h3>
+<p>Some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the “Reported vs.&nbsp;Out” area chart. While it may seem like a lot of fires haven’t been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.</p>
+</section>
+<section id="chriscenci-susanto" class="level3">
+<h3 class="anchored" data-anchor-id="chriscenci-susanto">Chriscenci Susanto</h3>
+<p>The dataset has a some faulty reported fire start date<code>REP_DATE</code> and reported fire out date <code>OUT_DATE</code> that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.</p>
+</section>
+<section id="daphne-tian" class="level3">
+<h3 class="anchored" data-anchor-id="daphne-tian">Daphne Tian</h3>
+<p>My theme was fire response strategy: which responses are used for which fire types, and how (if at all) that mix changes across protection zones. The hardest part wasn’t Altair, it was getting the dataset into a state where any of this meant anything. The raw FIRE_TYPE, RESPONSE, and PROTZONE fields were full of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. A huge fraction of records were blank or “unknown.” I ended up spending a lot of time building a small coding scheme: collapsing variants into a handful of fire types, mapping response codes into human-readable labels with descriptions, and explicitly tagging “other / administrative,” “unspecified / blank,” and “unknown” zones instead of pretending they didn’t exist.</p>
+</section>
+<section id="xinghao-huang" class="level3">
+<h3 class="anchored" data-anchor-id="xinghao-huang">Xinghao Huang</h3>
+<p>The view uses a 20,000-record sample from a ~500,000-record dataset, and the sample may not be fully representative, especially some provinces that were filtered out intentionally.</p>
+</section>
+</section>
+<section id="visualization-trade-offs" class="level2">
+<h2 class="anchored" data-anchor-id="visualization-trade-offs">Visualization Trade-offs</h2>
+<section id="chriscenci-susanto-1" class="level3">
+<h3 class="anchored" data-anchor-id="chriscenci-susanto-1">Chriscenci Susanto</h3>
+<p>The dataset included fires ranging from hours to months, scattered across provinces with wildly different fire regimes. Simply plotting everything created visual chaos, overlapping points obscured patterns and outliers dominated scales. I had to choose: show individual events versus aggregated means, normalize by area or count, and how to handle extreme variation.</p>
+<p>View 1 uses three complementary perspectives (map, timeline, stacked bars) because no single view captures geographic clustering, temporal sequencing, and seasonal composition simultaneously. The map shows spatial hotspots but accepts overlap. The timeline reveals individual lifespans but suffers from overplotting. Stacked bars enable comparison but lose absolute magnitude.</p>
+<p>View 2 prioritizes aggregated trends. Small multiples show monthly patterns through means, raw counts would be unreadable. The bar chart answers “which provinces have longer fires?” but hides distribution shape. The scatter plot encodes three dimensions but struggles with dense clusters.</p>
+<p>What I learned is that visualization is about choosing which questions to answer well and which tradeoffs to accept. View 1 prioritizes “where and when” with detail but sacrifices precision. View 2 prioritizes “how much” through aggregation but loses individual stories. If I started again, I’d explicitly communicate limitations, overlap indicators or sample size warnings. The dashboards reveal the inherent complexity of analyzing spatiotemporal data across heterogeneous regions.</p>
 
 
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
