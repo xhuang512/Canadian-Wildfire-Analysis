@@ -1,5 +1,8 @@
 ---
 title: "Lens 3: Wildfire Response Strategy by Canadian Wildfire Type"
+toc: true
+toc-location: right
+toc-depth: 2
 ---
 
 **Author:** Daphne Tian

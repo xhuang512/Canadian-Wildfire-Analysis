@@ -1,5 +1,8 @@
 ---
 title: "Lens 2: Understanding Fire Severity Across Canada"
+toc: true
+toc-location: right
+toc-depth: 2
 ---
 
 **Author:** Xinghao Huang

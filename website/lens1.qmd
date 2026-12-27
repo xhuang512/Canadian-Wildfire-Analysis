@@ -1,5 +1,8 @@
 ---
 title: "Lens 1: Temporal and Size Analysis of Canadian Wildfire's"
+toc: true
+toc-location: right
+toc-depth: 2
 ---
 
 **Author:** Blake Taylor

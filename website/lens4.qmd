@@ -1,10 +1,13 @@
 ---
 title: "Lens 4: Exploring Wildfire Duration Across Canada"
+toc: true
+toc-location: right
+toc-depth: 2
 ---
 
 **Author:** Chriscenci Susanto
 
-## Dashboard 1 {#dashboard-1}
+## View 1 {#dashboard-1}
 
 Analytic Question 1: "How have wildfire duration varies over the seasons by Provinces?"
 
@@ -28,7 +31,7 @@ The dataset has a some faulty reported fire start date `REP_DATE` and reported f
 
 [Technical appendix · Dashboard 1](appendix.qmd#lens4-dashboard1)
 
-## Dashboard 2 {#dashboard-2}
+## View 2 {#dashboard-2}
 
 Analytic Question 1: "How does wildfire duration varies over years in each Province?"
 

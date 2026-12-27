@@ -1,3 +1,11 @@
+.lens-sections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
 /* Scope reading typography to prose, outside Vega's SVG and control bindings. */
 main :is(p, li, table):not(.vega-embed *, nav *, .breadcrumb-item) {
   font-family: "Times New Roman", Times, Georgia, serif;
