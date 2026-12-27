@@ -235,15 +235,15 @@ ul.task-list li input[type="checkbox"] {
 <section id="low-level-tasks" class="level3">
 <h3 class="anchored" data-anchor-id="low-level-tasks">Low-Level Tasks</h3>
 <ul>
-<li>Tasks:
+<li><strong>Tasks:</strong>
 <ul>
-<li>Characterize Distribution (Temporal): How does fie duration over the years vary?</li>
-<li>Characterize Distribution (Seasonal): Does fire duration vary over the seasons?</li>
-<li>Characterize Distribution (Spatial): Does different provinces differ in wildfire durations?</li>
-<li>Compare: How does fire frequency in different provinces compare to each other?</li>
-<li>Filter: Isolate fires from specific time periods or seasons and see their severity</li>
-<li>Correlate: How does the temporal pattern (year/month) correlate with fire severity?</li>
-<li>Derive (Fire Size by Location): Observe the relationship between fire duration, fire size and season.</li>
+<li><strong>Characterize Distribution (Temporal):</strong> How does fie duration over the years vary?</li>
+<li><strong>Characterize Distribution (Seasonal):</strong> Does fire duration vary over the seasons?</li>
+<li><strong>Characterize Distribution (Spatial):</strong> Does different provinces differ in wildfire durations?</li>
+<li><strong>Compare:</strong> How does fire frequency in different provinces compare to each other?</li>
+<li><strong>Filter:</strong> Isolate fires from specific time periods or seasons and see their severity</li>
+<li><strong>Correlate:</strong> How does the temporal pattern (year/month) correlate with fire severity?</li>
+<li><strong>Derive (Fire Size by Location):</strong> Observe the relationship between fire duration, fire size and season.</li>
 </ul></li>
 </ul>
 <p>Coordinated interactions across the map, timeline, and bar chart help users link where fires occur, when they happen, and how intense they are. Map selections update the other views, enabling multi-dimensional exploration.The year slider filters all charts simultaneously, letting users shift from long-term trends to single-year details and quickly spot anomalies or unusually active seasons.</p>
@@ -252,16 +252,17 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="view-description">View Description</h3>
 <ul>
 <li><p>The dashboard consists of three coordinated visualizations: one map view (top) and two analytical charts (bottom left and right).</p></li>
-<li><p>Chart 1 – Interactive Fire Map (Top): - Mark: Circle/Points.</p>
+<li><p><strong>Chart 1 – Interactive Fire Map (Top):</strong></p>
 <ul>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Circle/Points.</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Latitude coordinates defining Canadian provinces and territories.</li>
-<li>Position (Y): Longitude coordinates defining Canadian provinces and territories.</li>
-<li>Size: Circle area encodes fire size in hectares (Ha)</li>
-<li>Color: Hue encodes season (Winter = blue, Spring = green, Summer = yellow, Fall = orange).</li>
+<li><strong>Position (X):</strong> Latitude coordinates defining Canadian provinces and territories.</li>
+<li><strong>Position (Y):</strong> Longitude coordinates defining Canadian provinces and territories.</li>
+<li><strong>Size:</strong> Circle area encodes fire size in hectares (Ha)</li>
+<li><strong>Color:</strong> Hue encodes season (Winter = blue, Spring = green, Summer = yellow, Fall = orange).</li>
 </ul></li>
-<li>Tooltips:
+<li><strong>Tooltips:</strong>
 <ul>
 <li>Province</li>
 <li>Fire size (Ha)</li>
@@ -269,17 +270,17 @@ ul.task-list li input[type="checkbox"] {
 <li>Season</li>
 </ul></li>
 </ul></li>
-<li><p>Chart 2 – Fire Duration Timeline by Season (Bottom Left):</p>
+<li><p><strong>Chart 2 – Fire Duration Timeline by Season (Bottom Left):</strong></p>
 <ul>
-<li>Mark: Horizontal line segments representing individual fire durations.</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Horizontal line segments representing individual fire durations.</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Date/time, showing temporal extent.</li>
-<li>Position (Y): Individual fires (stacked vertically to avoid overlap).</li>
-<li>Color: Season (Winter = blue, Spring = green, Summer = yellow, Fall = orange, matching map legend).</li>
-<li>Length: Horizontal extent of each line encodes fire duration.</li>
+<li><strong>Position (X):</strong> Date/time, showing temporal extent.</li>
+<li><strong>Position (Y):</strong> Individual fires (stacked vertically to avoid overlap).</li>
+<li><strong>Color:</strong> Season (Winter = blue, Spring = green, Summer = yellow, Fall = orange, matching map legend).</li>
+<li><strong>Length:</strong> Horizontal extent of each line encodes fire duration.</li>
 </ul></li>
-<li>Tooltips:
+<li><strong>Tooltips:</strong>
 <ul>
 <li>Fire ID or name</li>
 <li>Start date</li>
@@ -288,18 +289,18 @@ ul.task-list li input[type="checkbox"] {
 <li>Season</li>
 </ul></li>
 </ul></li>
-<li><p>Chart 3 – Seasonal Distribution of Area Burned by Province (Bottom Right):</p>
+<li><p><strong>Chart 3 – Seasonal Distribution of Area Burned by Province (Bottom Right):</strong></p>
 <ul>
-<li>Mark: Stacked bar chart with rectangle marks.</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Stacked bar chart with rectangle marks.</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Province/Agency.</li>
-<li>Position (Y): Percentage of Total Area (0–100%), showing proportion of burned area.</li>
-<li>Color: Season (Spring = green, Summer = yellow, Fall = orange), using same encoding as other views.</li>
-<li>Height: Segment height within each stacked bar encodes the percentage of total area burned in that season.</li>
+<li><strong>Position (X):</strong> Province/Agency.</li>
+<li><strong>Position (Y):</strong> Percentage of Total Area (0–100%), showing proportion of burned area.</li>
+<li><strong>Color:</strong> Season (Spring = green, Summer = yellow, Fall = orange), using same encoding as other views.</li>
+<li><strong>Height:</strong> Segment height within each stacked bar encodes the percentage of total area burned in that season.</li>
 </ul></li>
-<li>Layout: 100% stacked bars normalize to total area burned per province, enabling direct comparison of seasonal composition.</li>
-<li>Tooltips (inferred):
+<li><strong>Layout:</strong> 100% stacked bars normalize to total area burned per province, enabling direct comparison of seasonal composition.</li>
+<li><strong>Tooltips (inferred):</strong>
 <ul>
 <li>Province/Agency</li>
 <li>Season</li>
@@ -359,7 +360,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Feedback:</strong>
 <ul>
 <li>Click season in legend to toggle on/off</li>
-<li>Deselected seasons: circles removed from map, lines removed from timeline, segments excluded from bars</li>
+<li><strong>Deselected seasons:</strong> circles removed from map, lines removed from timeline, segments excluded from bars</li>
 <li>Legend items for deselected seasons appear grayed out</li>
 <li>Stacked bars re-normalize to show only selected seasons</li>
 </ul></li>
@@ -384,18 +385,18 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="critique-of-view-1">Critique of View 1</h3>
 <p><strong>Strengths:</strong></p>
 <ol type="1">
-<li><p><strong>Multi-perspective analysis</strong>: Combines three complementary views (geographic, temporal, compositional) to tell a complete story about wildfire patterns, allows users to see where fires occur, when they burn, and how seasons differ across regions.</p></li>
-<li><p><strong>Effective geographic encoding</strong>: The map with proportional circles immediately reveals hotspot regions (notably the western provinces and territories), making spatial patterns instantly recognizable.</p></li>
-<li><p><strong>Coordinated interaction design</strong>: Province selection on the map dynamically filters the duration timeline, allowing users to drill down from national overview to region-specific temporal patterns without losing context.</p></li>
-<li><p><strong>Consistent visual encoding</strong>: Season colors (blue/green/yellow/brown) are maintained across all three views, reducing cognitive load and enabling rapid pattern matching across visualizations.</p></li>
-<li><p><strong>Clear temporal patterns</strong>: The duration timeline effectively shows fire seasonality—the clustering of yellow (summer) fires in mid-year is immediately obvious, as is the relative scarcity of winter fires.</p></li>
-<li><p><strong>Normalized comparison</strong>: The 100% stacked bars enable fair comparison of seasonal composition across provinces despite vastly different total areas burned (e.g., comparing Yukon to Alberta).</p></li>
+<li><p><strong>Multi-perspective analysis:</strong> Combines three complementary views (geographic, temporal, compositional) to tell a complete story about wildfire patterns, allows users to see where fires occur, when they burn, and how seasons differ across regions.</p></li>
+<li><p><strong>Effective geographic encoding:</strong> The map with proportional circles immediately reveals hotspot regions (notably the western provinces and territories), making spatial patterns instantly recognizable.</p></li>
+<li><p><strong>Coordinated interaction design:</strong> Province selection on the map dynamically filters the duration timeline, allowing users to drill down from national overview to region-specific temporal patterns without losing context.</p></li>
+<li><p><strong>Consistent visual encoding:</strong> Season colors (blue/green/yellow/brown) are maintained across all three views, reducing cognitive load and enabling rapid pattern matching across visualizations.</p></li>
+<li><p><strong>Clear temporal patterns:</strong> The duration timeline effectively shows fire seasonality—the clustering of yellow (summer) fires in mid-year is immediately obvious, as is the relative scarcity of winter fires.</p></li>
+<li><p><strong>Normalized comparison:</strong> The 100% stacked bars enable fair comparison of seasonal composition across provinces despite vastly different total areas burned (e.g., comparing Yukon to Alberta).</p></li>
 </ol>
 <p><strong>Weaknesses:</strong></p>
 <ol type="1">
-<li><p><strong>Overlapping circles obscure data</strong>: On the map, many fire circles overlap heavily in dense regions (Saskatchewan, Alberta, Northwest Territories), making it impossible to accurately count fires or assess individual fire sizes. Smaller fires beneath larger ones become completely hidden.</p></li>
-<li><p><strong>Limited temporal precision</strong>: The duration timeline, while showing general patterns, suffers from overplotting. Many horizontal lines of similar color stack on top of each other, making it difficult to distinguish individual fires or accurately read start/end dates.</p></li>
-<li><p><strong>No context for fire duration</strong>: The timeline shows when fires burned but doesn’t help users understand what constitutes a “normal” fire duration vs.&nbsp;an exceptionally long-burning fire—there’s no reference line or annotation for typical duration ranges.</p></li>
+<li><p><strong>Overlapping circles obscure data:</strong> On the map, many fire circles overlap heavily in dense regions (Saskatchewan, Alberta, Northwest Territories), making it impossible to accurately count fires or assess individual fire sizes. Smaller fires beneath larger ones become completely hidden.</p></li>
+<li><p><strong>Limited temporal precision:</strong> The duration timeline, while showing general patterns, suffers from overplotting. Many horizontal lines of similar color stack on top of each other, making it difficult to distinguish individual fires or accurately read start/end dates.</p></li>
+<li><p><strong>No context for fire duration:</strong> The timeline shows when fires burned but doesn’t help users understand what constitutes a “normal” fire duration vs.&nbsp;an exceptionally long-burning fire—there’s no reference line or annotation for typical duration ranges.</p></li>
 </ol>
 </section>
 <section id="original-demonstration" class="level3">
@@ -409,15 +410,15 @@ ul.task-list li input[type="checkbox"] {
 <section id="low-level-tasks-1" class="level3">
 <h3 class="anchored" data-anchor-id="low-level-tasks-1">Low-Level Tasks</h3>
 <ul>
-<li>Tasks:
+<li><strong>Tasks:</strong>
 <ul>
-<li>Characterize Distribution (Temporal): How does average fire duration change across months and years?</li>
-<li>Characterize Distribution (Spatial): Which provinces/agencies experience longer or shorter fire durations?</li>
-<li>Compare: How do monthly duration patterns differ between provinces/agencies?</li>
-<li>Filter: Isolate specific years or provinces to examine duration trends in detail</li>
-<li>Identify Extremes: Which fires had the longest durations and when/where did they occur?</li>
-<li>Correlate: How does fire duration relate to fire size and temporal patterns?</li>
-<li>Derive (Regional Patterns): Observe relationships between geographic region, season, and fire duration/size</li>
+<li><strong>Characterize Distribution (Temporal):</strong> How does average fire duration change across months and years?</li>
+<li><strong>Characterize Distribution (Spatial):</strong> Which provinces/agencies experience longer or shorter fire durations?</li>
+<li><strong>Compare:</strong> How do monthly duration patterns differ between provinces/agencies?</li>
+<li><strong>Filter:</strong> Isolate specific years or provinces to examine duration trends in detail</li>
+<li><strong>Identify Extremes:</strong> Which fires had the longest durations and when/where did they occur?</li>
+<li><strong>Correlate:</strong> How does fire duration relate to fire size and temporal patterns?</li>
+<li><strong>Derive (Regional Patterns):</strong> Observe relationships between geographic region, season, and fire duration/size</li>
 </ul></li>
 </ul>
 <p>The year slider and radio buttons provide flexible temporal filtering, where users can examine single years for detailed patterns or aggregate all years to identify long-term trends.</p>
@@ -426,7 +427,7 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="view-description-1">View Description</h3>
 <p>The dashboard consists of three coordinated visualizations in a 2×1 grid layout.</p>
 <ul>
-<li>Chart 1 – Fire Duration Trends by Agency (Top):
+<li><strong>Chart 1 – Fire Duration Trends by Agency (Top):</strong>
 <ul>
 <li><strong>Mark:</strong> Line segments with circle marks at data points</li>
 <li><strong>Channels Exploited:</strong>
@@ -445,7 +446,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Sample size</li>
 </ul></li>
 </ul></li>
-<li>Chart 2 – Average Fire Duration by Province/Agency (Bottom Left):
+<li><strong>Chart 2 – Average Fire Duration by Province/Agency (Bottom Left):</strong>
 <ul>
 <li><strong>Mark:</strong> Horizontal bar marks</li>
 <li><strong>Channels Exploited:</strong>
@@ -464,7 +465,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Deviation from average</li>
 </ul></li>
 </ul></li>
-<li>Chart 3 – Fire Duration and Size Distribution Throughout the Year (Bottom Right):
+<li><strong>Chart 3 – Fire Duration and Size Distribution Throughout the Year (Bottom Right):</strong>
 <ul>
 <li><strong>Mark:</strong> Circle marks (scatter plot)</li>
 <li><strong>Channels Exploited:</strong>
@@ -515,8 +516,8 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Scope:</strong> Global filter across all three views</li>
 <li><strong>Feedback:</strong>
 <ul>
-<li>“Selected Year” mode: displays only data from year slider position</li>
-<li>“All Years” mode: aggregates data across entire dataset</li>
+<li><strong>“Selected Year” mode:</strong> displays only data from year slider position</li>
+<li><strong>“All Years” mode:</strong> aggregates data across entire dataset</li>
 <li>All visualizations update to reflect selected aggregation level</li>
 <li>Bar chart reference line adjusts accordingly</li>
 </ul></li>
@@ -560,16 +561,16 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="critique-of-view-1-1">Critique of View 1</h3>
 <p><strong>Strengths:</strong></p>
 <ol type="1">
-<li><p><strong>Clear temporal patterns through small multiples</strong>: The faceted line charts effectively reveal monthly duration trends for each province/agency, making it easy to identify seasonal peaks (e.g., early summer in Alberta, late summer in Yukon) and compare timing patterns across regions at a glance.</p></li>
-<li><p><strong>Meaningful reference line</strong>: The red vertical line in the bar chart marking “Average duration of year 2008” provides immediate context for interpreting whether each province’s fires burn longer or shorter than the national average, addressing a key analytical question.</p></li>
-<li><p><strong>Regional color grouping</strong>: Color-coding by broader geographic regions (North, West, East, Parks Canada) rather than individual provinces reduces visual clutter and helps users recognize macro-level patterns while still maintaining province-level detail.</p></li>
-<li><p><strong>Flexible temporal filtering</strong>: The combination of year slider and “Selected Year”/“All Years” radio buttons provides both detailed single-year analysis and long-term aggregated views, supporting different analytical workflows.</p></li>
+<li><p><strong>Clear temporal patterns through small multiples:</strong> The faceted line charts effectively reveal monthly duration trends for each province/agency, making it easy to identify seasonal peaks (e.g., early summer in Alberta, late summer in Yukon) and compare timing patterns across regions at a glance.</p></li>
+<li><p><strong>Meaningful reference line:</strong> The red vertical line in the bar chart marking “Average duration of year 2008” provides immediate context for interpreting whether each province’s fires burn longer or shorter than the national average, addressing a key analytical question.</p></li>
+<li><p><strong>Regional color grouping:</strong> Color-coding by broader geographic regions (North, West, East, Parks Canada) rather than individual provinces reduces visual clutter and helps users recognize macro-level patterns while still maintaining province-level detail.</p></li>
+<li><p><strong>Flexible temporal filtering:</strong> The combination of year slider and “Selected Year”/“All Years” radio buttons provides both detailed single-year analysis and long-term aggregated views, supporting different analytical workflows.</p></li>
 </ol>
 <p><strong>Weaknesses:</strong></p>
 <ol type="1">
-<li><p><strong>Overplotting obscures individual fires</strong>: In the scatter plot, dense clusters of overlapping circles (particularly green points in July–August) make it impossible to accurately count fires or distinguish individual events, similar to the map problem in View 1.</p></li>
-<li><p><strong>Missing severity context in bar chart</strong>: While the bar chart shows mean duration by province, it doesn’t indicate whether this is driven by many medium-duration fires or a few extreme outliers. No error bars, quartile ranges, or distribution indicators are provided.</p></li>
-<li><p><strong>Inconsistent temporal scales</strong>: The small multiples span January–December (12 months), but the scatter plot only shows May–November (~6 months), creating confusion about whether early/late season fires are absent or simply not displayed. This mismatch makes cross-view comparison difficult.</p></li>
+<li><p><strong>Overplotting obscures individual fires:</strong> In the scatter plot, dense clusters of overlapping circles (particularly green points in July–August) make it impossible to accurately count fires or distinguish individual events, similar to the map problem in View 1.</p></li>
+<li><p><strong>Missing severity context in bar chart:</strong> While the bar chart shows mean duration by province, it doesn’t indicate whether this is driven by many medium-duration fires or a few extreme outliers. No error bars, quartile ranges, or distribution indicators are provided.</p></li>
+<li><p><strong>Inconsistent temporal scales:</strong> The small multiples span January–December (12 months), but the scatter plot only shows May–November (~6 months), creating confusion about whether early/late season fires are absent or simply not displayed. This mismatch makes cross-view comparison difficult.</p></li>
 </ol>
 
 

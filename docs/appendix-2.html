@@ -235,16 +235,16 @@ ul.task-list li input[type="checkbox"] {
 <section id="low-level-tasks" class="level3">
 <h3 class="anchored" data-anchor-id="low-level-tasks">Low-Level Tasks</h3>
 <ul>
-<li>Tasks:
+<li><strong>Tasks:</strong>
 <ul>
-<li>Characterize Distribution (Fire Event Frequency): How are fire events distributed geographically across Canada?</li>
-<li>Compare (Regional Differences): How does fire activity differ between provinces in terms of fire cause?</li>
-<li>Characterize (Cause Composition): What is the distribution of fire causes within a selected province?</li>
-<li>Compare (Regional Fire Cause Contrast): How does the proportion of different fire causes differ within a province?</li>
-<li>Filter (Temporal Exploration): How does the spatial distribution of fire events change from 1940 to 2023?</li>
-<li>Find Anomalies (Spatial-Temporal): Which provinces show unusually high or unusually low fire activity in certain years?</li>
-<li>Identify Outliers (Cause Frequency): Are there provinces where a single fire cause overwhelmingly dominates compared to others?</li>
-<li>Cluster (Spatial Patterns): Do clusters of high fire activity appear in certain regions during specific years?</li>
+<li><strong>Characterize Distribution (Fire Event Frequency):</strong> How are fire events distributed geographically across Canada?</li>
+<li><strong>Compare (Regional Differences):</strong> How does fire activity differ between provinces in terms of fire cause?</li>
+<li><strong>Characterize (Cause Composition):</strong> What is the distribution of fire causes within a selected province?</li>
+<li><strong>Compare (Regional Fire Cause Contrast):</strong> How does the proportion of different fire causes differ within a province?</li>
+<li><strong>Filter (Temporal Exploration):</strong> How does the spatial distribution of fire events change from 1940 to 2023?</li>
+<li><strong>Find Anomalies (Spatial-Temporal):</strong> Which provinces show unusually high or unusually low fire activity in certain years?</li>
+<li><strong>Identify Outliers (Cause Frequency):</strong> Are there provinces where a single fire cause overwhelmingly dominates compared to others?</li>
+<li><strong>Cluster (Spatial Patterns):</strong> Do clusters of high fire activity appear in certain regions during specific years?</li>
 </ul></li>
 </ul>
 </section>
@@ -252,30 +252,30 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="view-description">View Description</h3>
 <ul>
 <li><p>This view consists of two visualizations arranged in a left–right layout:</p></li>
-<li><p>Chart 1 – Layered Geographic Point Map (Left):</p>
+<li><p><strong>Chart 1 – Layered Geographic Point Map (Left):</strong></p>
 <ul>
-<li>Mark: Filled geographic shapes (provinces) + point marks (individual fire events)</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Filled geographic shapes (provinces) + point marks (individual fire events)</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X, Y): Latitude &amp; longitude - quantitative spatial encoding that accurately places fire events geographically.</li>
-<li>Color (Province fill): Selection state (full highlight for selected province; muted gray for others).</li>
-<li>Color (Fire points): Fire cause (nominal).</li>
-<li>Opacity: Used to fade points outside the selected province or year.</li>
-<li>Tooltip (point): Display summary information about year, month, cause, fire size, and agency/province.</li>
+<li><strong>Position (X, Y):</strong> Latitude &amp; longitude - quantitative spatial encoding that accurately places fire events geographically.</li>
+<li><strong>Color (Province fill):</strong> Selection state (full highlight for selected province; muted gray for others).</li>
+<li><strong>Color (Fire points):</strong> Fire cause (nominal).</li>
+<li><strong>Opacity:</strong> Used to fade points outside the selected province or year.</li>
+<li><strong>Tooltip (point):</strong> Display summary information about year, month, cause, fire size, and agency/province.</li>
 </ul></li>
 </ul></li>
-<li><p>Chart 2 - Fire Cause Frequency Bar Chart (Right):</p>
+<li><p><strong>Chart 2 - Fire Cause Frequency Bar Chart (Right):</strong></p>
 <ul>
-<li>Mark: Bar</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Bar</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Fire cause (nominal).</li>
-<li>Position (Y): Frequency of fire cause (quantitative).</li>
-<li>Color: Fire cause (nominal).</li>
-<li>Tooltip: Display summary information about cause, frequency, and average fire size.</li>
+<li><strong>Position (X):</strong> Fire cause (nominal).</li>
+<li><strong>Position (Y):</strong> Frequency of fire cause (quantitative).</li>
+<li><strong>Color:</strong> Fire cause (nominal).</li>
+<li><strong>Tooltip:</strong> Display summary information about cause, frequency, and average fire size.</li>
 </ul></li>
 </ul></li>
-<li><p>Suitability: These choices are well-suited for the intended analytic tasks because:</p>
+<li><p><strong>Suitability:</strong> These choices are well-suited for the intended analytic tasks because:</p>
 <ul>
 <li>Geographic map captures spatial fire patterns and enables clear comparison of where events occur across provinces.</li>
 <li>Point marks encode individual fire events and provides precise geographic placement of each record on the map.</li>
@@ -289,59 +289,59 @@ ul.task-list li input[type="checkbox"] {
 <section id="interaction-and-characteristics" class="level3">
 <h3 class="anchored" data-anchor-id="interaction-and-characteristics">Interaction and Characteristics</h3>
 <ul>
-<li>Province Selection (Click):
+<li><strong>Province Selection (Click):</strong>
 <ul>
-<li>Type: Point selection on categorical geographic units (province polygons).</li>
-<li>Scope: Affects both the geographic fire-event map and the fire-cause summary bar chart.</li>
-<li>Feedback:
+<li><strong>Type:</strong> Point selection on categorical geographic units (province polygons).</li>
+<li><strong>Scope:</strong> Affects both the geographic fire-event map and the fire-cause summary bar chart.</li>
+<li><strong>Feedback:</strong>
 <ul>
 <li>Selected provinces are highlighted in yellow/gold and others become muted gray.</li>
 <li>Only fire events from the selected province(s) remain fully visible.</li>
 <li>The bar chart updates to show cause distribution within the selected province(s).</li>
 </ul></li>
-<li>Enables:
+<li><strong>Enables:</strong>
 <ul>
 <li>Linking spatial patterns with cause patterns of the selected provinces, which ensures users focus on a single region without losing the broader spatial details.</li>
 <li>Allows users to look closely at one selected province and see a detailed breakdown of fire events by cause.</li>
 <li>Filters the data and understands how different fire causes contribute to the overall distribution in that province.</li>
 </ul></li>
 </ul></li>
-<li>Cause Selection (Click):
+<li><strong>Cause Selection (Click):</strong>
 <ul>
-<li>Type: Point selection on fire cause</li>
-<li>Scope: Affects the points on the map.</li>
-<li>Feedback: When a cause is clicked in the bar chart, all fire events with that cause are highlighted in their assigned color on the map. The non-selected fire events fade on the map.</li>
-<li>Enables:
+<li><strong>Type:</strong> Point selection on fire cause</li>
+<li><strong>Scope:</strong> Affects the points on the map.</li>
+<li><strong>Feedback:</strong> When a cause is clicked in the bar chart, all fire events with that cause are highlighted in their assigned color on the map. The non-selected fire events fade on the map.</li>
+<li><strong>Enables:</strong>
 <ul>
 <li>Allows users to directly compare the spatial distribution of fires by cause.</li>
 <li>Makes it easy to spot geographic clustering for each cause (e.g., lightning-heavy regions).</li>
 </ul></li>
 </ul></li>
-<li>Year Slider (Global Temporal Control):
+<li><strong>Year Slider (Global Temporal Control):</strong>
 <ul>
-<li>Type: Numeric/temporal parameter bound to a slider.</li>
-<li>Scope: Filters both map points and bar-chart counts.</li>
-<li>Feedback:
+<li><strong>Type:</strong> Numeric/temporal parameter bound to a slider.</li>
+<li><strong>Scope:</strong> Filters both map points and bar-chart counts.</li>
+<li><strong>Feedback:</strong>
 <ul>
 <li>Fire points on the map update instantly to reflect the chosen year (i.e., only the fire events that happened in the selected year are presented on the map).</li>
 <li>The bar chart redisplays cause frequency for that year.</li>
 </ul></li>
-<li>Enables:
+<li><strong>Enables:</strong>
 <ul>
 <li>Allows users to explore how the spatial distribution of fire events changes year by year.</li>
 <li>Helps users focus on the frequency distribution of the selected provinces within a specific year by updating the bar chart</li>
 </ul></li>
 </ul></li>
-<li>Show All Years Checkbox (Global Override):
+<li><strong>Show All Years Checkbox (Global Override):</strong>
 <ul>
-<li>Type: Boolean parameter with checkbox binding.</li>
-<li>Scope: Overrides temporal filtering for all charts.</li>
-<li>Feedback:
+<li><strong>Type:</strong> Boolean parameter with checkbox binding.</li>
+<li><strong>Scope:</strong> Overrides temporal filtering for all charts.</li>
+<li><strong>Feedback:</strong>
 <ul>
 <li>When unchecked, charts revert to year-specific filtering, making the year slider workable.</li>
 <li>When checked, the overall distribution of fire events is shown simultaneously, and it overrides the year slider (i.e., the year slider will not work if this checkbox is checked).</li>
 </ul></li>
-<li>Enables:
+<li><strong>Enables:</strong>
 <ul>
 <li>Provides an overview of the spatial distribution of fire events from 1940 to 2023 within the sample.</li>
 <li>Allows quick comparison between overall long-term patterns and patterns from individual years.</li>
@@ -359,7 +359,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="critique-of-view" class="level3">
 <h3 class="anchored" data-anchor-id="critique-of-view">Critique of View</h3>
 <ul>
-<li>Strengths:
+<li><strong>Strengths:</strong>
 <ul>
 <li>The format is visually engaging, which helps maintain user attention and supports smoother exploration of the different patterns in the data.</li>
 <li>The map places each fire event at its real latitude and longitude, making it easy for users to compare regions and understand the spatial patterns.</li>
@@ -370,7 +370,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Users can choose to view either the overall distribution or the detailed distribution for a specific year, depending on what they prefer to explore.</li>
 <li>The ability to click either a cause in the bar chart or a fire event on the map and have both views update simultaneously creates a strong sense of coordination between spatial and categorical attributes. This reduces cognitive load by eliminating the need for users to manually cross-reference causes between views.</li>
 </ul></li>
-<li>Weaknesses:
+<li><strong>Weaknesses:</strong>
 <ul>
 <li>In high-density regions (like BC and AB), many points appear very close to each other, making it difficult to distinguish individual fire events or inspect them by hovering.</li>
 <li>Fire events from non-selected provinces remain visible and can still be inspected by hovering, which may distract users and affect how they perceive the fire events within the selected province.</li>
@@ -393,19 +393,19 @@ ul.task-list li input[type="checkbox"] {
 <section id="low-level-tasks-1" class="level3">
 <h3 class="anchored" data-anchor-id="low-level-tasks-1">Low-Level Tasks</h3>
 <ul>
-<li>Tasks:
+<li><strong>Tasks:</strong>
 <ul>
-<li>Characterize Distribution (Severity Patterns): How are wildfire sizes distributed across provinces and fire causes?</li>
-<li>Compare (Regional Severity Differences): How does the average fire size vary across different provinces?</li>
-<li>Compare (Cause-Based Severity): How do fire sizes differ between human-caused, natural, prescribed burn, re-ignition, and unknown causes?</li>
-<li>Characterize (Extreme Events): What do the most extreme fire events look like in terms of size, and where do they occur?</li>
-<li>Identify Outliers (Extreme Fires): Are there provinces or causes that contain unusually large or unexpected fires compared to national patterns?</li>
-<li>Cluster (Severity Patterns Across Regions): Do provinces form natural groupings based on average fire size?</li>
-<li>Cluster (Cause-Based Severity Patterns): Do certain fire causes consistently result in larger or smaller fires?</li>
-<li>Filter (Severity-Based Exploration): How do severity categories (e.g., small, medium, large, extreme) help reveal different trends in fire size?</li>
-<li>Find Anomalies (Unexpected Patterns): Which provinces or causes show severity trends that deviate from the expected national pattern?</li>
-<li>Determine Range (Severity Distribution Insight): What is the range of fire sizes observed across regions and causes?</li>
-<li>Summarize (Severity Overview): What are the overall national trends in wildfire severity regardless of region or cause?</li>
+<li><strong>Characterize Distribution (Severity Patterns):</strong> How are wildfire sizes distributed across provinces and fire causes?</li>
+<li><strong>Compare (Regional Severity Differences):</strong> How does the average fire size vary across different provinces?</li>
+<li><strong>Compare (Cause-Based Severity):</strong> How do fire sizes differ between human-caused, natural, prescribed burn, re-ignition, and unknown causes?</li>
+<li><strong>Characterize (Extreme Events):</strong> What do the most extreme fire events look like in terms of size, and where do they occur?</li>
+<li><strong>Identify Outliers (Extreme Fires):</strong> Are there provinces or causes that contain unusually large or unexpected fires compared to national patterns?</li>
+<li><strong>Cluster (Severity Patterns Across Regions):</strong> Do provinces form natural groupings based on average fire size?</li>
+<li><strong>Cluster (Cause-Based Severity Patterns):</strong> Do certain fire causes consistently result in larger or smaller fires?</li>
+<li><strong>Filter (Severity-Based Exploration):</strong> How do severity categories (e.g., small, medium, large, extreme) help reveal different trends in fire size?</li>
+<li><strong>Find Anomalies (Unexpected Patterns):</strong> Which provinces or causes show severity trends that deviate from the expected national pattern?</li>
+<li><strong>Determine Range (Severity Distribution Insight):</strong> What is the range of fire sizes observed across regions and causes?</li>
+<li><strong>Summarize (Severity Overview):</strong> What are the overall national trends in wildfire severity regardless of region or cause?</li>
 </ul></li>
 </ul>
 </section>
@@ -413,42 +413,42 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="view-description-1">View Description</h3>
 <ul>
 <li><p>This view consists of three visualizations arranged in a vertical-plus-horizontal layout, with a jittered strip plot at the top and two bar charts placed side-by-side under the jittered strip plot.”</p></li>
-<li><p>Chart 1 - Jittered Strip Plot: Fire Size by Province (Top)</p>
+<li><p><strong>Chart 1 - Jittered Strip Plot: Fire Size by Province (Top)</strong></p>
 <ul>
-<li>Mark: Circle</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Circle</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Fire size (Quantitative), log-scale.</li>
-<li>Position (Y): Province/Agency (Nominal).</li>
-<li>Jitter yOffset: Makes individual points distinguishable, especially in dense provinces.</li>
-<li>Color: Fire Cause (Nominal).</li>
-<li>Tooltip: Display summary information about province/agency, fire cause, and fire size.</li>
-<li>Opacity: Full opacity for selected points and faded (opacity = 0) for non-selected points.</li>
+<li><strong>Position (X):</strong> Fire size (Quantitative), log-scale.</li>
+<li><strong>Position (Y):</strong> Province/Agency (Nominal).</li>
+<li><strong>Jitter yOffset:</strong> Makes individual points distinguishable, especially in dense provinces.</li>
+<li><strong>Color:</strong> Fire Cause (Nominal).</li>
+<li><strong>Tooltip:</strong> Display summary information about province/agency, fire cause, and fire size.</li>
+<li><strong>Opacity:</strong> Full opacity for selected points and faded (opacity = 0) for non-selected points.</li>
 </ul></li>
 </ul></li>
-<li><p>Chart 2 - Bar chart: Average Fire Size by Province (Bottom Left)</p>
+<li><p><strong>Chart 2 - Bar chart: Average Fire Size by Province (Bottom Left)</strong></p>
 <ul>
-<li>Mark: Bar</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Bar</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Average fire size (Quantitative).</li>
-<li>Position (Y): Province/agency (Nominal).</li>
-<li>Tooltip: Display summary information about province/agency and average fire size.</li>
-<li>Color: Use Altair default blue color for the selected province and gray for non-selected provinces.</li>
+<li><strong>Position (X):</strong> Average fire size (Quantitative).</li>
+<li><strong>Position (Y):</strong> Province/agency (Nominal).</li>
+<li><strong>Tooltip:</strong> Display summary information about province/agency and average fire size.</li>
+<li><strong>Color:</strong> Use Altair default blue color for the selected province and gray for non-selected provinces.</li>
 </ul></li>
 </ul></li>
-<li><p>Chart 3 - Lollipop Chart: Average Fire Size by Cause</p>
+<li><p><strong>Chart 3 - Lollipop Chart: Average Fire Size by Cause</strong></p>
 <ul>
-<li>Mark: Rule + Circle</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Rule + Circle</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Average fire size (Quantitative).</li>
-<li>Position (Y): Fire cause (Nominal).</li>
-<li>Color: Selected cause is shown in its cause-specific color, and non-selected causes are shown in gray.</li>
-<li>Tooltip: Display summary information about fire cause and its average fire size.</li>
+<li><strong>Position (X):</strong> Average fire size (Quantitative).</li>
+<li><strong>Position (Y):</strong> Fire cause (Nominal).</li>
+<li><strong>Color:</strong> Selected cause is shown in its cause-specific color, and non-selected causes are shown in gray.</li>
+<li><strong>Tooltip:</strong> Display summary information about fire cause and its average fire size.</li>
 </ul></li>
 </ul></li>
-<li><p>Suitability: These choices are well-suited for the intended analytic tasks because:</p>
+<li><p><strong>Suitability:</strong> These choices are well-suited for the intended analytic tasks because:</p>
 <ul>
 <li>The jittered strip plot allows users to identify outliers (extreme fire events) while still showing province-level distribution patterns.</li>
 <li>The province bar chart summarizes averages of fire size within each province, which supports regional comparison and shows whether a province tends to experience larger or smaller fires, on average.</li>
@@ -460,45 +460,46 @@ ul.task-list li input[type="checkbox"] {
 <section id="interaction-and-characteristics-1" class="level3">
 <h3 class="anchored" data-anchor-id="interaction-and-characteristics-1">Interaction and Characteristics</h3>
 <ul>
-<li>Interval Selection Brush (Shared Filter)
+<li><strong>Interval Selection Brush (Shared Filter)</strong>
 <ul>
-<li>Type: Interval Selection.</li>
-<li>Scope: Applies globally to all charts that include fire-size comparisons.</li>
-<li>Feedback: The bar chart and lollipop chart will reflect the observation being selected by the brush.</li>
-<li>Enables:
+<li><strong>Type:</strong> Interval Selection.</li>
+<li><strong>Scope:</strong> Applies globally to all charts that include fire-size comparisons.</li>
+<li><strong>Feedback:</strong> The bar chart and lollipop chart will reflect the observation being selected by the brush.</li>
+<li><strong>Enables:</strong>
 <ul>
 <li>Focuses on specific ranges (e.g., only small fires or only large/extreme events).</li>
 <li>Helps identify whether unusually severe fires cluster within certain provinces or causes.</li>
 </ul></li>
 </ul></li>
-<li>Cause Click Selection (Fire Cause Filters)
+<li><strong>Cause Click Selection (Fire Cause Filters)</strong><br>
+
 <ul>
-<li>Type: Single point selection on fire cause</li>
-<li>Scope: Affects the jitter strip and lollipop chart.</li>
-<li>Feedback: When a cause is clicked in the lollipop chart, all fire events with that cause are highlighted in their assigned color on the jitter strip plot. Causes that are not selected appear in gray in the lollipop chart, and all non-selected fire events become faded in the jitter strip plot.</li>
-<li>Enables:
+<li><strong>Type:</strong> Single point selection on fire cause</li>
+<li><strong>Scope:</strong> Affects the jitter strip and lollipop chart.</li>
+<li><strong>Feedback:</strong> When a cause is clicked in the lollipop chart, all fire events with that cause are highlighted in their assigned color on the jitter strip plot. Causes that are not selected appear in gray in the lollipop chart, and all non-selected fire events become faded in the jitter strip plot.</li>
+<li><strong>Enables:</strong>
 <ul>
 <li>Direct comparison across causes by isolating one cause at a time.</li>
 <li>Helps detect which categories produce unusually large or severe fires.</li>
 </ul></li>
 </ul></li>
-<li>Province Click Selection (Province/Agency Filters)
+<li><strong>Province Click Selection (Province/Agency Filters)</strong>
 <ul>
-<li>Type: Single province selection</li>
-<li>Scope: Affects the jitter strip and bar chart</li>
-<li>Feedback: When a province is clicked in the bar chart, all fire events from that province are highlighted on the jitter strip plot, while events from other provinces are faded. The selected province remains in the default blue color in the bar chart, and all unselected provinces appear in gray to emphasize the selection.</li>
-<li>Enables:
+<li><strong>Type:</strong> Single province selection</li>
+<li><strong>Scope:</strong> Affects the jitter strip and bar chart</li>
+<li><strong>Feedback:</strong> When a province is clicked in the bar chart, all fire events from that province are highlighted on the jitter strip plot, while events from other provinces are faded. The selected province remains in the default blue color in the bar chart, and all unselected provinces appear in gray to emphasize the selection.</li>
+<li><strong>Enables:</strong>
 <ul>
 <li>Regional comparisons on severity and fire size.</li>
 <li>Identification of provinces with extreme behavior compared to national patterns.</li>
 </ul></li>
 </ul></li>
-<li>Severity Dropdown (Global Severity Filters)
+<li><strong>Severity Dropdown (Global Severity Filters)</strong>
 <ul>
-<li>Type: Dropdown menu for switching between severity groups such as small, medium, large, or extreme fires.</li>
-<li>Scope: Filters every visualization based on the selected severity class.</li>
-<li>Feedback: Changing severity updates all charts instantly to show only events of that class. “Overall” returns all events with no severity restriction.</li>
-<li>Enables:
+<li><strong>Type:</strong> Dropdown menu for switching between severity groups such as small, medium, large, or extreme fires.</li>
+<li><strong>Scope:</strong> Filters every visualization based on the selected severity class.</li>
+<li><strong>Feedback:</strong> Changing severity updates all charts instantly to show only events of that class. “Overall” returns all events with no severity restriction.</li>
+<li><strong>Enables:</strong>
 <ul>
 <li>Comparison between small/medium/large/extreme fires.</li>
 <li>Supports analytic tasks focused on severity-specific patterns across regions and causes.</li>
@@ -515,7 +516,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="critique-of-view-1" class="level3">
 <h3 class="anchored" data-anchor-id="critique-of-view-1">Critique of View</h3>
 <ul>
-<li>Strengths:
+<li><strong>Strengths:</strong>
 <ul>
 <li>Users can see both the overall spread and the density of events across regions and causes.</li>
 <li>Supports both regional and cause-based comparisons, since province-level and cause-level summaries update in response to interactions.</li>
@@ -526,7 +527,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Opacity is used effectively for filtering, reducing clutter and making selected events more visually salient.</li>
 <li>Linked interactions across all three views help users connect individual events to broader provincial and cause-based patterns, improving interpretability.</li>
 </ul></li>
-<li>Weaknesses:
+<li><strong>Weaknesses:</strong>
 <ul>
 <li>Severity classes cannot be viewed side-by-side, so users must switch manually between categories, making direct comparison harder.</li>
 <li>The overall distribution contains many overlapping points, which can be overwhelming and harder to interpret without filtering.</li>

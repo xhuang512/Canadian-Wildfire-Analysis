@@ -14,14 +14,14 @@ toc-depth: 2
 
 ### Low-Level Tasks
 
-- Tasks:
-    - Characterize Distribution (Temporal): How does fie duration over the years vary?
-    - Characterize Distribution (Seasonal): Does fire duration vary over the seasons?
-    - Characterize Distribution (Spatial): Does different provinces differ in wildfire durations?
-    - Compare: How does fire frequency in different provinces compare to each other?
-    - Filter: Isolate fires from specific time periods or seasons and see their severity
-    - Correlate: How does the temporal pattern (year/month) correlate with fire severity?
-    - Derive (Fire Size by Location): Observe the relationship between fire duration, fire size and season.
+- **Tasks:**
+    - **Characterize Distribution (Temporal):** How does fie duration over the years vary?
+    - **Characterize Distribution (Seasonal):** Does fire duration vary over the seasons?
+    - **Characterize Distribution (Spatial):** Does different provinces differ in wildfire durations?
+    - **Compare:** How does fire frequency in different provinces compare to each other?
+    - **Filter:** Isolate fires from specific time periods or seasons and see their severity
+    - **Correlate:** How does the temporal pattern (year/month) correlate with fire severity?
+    - **Derive (Fire Size by Location):** Observe the relationship between fire duration, fire size and season.
 
 Coordinated interactions across the map, timeline, and bar chart help users link where fires occur, when they happen, and how intense they are. Map selections update the other views, enabling multi-dimensional exploration.The year slider filters all charts simultaneously, letting users shift from long-term trends to single-year details and quickly spot anomalies or unusually active seasons.
 
@@ -29,42 +29,42 @@ Coordinated interactions across the map, timeline, and bar chart help users link
 
 - The dashboard consists of three coordinated visualizations: one map view (top) and two analytical charts (bottom left and right).
 
-- Chart 1 – Interactive Fire Map (Top):
-        - Mark: Circle/Points.
-    - Channels Exploited:
-        - Position (X): Latitude coordinates defining Canadian provinces and territories.
-        - Position (Y): Longitude coordinates defining Canadian provinces and territories.
-        - Size: Circle area encodes fire size in hectares (Ha)
-        - Color: Hue encodes season (Winter = blue, Spring = green, Summer = yellow, Fall = orange).
-    - Tooltips:
+- **Chart 1 – Interactive Fire Map (Top):**
+    - **Mark:** Circle/Points.
+    - **Channels Exploited:**
+        - **Position (X):** Latitude coordinates defining Canadian provinces and territories.
+        - **Position (Y):** Longitude coordinates defining Canadian provinces and territories.
+        - **Size:** Circle area encodes fire size in hectares (Ha)
+        - **Color:** Hue encodes season (Winter = blue, Spring = green, Summer = yellow, Fall = orange).
+    - **Tooltips:**
         - Province
         - Fire size (Ha)
         - Duration (days)
         - Season
 
-- Chart 2 – Fire Duration Timeline by Season (Bottom Left):
-    - Mark: Horizontal line segments representing individual fire durations.
-    - Channels Exploited:
-        - Position (X): Date/time, showing temporal extent.
-        - Position (Y): Individual fires (stacked vertically to avoid overlap).
-        - Color: Season (Winter = blue, Spring = green, Summer = yellow, Fall = orange, matching map legend).
-        - Length: Horizontal extent of each line encodes fire duration.
-    - Tooltips:
+- **Chart 2 – Fire Duration Timeline by Season (Bottom Left):**
+    - **Mark:** Horizontal line segments representing individual fire durations.
+    - **Channels Exploited:**
+        - **Position (X):** Date/time, showing temporal extent.
+        - **Position (Y):** Individual fires (stacked vertically to avoid overlap).
+        - **Color:** Season (Winter = blue, Spring = green, Summer = yellow, Fall = orange, matching map legend).
+        - **Length:** Horizontal extent of each line encodes fire duration.
+    - **Tooltips:**
         - Fire ID or name
         - Start date
         - End date
         - Duration (days)
         - Season
 
-- Chart 3 – Seasonal Distribution of Area Burned by Province (Bottom Right):
-    - Mark: Stacked bar chart with rectangle marks.
-    - Channels Exploited:
-        - Position (X): Province/Agency.
-        - Position (Y): Percentage of Total Area (0–100%), showing proportion of burned area.
-        - Color: Season (Spring = green, Summer = yellow, Fall = orange), using same encoding as other views.
-        - Height: Segment height within each stacked bar encodes the percentage of total area burned in that season.
-    - Layout: 100% stacked bars normalize to total area burned per province, enabling direct comparison of seasonal composition.
-    - Tooltips (inferred):
+- **Chart 3 – Seasonal Distribution of Area Burned by Province (Bottom Right):**
+    - **Mark:** Stacked bar chart with rectangle marks.
+    - **Channels Exploited:**
+        - **Position (X):** Province/Agency.
+        - **Position (Y):** Percentage of Total Area (0–100%), showing proportion of burned area.
+        - **Color:** Season (Spring = green, Summer = yellow, Fall = orange), using same encoding as other views.
+        - **Height:** Segment height within each stacked bar encodes the percentage of total area burned in that season.
+    - **Layout:** 100% stacked bars normalize to total area burned per province, enabling direct comparison of seasonal composition.
+    - **Tooltips (inferred):**
         - Province/Agency
         - Season
         - Area burned (Ha)
@@ -105,7 +105,7 @@ Coordinated interactions across the map, timeline, and bar chart help users link
 * **Scope:** Global filter across all three views
 * **Feedback:**
   * Click season in legend to toggle on/off
-  * Deselected seasons: circles removed from map, lines removed from timeline, segments excluded from bars
+  * **Deselected seasons:** circles removed from map, lines removed from timeline, segments excluded from bars
   * Legend items for deselected seasons appear grayed out
   * Stacked bars re-normalize to show only selected seasons
 * **Enables:**
@@ -125,25 +125,25 @@ Coordinated interactions across the map, timeline, and bar chart help users link
 
 **Strengths:**
 
-1. **Multi-perspective analysis**: Combines three complementary views (geographic, temporal, compositional) to tell a complete story about wildfire patterns, allows users to see where fires occur, when they burn, and how seasons differ across regions.
+1. **Multi-perspective analysis:** Combines three complementary views (geographic, temporal, compositional) to tell a complete story about wildfire patterns, allows users to see where fires occur, when they burn, and how seasons differ across regions.
 
-2. **Effective geographic encoding**: The map with proportional circles immediately reveals hotspot regions (notably the western provinces and territories), making spatial patterns instantly recognizable.
+2. **Effective geographic encoding:** The map with proportional circles immediately reveals hotspot regions (notably the western provinces and territories), making spatial patterns instantly recognizable.
 
-3. **Coordinated interaction design**: Province selection on the map dynamically filters the duration timeline, allowing users to drill down from national overview to region-specific temporal patterns without losing context.
+3. **Coordinated interaction design:** Province selection on the map dynamically filters the duration timeline, allowing users to drill down from national overview to region-specific temporal patterns without losing context.
 
-4. **Consistent visual encoding**: Season colors (blue/green/yellow/brown) are maintained across all three views, reducing cognitive load and enabling rapid pattern matching across visualizations.
+4. **Consistent visual encoding:** Season colors (blue/green/yellow/brown) are maintained across all three views, reducing cognitive load and enabling rapid pattern matching across visualizations.
 
-5. **Clear temporal patterns**: The duration timeline effectively shows fire seasonality—the clustering of yellow (summer) fires in mid-year is immediately obvious, as is the relative scarcity of winter fires.
+5. **Clear temporal patterns:** The duration timeline effectively shows fire seasonality—the clustering of yellow (summer) fires in mid-year is immediately obvious, as is the relative scarcity of winter fires.
 
-6. **Normalized comparison**: The 100% stacked bars enable fair comparison of seasonal composition across provinces despite vastly different total areas burned (e.g., comparing Yukon to Alberta).
+6. **Normalized comparison:** The 100% stacked bars enable fair comparison of seasonal composition across provinces despite vastly different total areas burned (e.g., comparing Yukon to Alberta).
 
 **Weaknesses:**
 
-1. **Overlapping circles obscure data**: On the map, many fire circles overlap heavily in dense regions (Saskatchewan, Alberta, Northwest Territories), making it impossible to accurately count fires or assess individual fire sizes. Smaller fires beneath larger ones become completely hidden.
+1. **Overlapping circles obscure data:** On the map, many fire circles overlap heavily in dense regions (Saskatchewan, Alberta, Northwest Territories), making it impossible to accurately count fires or assess individual fire sizes. Smaller fires beneath larger ones become completely hidden.
 
-2. **Limited temporal precision**: The duration timeline, while showing general patterns, suffers from overplotting. Many horizontal lines of similar color stack on top of each other, making it difficult to distinguish individual fires or accurately read start/end dates.
+2. **Limited temporal precision:** The duration timeline, while showing general patterns, suffers from overplotting. Many horizontal lines of similar color stack on top of each other, making it difficult to distinguish individual fires or accurately read start/end dates.
 
-3. **No context for fire duration**: The timeline shows when fires burned but doesn't help users understand what constitutes a "normal" fire duration vs. an exceptionally long-burning fire—there's no reference line or annotation for typical duration ranges.
+3. **No context for fire duration:** The timeline shows when fires burned but doesn't help users understand what constitutes a "normal" fire duration vs. an exceptionally long-burning fire—there's no reference line or annotation for typical duration ranges.
 
 ### Original demonstration
 
@@ -155,14 +155,14 @@ Coordinated interactions across the map, timeline, and bar chart help users link
 
 ### Low-Level Tasks
 
-- Tasks:
-    - Characterize Distribution (Temporal): How does average fire duration change across months and years? 
-    - Characterize Distribution (Spatial): Which provinces/agencies experience longer or shorter fire durations? 
-    - Compare: How do monthly duration patterns differ between provinces/agencies? 
-    - Filter: Isolate specific years or provinces to examine duration trends in detail 
-    - Identify Extremes: Which fires had the longest durations and when/where did they occur? 
-    - Correlate: How does fire duration relate to fire size and temporal patterns? 
-    - Derive (Regional Patterns): Observe relationships between geographic region, season, and fire duration/size
+- **Tasks:**
+    - **Characterize Distribution (Temporal):** How does average fire duration change across months and years?
+    - **Characterize Distribution (Spatial):** Which provinces/agencies experience longer or shorter fire durations?
+    - **Compare:** How do monthly duration patterns differ between provinces/agencies?
+    - **Filter:** Isolate specific years or provinces to examine duration trends in detail
+    - **Identify Extremes:** Which fires had the longest durations and when/where did they occur?
+    - **Correlate:** How does fire duration relate to fire size and temporal patterns?
+    - **Derive (Regional Patterns):** Observe relationships between geographic region, season, and fire duration/size
 
 The year slider and radio buttons provide flexible temporal filtering, where users can examine single years for detailed patterns or aggregate all years to identify long-term trends.
 
@@ -170,7 +170,7 @@ The year slider and radio buttons provide flexible temporal filtering, where use
 
 The dashboard consists of three coordinated visualizations in a 2×1 grid layout.
 
-- Chart 1 – Fire Duration Trends by Agency (Top):
+- **Chart 1 – Fire Duration Trends by Agency (Top):**
   - **Mark:** Line segments with circle marks at data points
   - **Channels Exploited:**
       - **Position (X):** Month (January through December) on temporal axis
@@ -184,7 +184,7 @@ The dashboard consists of three coordinated visualizations in a 2×1 grid layout
       - Mean duration (days)
       - Sample size
 
-- Chart 2 – Average Fire Duration by Province/Agency (Bottom Left):
+- **Chart 2 – Average Fire Duration by Province/Agency (Bottom Left):**
   - **Mark:** Horizontal bar marks
   - **Channels Exploited:**
       - **Position (X):** Mean duration in days (0–34 days)
@@ -198,7 +198,7 @@ The dashboard consists of three coordinated visualizations in a 2×1 grid layout
       - Fire count
       - Deviation from average
 
-- Chart 3 – Fire Duration and Size Distribution Throughout the Year (Bottom Right):
+- **Chart 3 – Fire Duration and Size Distribution Throughout the Year (Bottom Right):**
   - **Mark:** Circle marks (scatter plot)
   - **Channels Exploited:**
       - **Position (X):** Date (May 01 through November 01)
@@ -233,8 +233,8 @@ The dashboard consists of three coordinated visualizations in a 2×1 grid layout
 * **Type:** Radio button selection between "Selected Year" and "All Years"
 * **Scope:** Global filter across all three views
 * **Feedback:**
-  * "Selected Year" mode: displays only data from year slider position
-  * "All Years" mode: aggregates data across entire dataset
+  * **"Selected Year" mode:** displays only data from year slider position
+  * **"All Years" mode:** aggregates data across entire dataset
   * All visualizations update to reflect selected aggregation level
   * Bar chart reference line adjusts accordingly
 * **Enables:**
@@ -266,18 +266,18 @@ The dashboard consists of three coordinated visualizations in a 2×1 grid layout
 ### Critique of View 1
 **Strengths:**
 
-1. **Clear temporal patterns through small multiples**: The faceted line charts effectively reveal monthly duration trends for each province/agency, making it easy to identify seasonal peaks (e.g., early summer in Alberta, late summer in Yukon) and compare timing patterns across regions at a glance.
+1. **Clear temporal patterns through small multiples:** The faceted line charts effectively reveal monthly duration trends for each province/agency, making it easy to identify seasonal peaks (e.g., early summer in Alberta, late summer in Yukon) and compare timing patterns across regions at a glance.
 
-2. **Meaningful reference line**: The red vertical line in the bar chart marking "Average duration of year 2008" provides immediate context for interpreting whether each province's fires burn longer or shorter than the national average, addressing a key analytical question.
+2. **Meaningful reference line:** The red vertical line in the bar chart marking "Average duration of year 2008" provides immediate context for interpreting whether each province's fires burn longer or shorter than the national average, addressing a key analytical question.
 
-3. **Regional color grouping**: Color-coding by broader geographic regions (North, West, East, Parks Canada) rather than individual provinces reduces visual clutter and helps users recognize macro-level patterns while still maintaining province-level detail.
+3. **Regional color grouping:** Color-coding by broader geographic regions (North, West, East, Parks Canada) rather than individual provinces reduces visual clutter and helps users recognize macro-level patterns while still maintaining province-level detail.
 
-4. **Flexible temporal filtering**: The combination of year slider and "Selected Year"/"All Years" radio buttons provides both detailed single-year analysis and long-term aggregated views, supporting different analytical workflows.
+4. **Flexible temporal filtering:** The combination of year slider and "Selected Year"/"All Years" radio buttons provides both detailed single-year analysis and long-term aggregated views, supporting different analytical workflows.
 
 **Weaknesses:**
 
-1. **Overplotting obscures individual fires**: In the scatter plot, dense clusters of overlapping circles (particularly green points in July–August) make it impossible to accurately count fires or distinguish individual events, similar to the map problem in View 1.
+1. **Overplotting obscures individual fires:** In the scatter plot, dense clusters of overlapping circles (particularly green points in July–August) make it impossible to accurately count fires or distinguish individual events, similar to the map problem in View 1.
 
-2. **Missing severity context in bar chart**: While the bar chart shows mean duration by province, it doesn't indicate whether this is driven by many medium-duration fires or a few extreme outliers. No error bars, quartile ranges, or distribution indicators are provided.
+2. **Missing severity context in bar chart:** While the bar chart shows mean duration by province, it doesn't indicate whether this is driven by many medium-duration fires or a few extreme outliers. No error bars, quartile ranges, or distribution indicators are provided.
 
-3. **Inconsistent temporal scales**: The small multiples span January–December (12 months), but the scatter plot only shows May–November (~6 months), creating confusion about whether early/late season fires are absent or simply not displayed. This mismatch makes cross-view comparison difficult.
+3. **Inconsistent temporal scales:** The small multiples span January–December (12 months), but the scatter plot only shows May–November (~6 months), creating confusion about whether early/late season fires are absent or simply not displayed. This mismatch makes cross-view comparison difficult.

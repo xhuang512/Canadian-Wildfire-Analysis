@@ -235,16 +235,16 @@ ul.task-list li input[type="checkbox"] {
 <section id="low-level-tasks" class="level3">
 <h3 class="anchored" data-anchor-id="low-level-tasks">Low-Level Tasks</h3>
 <ul>
-<li>Tasks:
+<li><strong>Tasks:</strong>
 <ul>
-<li>Characterize Distribution (Temporal): How does fire frequency distribute across years from 1950 to 2023?</li>
-<li>Characterize Distribution (Seasonal): How does fire count vary across months of the year?</li>
-<li>Characterize Distribution (Spatial): How are fires geographically distributed across Canadian provinces and territories from 1950 to 2023?</li>
-<li>Compare: How does fire frequency in different decades compare to each other?</li>
-<li>Filter: Isolate fires from specific time periods (decades or subset of years) or months to examine subset patterns</li>
-<li>Correlate: How does the temporal pattern (year/month) correlate with geographic distribution?</li>
-<li>Find Anomalies: Identify years or months with unusually high or low fire counts</li>
-<li>Derive (Fire Size by Location): Observe the relationship between fire location and fire size.</li>
+<li><strong>Characterize Distribution (Temporal):</strong> How does fire frequency distribute across years from 1950 to 2023?</li>
+<li><strong>Characterize Distribution (Seasonal):</strong> How does fire count vary across months of the year?</li>
+<li><strong>Characterize Distribution (Spatial):</strong> How are fires geographically distributed across Canadian provinces and territories from 1950 to 2023?</li>
+<li><strong>Compare:</strong> How does fire frequency in different decades compare to each other?</li>
+<li><strong>Filter:</strong> Isolate fires from specific time periods (decades or subset of years) or months to examine subset patterns</li>
+<li><strong>Correlate:</strong> How does the temporal pattern (year/month) correlate with geographic distribution?</li>
+<li><strong>Find Anomalies:</strong> Identify years or months with unusually high or low fire counts</li>
+<li><strong>Derive (Fire Size by Location):</strong> Observe the relationship between fire location and fire size.</li>
 </ul></li>
 </ul>
 </section>
@@ -252,38 +252,38 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="view-description">View Description</h3>
 <ul>
 <li>The dashboard consists of three coordinated visualizations arranged in a left panel (stacked vertically) and right panel layout.</li>
-<li>Chart 1 - Line Chart (Top Left):
+<li><strong>Chart 1 - Line Chart (Top Left):</strong>
 <ul>
-<li>Mark: Line with point marks</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Line with point marks</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Year (1950-2023) - quantitative, high precision for temporal comparison</li>
-<li>Position (Y): Fire count - quantitative, enables magnitude comparison</li>
-<li>Opacity: Decade selection state (full opacity for selected decade, reduced for others) - effectiveness for highlighting</li>
-<li>Color: Steelblue (constant) - categorical identity</li>
+<li><strong>Position (X):</strong> Year (1950-2023) - quantitative, high precision for temporal comparison</li>
+<li><strong>Position (Y):</strong> Fire count - quantitative, enables magnitude comparison</li>
+<li><strong>Opacity:</strong> Decade selection state (full opacity for selected decade, reduced for others) - effectiveness for highlighting</li>
+<li><strong>Color:</strong> Steelblue (constant) - categorical identity</li>
 </ul></li>
 </ul></li>
-<li>Chart 2 - Bar Chart (Bottom Left):
+<li><strong>Chart 2 - Bar Chart (Bottom Left):</strong>
 <ul>
-<li>Mark: Bar marks</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Bar marks</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Month (ordinal, 12 categories) - ordered temporal attribute</li>
-<li>Position (Y): Fire count - quantitative</li>
-<li>Opacity: Selection state (full for selected month, 0.5 for unselected)</li>
+<li><strong>Position (X):</strong> Month (ordinal, 12 categories) - ordered temporal attribute</li>
+<li><strong>Position (Y):</strong> Fire count - quantitative</li>
+<li><strong>Opacity:</strong> Selection state (full for selected month, 0.5 for unselected)</li>
 </ul></li>
 </ul></li>
-<li>Chart 3 - Geographic Map (Right):
+<li><strong>Chart 3 - Geographic Map (Right):</strong>
 <ul>
-<li>Marks: Geoshape (provinces) + Circle marks (fire locations)</li>
-<li>Channels Exploited:
+<li><strong>Marks:</strong> Geoshape (provinces) + Circle marks (fire locations)</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X, Y): Longitude/Latitude - spatial position</li>
-<li>Color (points): Fire size (log scale) with orange sequential scheme - quantitative encoding</li>
-<li>Color (provinces): Light gray background</li>
-<li>Stroke: Black boundaries between provinces</li>
-<li>Size: Constant circle size (15px) for visibility</li>
-<li>Opacity: 0.6 for points to handle overplotting</li>
+<li><strong>Position (X, Y):</strong> Longitude/Latitude - spatial position</li>
+<li><strong>Color (points):</strong> Fire size (log scale) with orange sequential scheme - quantitative encoding</li>
+<li><strong>Color (provinces):</strong> Light gray background</li>
+<li><strong>Stroke:</strong> Black boundaries between provinces</li>
+<li><strong>Size:</strong> Constant circle size (15px) for visibility</li>
+<li><strong>Opacity:</strong> 0.6 for points to handle overplotting</li>
 </ul></li>
 </ul></li>
 </ul>
@@ -291,41 +291,41 @@ ul.task-list li input[type="checkbox"] {
 <section id="interaction-and-characteristics" class="level3">
 <h3 class="anchored" data-anchor-id="interaction-and-characteristics">Interaction and Characteristics</h3>
 <ul>
-<li>Decade Filter (Dropdown Selection):
+<li><strong>Decade Filter (Dropdown Selection):</strong>
 <ul>
-<li>Type: Point selection with dropdown binding</li>
-<li>Scope: Global - affects all three views</li>
-<li>Feedback: Line chart points change opacity, all views filter data</li>
-<li>Characteristic: High-level filtering for temporal analysis</li>
+<li><strong>Type:</strong> Point selection with dropdown binding</li>
+<li><strong>Scope:</strong> Global - affects all three views</li>
+<li><strong>Feedback:</strong> Line chart points change opacity, all views filter data</li>
+<li><strong>Characteristic:</strong> High-level filtering for temporal analysis</li>
 </ul></li>
-<li>Brush Selection (Line Chart):
+<li><strong>Brush Selection (Line Chart):</strong>
 <ul>
-<li>Type: Interval selection on X-axis</li>
-<li>Scope: Affects bar chart and map (but not line chart itself)</li>
-<li>Feedback: Immediate visual filtering. Bar heights and map points along with a view in the line chart for what years you are selecting.</li>
-<li>Characteristic: Direct manipulation for precise temporal range selection</li>
-<li>Enables: Drill-down from year-level to month-level patterns</li>
+<li><strong>Type:</strong> Interval selection on X-axis</li>
+<li><strong>Scope:</strong> Affects bar chart and map (but not line chart itself)</li>
+<li><strong>Feedback:</strong> Immediate visual filtering. Bar heights and map points along with a view in the line chart for what years you are selecting.</li>
+<li><strong>Characteristic:</strong> Direct manipulation for precise temporal range selection</li>
+<li><strong>Enables:</strong> Drill-down from year-level to month-level patterns</li>
 </ul></li>
-<li>Month Click (Bar Chart):
+<li><strong>Month Click (Bar Chart):</strong>
 <ul>
-<li>Type: Point selection on categorical axis</li>
-<li>Scope: Affects line chart and map</li>
-<li>Feedback:
+<li><strong>Type:</strong> Point selection on categorical axis</li>
+<li><strong>Scope:</strong> Affects line chart and map</li>
+<li><strong>Feedback:</strong>
 <ul>
 <li>Selected bar gets full opacity (others 0.5)</li>
 <li>Line chart filters to show only that month’s yearly trend</li>
 <li>Map shows only fires from selected month</li>
 </ul></li>
-<li>Characteristic: Bi-directional interaction. Clicking month filters temporal view above it and vice versa.</li>
-<li>Enables: Cross-view coordination and seasonal analysis</li>
+<li><strong>Characteristic:</strong> Bi-directional interaction. Clicking month filters temporal view above it and vice versa.</li>
+<li><strong>Enables:</strong> Cross-view coordination and seasonal analysis</li>
 </ul></li>
-<li>Interaction Characteristics:
+<li><strong>Interaction Characteristics:</strong>
 <ul>
-<li>Coordinated Multiple Views: All three views are tightly coupled through shared selections</li>
-<li>Progressive Disclosure: Users can start with overview (all data) and progressively filter to specific subsets</li>
-<li>Reversibility: All selections can be cleared/changed</li>
-<li>Immediate Feedback: Visual responses occur instantaneously</li>
-<li>Cascading Filters: Multiple filters can be active simultaneously (decade AND brush AND month)</li>
+<li><strong>Coordinated Multiple Views:</strong> All three views are tightly coupled through shared selections</li>
+<li><strong>Progressive Disclosure:</strong> Users can start with overview (all data) and progressively filter to specific subsets</li>
+<li><strong>Reversibility:</strong> All selections can be cleared/changed</li>
+<li><strong>Immediate Feedback:</strong> Visual responses occur instantaneously</li>
+<li><strong>Cascading Filters:</strong> Multiple filters can be active simultaneously (decade AND brush AND month)</li>
 </ul></li>
 </ul>
 </section>
@@ -339,29 +339,29 @@ ul.task-list li input[type="checkbox"] {
 <section id="critique-of-dashboard-1" class="level3">
 <h3 class="anchored" data-anchor-id="critique-of-dashboard-1">Critique of Dashboard 1</h3>
 <ul>
-<li>Strengths:
+<li><strong>Strengths:</strong>
 <ol type="1">
-<li>Effective Multi-Scale Exploration: Supports analysis from decade-level down to specific month-year combinations</li>
-<li>Strong Spatial Context: Canadian map with province boundaries significantly improve geographic interpretation</li>
-<li>Coordinated Filtering: The interaction design allows complex queries (e.g., “Show July fires in the 1980s across Canada (and even within province)”)</li>
-<li>Clear Temporal Trends: Line chart effectively shows 70+ years of data without overwhelming the user</li>
-<li>Effective Use of Sample Filtering: The sample filter allows for users to take a closer look into trends, without being overwhelmed by ~20,000 points being plotted. The user is able to change the sample size ranging from n = 10,000 to as low as n = 500.</li>
+<li><strong>Effective Multi-Scale Exploration:</strong> Supports analysis from decade-level down to specific month-year combinations</li>
+<li><strong>Strong Spatial Context:</strong> Canadian map with province boundaries significantly improve geographic interpretation</li>
+<li><strong>Coordinated Filtering:</strong> The interaction design allows complex queries (e.g., “Show July fires in the 1980s across Canada (and even within province)”)</li>
+<li><strong>Clear Temporal Trends:</strong> Line chart effectively shows 70+ years of data without overwhelming the user</li>
+<li><strong>Effective Use of Sample Filtering:</strong> The sample filter allows for users to take a closer look into trends, without being overwhelmed by ~20,000 points being plotted. The user is able to change the sample size ranging from n = 10,000 to as low as n = 500.</li>
 </ol></li>
-<li>Weaknesses:
+<li><strong>Weaknesses:</strong>
 <ol type="1">
-<li>Overplotting on Map: Dense fire regions (BC, Alberta) show significant overplotting where individual points become indistinguishable. We could add a zoom/pan interaction or aggregation view for dense regions.
+<li><strong>Overplotting on Map:</strong> Dense fire regions (BC, Alberta) show significant overplotting where individual points become indistinguishable. We could add a zoom/pan interaction or aggregation view for dense regions.
 <ul>
-<li>Edit: I was able to solve this by adding a filter for sample size. Users can now choose to sample as low as n = 500 to see a closer inspection of individual points in hotspot regions.</li>
+<li><strong>Edit:</strong> I was able to solve this by adding a filter for sample size. Users can now choose to sample as low as n = 500 to see a closer inspection of individual points in hotspot regions.</li>
 </ul></li>
-<li>Line Chart: When month is selected, the line chart is quite messy due to some years having high counts of fires while others have low leading to large spikes/dips in the graph. Perhaps another bar chart is better for this type of view.</li>
-<li>Limited Province-Level Analysis: While provinces are visible, there’s no way to click a province to filter data. We could add a province selection interaction, but when I was testing this it took over 10+ minutes to load. Perhaps there is an easier way to optimize this.</li>
-<li>Bar Chart Scale Changes: When brushing, the Y-axis of the bar chart rescales, which can mislead comparisons. Not only that, but some months have extremely low counts (&lt;5) which makes it difficult for users to click on that bar since it is so small in comparison to other months (May-August)</li>
-<li>No Clear “Reset” Mechanism: Users must manually clear each selection by clicking outside on the main graph. We could add a “Reset All Filters” button which solves this.
+<li><strong>Line Chart:</strong> When month is selected, the line chart is quite messy due to some years having high counts of fires while others have low leading to large spikes/dips in the graph. Perhaps another bar chart is better for this type of view.</li>
+<li><strong>Limited Province-Level Analysis:</strong> While provinces are visible, there’s no way to click a province to filter data. We could add a province selection interaction, but when I was testing this it took over 10+ minutes to load. Perhaps there is an easier way to optimize this.</li>
+<li><strong>Bar Chart Scale Changes:</strong> When brushing, the Y-axis of the bar chart rescales, which can mislead comparisons. Not only that, but some months have extremely low counts (&lt;5) which makes it difficult for users to click on that bar since it is so small in comparison to other months (May-August)</li>
+<li><strong>No Clear “Reset” Mechanism:</strong> Users must manually clear each selection by clicking outside on the main graph. We could add a “Reset All Filters” button which solves this.
 <ul>
-<li>Edit: I have been unable to implement this, I believe this is a limitation of Altair.</li>
+<li><strong>Edit:</strong> I have been unable to implement this, I believe this is a limitation of Altair.</li>
 </ul></li>
 </ol></li>
-<li>Accessibility Issues:
+<li><strong>Accessibility Issues:</strong>
 <ol type="1">
 <li>Our colour scheme of oranges and blue may be challenging for colour-blind users. Perhaps we can add an option to change colours for different colour blind types.</li>
 </ol></li>
@@ -378,18 +378,18 @@ ul.task-list li input[type="checkbox"] {
 <section id="low-level-tasks-1" class="level3">
 <h3 class="anchored" data-anchor-id="low-level-tasks-1">Low-Level Tasks</h3>
 <ul>
-<li>Tasks:
+<li><strong>Tasks:</strong>
 <ul>
-<li>Characterize Distribution (Fire Size): How do fire sizes distribute across months? (mean vs median via boxplot statistics)</li>
-<li>Compare (Seasonal Size Patterns): How does the median fire size compare between summer months vs.&nbsp;other seasons?</li>
-<li>Identify Outliers: Which fires are extreme outliers in size for their respective months, pushing the mean higher?</li>
-<li>Characterize Distribution (Temporal - Report/Out Dates): How do fire report dates and extinguishment dates distribute across months?</li>
-<li>Correlate (Duration): How does the gap between reported and out dates correlate with month/season?</li>
-<li>Find Anomalies (Year-Month): Which year-month combinations have unusually high fire activity?</li>
-<li>Filter (Temporal): Examine specific decades or year-month combinations</li>
-<li>Cluster (Temporal Patterns): Identify clusters of high fire activity in the heatmap</li>
+<li><strong>Characterize Distribution (Fire Size):</strong> How do fire sizes distribute across months? (mean vs median via boxplot statistics)</li>
+<li><strong>Compare (Seasonal Size Patterns):</strong> How does the median fire size compare between summer months vs.&nbsp;other seasons?</li>
+<li><strong>Identify Outliers:</strong> Which fires are extreme outliers in size for their respective months, pushing the mean higher?</li>
+<li><strong>Characterize Distribution (Temporal - Report/Out Dates):</strong> How do fire report dates and extinguishment dates distribute across months?</li>
+<li><strong>Correlate (Duration):</strong> How does the gap between reported and out dates correlate with month/season?</li>
+<li><strong>Find Anomalies (Year-Month):</strong> Which year-month combinations have unusually high fire activity?</li>
+<li><strong>Filter (Temporal):</strong> Examine specific decades or year-month combinations</li>
+<li><strong>Cluster (Temporal Patterns):</strong> Identify clusters of high fire activity in the heatmap</li>
 </ul></li>
-<li>Suitability: This view is well-suited for these tasks because:
+<li><strong>Suitability:</strong> This view is well-suited for these tasks because:
 <ul>
 <li>Boxplot effectively shows distribution statistics (median, quartiles, median, outliers)</li>
 <li>Strip plot reveals inner-box fire patterns when toggled</li>
@@ -403,59 +403,59 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="view-description-1">View Description</h3>
 <ul>
 <li>The dashboard consists of three coordinated visualizations in a 2x1 grid layout (two charts on top, heatmap spanning bottom).</li>
-<li>Chart 1 - Fire Size Distribution (Top Left):
+<li><strong>Chart 1 - Fire Size Distribution (Top Left):</strong>
 <ul>
-<li>Toggle between two views:
+<li><strong>Toggle between two views:</strong>
 <ul>
-<li>Boxplot View (Default):
+<li><strong>Boxplot View (Default):</strong>
 <ul>
-<li>Mark: Box-and-whisker composite mark</li>
-<li>Channels:
+<li><strong>Mark:</strong> Box-and-whisker composite mark</li>
+<li><strong>Channels:</strong>
 <ul>
-<li>Position (X): Month (ordinal) - 12 categories</li>
-<li>Position (Y): Fire size in hectares (log scale) - quantitative</li>
-<li>Color (Box): Orange - categorical identity</li>
-<li>Color (Median): Red line - highlights central tendency</li>
-<li>Color (Outliers): Red dots - alerts to extreme values</li>
-<li>Length (Box): Interquartile range (25th-75th percentile)</li>
-<li>Length (Whiskers): 1.5*IQR extent</li>
+<li><strong>Position (X):</strong> Month (ordinal) - 12 categories</li>
+<li><strong>Position (Y):</strong> Fire size in hectares (log scale) - quantitative</li>
+<li><strong>Color (Box):</strong> Orange - categorical identity</li>
+<li><strong>Color (Median):</strong> Red line - highlights central tendency</li>
+<li><strong>Color (Outliers):</strong> Red dots - alerts to extreme values</li>
+<li><strong>Length (Box):</strong> Interquartile range (25th-75th percentile)</li>
+<li><strong>Length (Whiskers):</strong> 1.5*IQR extent</li>
 </ul></li>
 </ul></li>
-<li>Strip Plot View (Toggle On):
+<li><strong>Strip Plot View (Toggle On):</strong>
 <ul>
-<li>Mark: Circle marks (individual fires)</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Circle marks (individual fires)</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Jittered month position. Adds random offset to prevent overplotting</li>
-<li>Position (Y): Fire size (log scale) - quantitative</li>
-<li>Color: Firebrick (red) - categorical identity</li>
-<li>Opacity: 0.5 - manages overplotting for dense regions</li>
-<li>Size: 15px constant</li>
+<li><strong>Position (X):</strong> Jittered month position. Adds random offset to prevent overplotting</li>
+<li><strong>Position (Y):</strong> Fire size (log scale) - quantitative</li>
+<li><strong>Color:</strong> Firebrick (red) - categorical identity</li>
+<li><strong>Opacity:</strong> 0.5 - manages overplotting for dense regions</li>
+<li><strong>Size:</strong> 15px constant</li>
 </ul></li>
 </ul></li>
 </ul></li>
 </ul></li>
-<li>Chart 2 - Fire Lifecycle Timing (Top Right):
+<li><strong>Chart 2 - Fire Lifecycle Timing (Top Right):</strong>
 <ul>
-<li>Mark: Area marks (two overlaid)</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Area marks (two overlaid)</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Month (ordinal)</li>
-<li>Position (Y): Count of fires - quantitative</li>
-<li>Area/Color: Two categories - “Reported” (steelblue) and “Declared Out” (orange)</li>
-<li>Opacity: 0.4 for both - enables seeing overlap regions</li>
-<li>Stack: None. Areas overlay rather than stack, making it easier for comparison</li>
+<li><strong>Position (X):</strong> Month (ordinal)</li>
+<li><strong>Position (Y):</strong> Count of fires - quantitative</li>
+<li><strong>Area/Color:</strong> Two categories - “Reported” (steelblue) and “Declared Out” (orange)</li>
+<li><strong>Opacity:</strong> 0.4 for both - enables seeing overlap regions</li>
+<li><strong>Stack:</strong> None. Areas overlay rather than stack, making it easier for comparison</li>
 </ul></li>
 </ul></li>
-<li>Chart 3 - Fire Activity Heatmap (Bottom):
+<li><strong>Chart 3 - Fire Activity Heatmap (Bottom):</strong>
 <ul>
-<li>Mark: Rectangle marks</li>
-<li>Channels Exploited:
+<li><strong>Mark:</strong> Rectangle marks</li>
+<li><strong>Channels Exploited:</strong>
 <ul>
-<li>Position (X): Year (1950-2023) - Ordinal</li>
-<li>Position (Y): Month (ordinal) - 12 categories</li>
-<li>Color: Sequential orange scheme - fire count (quantitative)</li>
-<li>Opacity: Bimodal - full (1.0) for selected cells, very low (0.15) for non-selected</li>
+<li><strong>Position (X):</strong> Year (1950-2023) - Ordinal</li>
+<li><strong>Position (Y):</strong> Month (ordinal) - 12 categories</li>
+<li><strong>Color:</strong> Sequential orange scheme - fire count (quantitative)</li>
+<li><strong>Opacity:</strong> Bimodal - full (1.0) for selected cells, very low (0.15) for non-selected</li>
 </ul></li>
 </ul></li>
 </ul>
@@ -463,42 +463,42 @@ ul.task-list li input[type="checkbox"] {
 <section id="interaction-and-characteristics-1" class="level3">
 <h3 class="anchored" data-anchor-id="interaction-and-characteristics-1">Interaction and Characteristics</h3>
 <ul>
-<li>Interaction Techniques:
+<li><strong>Interaction Techniques:</strong>
 <ul>
-<li>Strip Plot View Toggle (Checkbox):
+<li><strong>Strip Plot View Toggle (Checkbox):</strong>
 <ul>
-<li>Type: Parameter-based view switching</li>
-<li>Control: Checkbox labeled “Show Individual Fires (Strip Plot)”</li>
-<li>Mechanism: Uses conditional opacity (0 vs 1) to hide/show layers</li>
-<li>Feedback: Instant transition between boxplot and strip views, allowing for inner-box inspection.</li>
-<li>Characteristic: Supports both overview (statistical summary) and detail (individual points) exploration</li>
+<li><strong>Type:</strong> Parameter-based view switching</li>
+<li><strong>Control:</strong> Checkbox labeled “Show Individual Fires (Strip Plot)”</li>
+<li><strong>Mechanism:</strong> Uses conditional opacity (0 vs 1) to hide/show layers</li>
+<li><strong>Feedback:</strong> Instant transition between boxplot and strip views, allowing for inner-box inspection.</li>
+<li><strong>Characteristic:</strong> Supports both overview (statistical summary) and detail (individual points) exploration</li>
 </ul></li>
-<li>Decade Filter (Dropdown):
+<li><strong>Decade Filter (Dropdown):</strong>
 <ul>
-<li>Type: Point selection with dropdown binding</li>
-<li>Scope: Global - affects all three charts</li>
-<li>Feedback: All charts filter to show only selected decade</li>
-<li>Characteristic: Temporal slicing for decade specific analysis</li>
+<li><strong>Type:</strong> Point selection with dropdown binding</li>
+<li><strong>Scope:</strong> Global - affects all three charts</li>
+<li><strong>Feedback:</strong> All charts filter to show only selected decade</li>
+<li><strong>Characteristic:</strong> Temporal slicing for decade specific analysis</li>
 </ul></li>
-<li>Heatmap Selection (Click):
+<li><strong>Heatmap Selection (Click):</strong>
 <ul>
-<li>Type: Point selection on two fields (<code>YEAR</code> and <code>MONTH</code>)</li>
-<li>Toggle: Allows multiple cells to be selected</li>
-<li>Scope: Affects boxplot/strip plot and area chart</li>
-<li>Feedback:
+<li><strong>Type:</strong> Point selection on two fields (<code>YEAR</code> and <code>MONTH</code>)</li>
+<li><strong>Toggle:</strong> Allows multiple cells to be selected</li>
+<li><strong>Scope:</strong> Affects boxplot/strip plot and area chart</li>
+<li><strong>Feedback:</strong>
 <ul>
 <li>Selected cells maintain full opacity</li>
 <li>Non-selected cells fade to 0.15 opacity</li>
 <li>Top charts filter to show only data from selected year-month combinations</li>
 </ul></li>
-<li>Characteristic: Enables precise temporal subset exploration</li>
+<li><strong>Characteristic:</strong> Enables precise temporal subset exploration</li>
 </ul></li>
 </ul></li>
-<li>Interaction Characteristics:
+<li><strong>Interaction Characteristics:</strong>
 <ul>
-<li>Visual Highlighting: Opacity changes provide clear feedback on selection state</li>
-<li>Multiple Selection Support: Heatmap allows shift+click for multi-cell selection</li>
-<li>Coordinated Views: All three charts respond to shared filters</li>
+<li><strong>Visual Highlighting:</strong> Opacity changes provide clear feedback on selection state</li>
+<li><strong>Multiple Selection Support:</strong> Heatmap allows shift+click for multi-cell selection</li>
+<li><strong>Coordinated Views:</strong> All three charts respond to shared filters</li>
 </ul></li>
 </ul>
 </section>
@@ -511,55 +511,55 @@ ul.task-list li input[type="checkbox"] {
 <section id="critique-of-view" class="level3">
 <h3 class="anchored" data-anchor-id="critique-of-view">Critique of View</h3>
 <ul>
-<li>Strengths:
+<li><strong>Strengths:</strong>
 <ul>
-<li>Useful Toggle Design: The boxplot/strip plot toggle supports both statistical overview and detailed inspection within the box.</li>
-<li>Log Scale Handling: Appropriate use of log scale that handles large outliers of fire size within a clear view.</li>
-<li>Overlaid Areas: Allows direct visual comparison of “Reported” vs “Out” peaks
+<li><strong>Useful Toggle Design:</strong> The boxplot/strip plot toggle supports both statistical overview and detailed inspection within the box.</li>
+<li><strong>Log Scale Handling:</strong> Appropriate use of log scale that handles large outliers of fire size within a clear view.</li>
+<li><strong>Overlaid Areas:</strong> Allows direct visual comparison of “Reported” vs “Out” peaks
 <ul>
 <li>Users can immediately see that “Out” dates lag “Reported” dates.</li>
 </ul></li>
-<li>Heatmap Pattern Recognition: The year-month heatmap reveals:
+<li><strong>Heatmap Pattern Recognition:</strong> The year-month heatmap reveals:
 <ul>
 <li>Seasonal consistency (May-August consistently darker)</li>
 <li>Year-over-year trends, allowing the user to see which years had problematic months.</li>
 <li>Anomalous events (specific year-month spikes)</li>
 </ul></li>
-<li>Use of Opacity: The opacity change (1.0 to 0.15) on heatmap selection provides visual feedback for the user so they know which month/year combo they selected.</li>
+<li><strong>Use of Opacity:</strong> The opacity change (1.0 to 0.15) on heatmap selection provides visual feedback for the user so they know which month/year combo they selected.</li>
 </ul></li>
-<li>Weaknesses:
+<li><strong>Weaknesses:</strong>
 <ul>
-<li>Limited Interactivity (By Design): Due to JavaScript errors with layered selections, the boxplot/strip plot cannot be clicked for month-based filtering
+<li><strong>Limited Interactivity (By Design):</strong> Due to JavaScript errors with layered selections, the boxplot/strip plot cannot be clicked for month-based filtering
 <ul>
-<li>Impact: Users cannot click “July” on the boxplot to filter the heatmap</li>
-<li>Trade-off Justification: Dr.&nbsp;K advised that I include the option to see within the box as a strip plot, I believe this is important as well because it allows the user to understand the density of points within the quartiles.</li>
-<li>Potential Solution: Another version could have alternative plots (separate charts rather than layers)</li>
+<li><strong>Impact:</strong> Users cannot click “July” on the boxplot to filter the heatmap</li>
+<li><strong>Trade-off Justification:</strong> Dr.&nbsp;K advised that I include the option to see within the box as a strip plot, I believe this is important as well because it allows the user to understand the density of points within the quartiles.</li>
+<li><strong>Potential Solution:</strong> Another version could have alternative plots (separate charts rather than layers)</li>
 </ul></li>
-<li>Strip Plot Overplotting: Even with jitter and opacity, high-density months (July/August) show severe overplotting
+<li><strong>Strip Plot Overplotting:</strong> Even with jitter and opacity, high-density months (July/August) show severe overplotting
 <ul>
-<li>Quantification: Large amounts of fires in peak months compressed into ~450px width</li>
-<li>Suggestion: Add sampling toggle for strip plot view</li>
+<li><strong>Quantification:</strong> Large amounts of fires in peak months compressed into ~450px width</li>
+<li><strong>Suggestion:</strong> Add sampling toggle for strip plot view</li>
 </ul></li>
-<li>Area Chart Interpretation: As mentioned before, some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the “Reported vs.&nbsp;Out” area chart. While it may seem like a lot of fires haven’t been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.
+<li><strong>Area Chart Interpretation:</strong> As mentioned before, some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the “Reported vs.&nbsp;Out” area chart. While it may seem like a lot of fires haven’t been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.
 <ul>
-<li>Suggestion: Remove this plot entirely, or only take fires that have valid report vs.&nbsp;out dates.</li>
+<li><strong>Suggestion:</strong> Remove this plot entirely, or only take fires that have valid report vs.&nbsp;out dates.</li>
 </ul></li>
-<li>Y-Axis Tick Clarity: Log scale ticks (0.0001, 0.001, 0.01, etc.) may confuse users unfamiliar with log scales
+<li><strong>Y-Axis Tick Clarity:</strong> Log scale ticks (0.0001, 0.001, 0.01, etc.) may confuse users unfamiliar with log scales
 <ul>
-<li>Suggestion: Add “small/medium/large” buckets / annotations or reference lines for fire size categories</li>
+<li><strong>Suggestion:</strong> Add “small/medium/large” buckets / annotations or reference lines for fire size categories</li>
 </ul></li>
-<li>Missing Duration Encoding: While the area chart shows reported vs.&nbsp;out dates, it doesn’t directly show fire duration
+<li><strong>Missing Duration Encoding:</strong> While the area chart shows reported vs.&nbsp;out dates, it doesn’t directly show fire duration
 <ul>
-<li>Observation: Duration must be mentally computed from the gap between curves</li>
-<li>Suggestion: Add a third line/area showing average duration by month</li>
+<li><strong>Observation:</strong> Duration must be mentally computed from the gap between curves</li>
+<li><strong>Suggestion:</strong> Add a third line/area showing average duration by month</li>
 </ul></li>
-<li>Heatmap Size: With 78 years, individual cells are very small.
+<li><strong>Heatmap Size:</strong> With 78 years, individual cells are very small.
 <ul>
-<li>Result: Difficult to click specific cells precisely</li>
-<li>Suggestion: Increase size of heatmap (which may require a larger screen) or add year range slider.</li>
+<li><strong>Result:</strong> Difficult to click specific cells precisely</li>
+<li><strong>Suggestion:</strong> Increase size of heatmap (which may require a larger screen) or add year range slider.</li>
 </ul></li>
 </ul></li>
-<li>Accessibility Limitations:
+<li><strong>Accessibility Limitations:</strong>
 <ul>
 <li>Orange sequential scheme may be problematic for colorblind users</li>
 <li>Log scale may be barrier for general audience <br></li>

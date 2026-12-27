@@ -2,36 +2,32 @@
 title: "Project Limitations"
 ---
 
-## Dataset Coverage
+## Dataset Coverage and Sampling
 
 The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset (n = 20,000) with observations between 1950 and 2023.
 
+The [fire severity analysis](lens2.qmd) uses a 20,000-record sample from a dataset of approximately 500,000 records. The sample may not fully represent Canada, especially the provinces intentionally excluded from this view.
+
 ## Missing and Inconsistent Records
 
-### Blake Taylor
+### Fire dates and duration
 
-Some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the "Reported vs. Out" area chart. While it may seem like a lot of fires haven't been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.
+The [fire size and timing analysis](lens1.qmd#dashboard-2) kept all fires in the “Reported vs. Out” area chart, including those with missing or invalid dates. A gap between the two curves may reflect incomplete reporting. It can make fires appear to have remained active even when their out dates were simply missing. Keeping those records visible highlights the importance of collecting reliable dates.
 
-### Chriscenci Susanto
+In the [duration analysis](lens4.qmd), some reported start dates (`REP_DATE`) and out dates (`OUT_DATE`) produced negative durations. The analysis treated these as data-entry errors and converted the durations to positive values.
 
-The dataset has a some faulty reported fire start date `REP_DATE` and reported fire out date `OUT_DATE` that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.
+### Fire types, responses, and protection zones
 
-### Daphne Tian
+The [response strategy analysis](lens3.qmd) relied on `FIRE_TYPE`, `RESPONSE`, and `PROTZONE` to compare how agencies responded to different fire types across protection zones. These fields contained abbreviations, numeric codes, conflicting labels, and decades of inconsistent coding. Many records were blank or marked “unknown.”
 
-My theme was fire response strategy: which responses are used for which fire types, and how (if at all) that mix changes across protection zones. The hardest part wasn’t Altair, it was getting the dataset into a state where any of this meant anything. The raw `FIRE_TYPE`, `RESPONSE`, and `PROTZONE` fields were full of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. A huge fraction of records were blank or “unknown.” I ended up spending a lot of time building a small coding scheme: collapsing variants into a handful of fire types, mapping response codes into human-readable labels with descriptions, and explicitly tagging “other / administrative,” “unspecified / blank,” and “unknown” zones instead of pretending they didn’t exist.
-
-### Xinghao Huang
-
-The view uses a 20,000-record sample from a ~500,000-record dataset, and the sample may not be fully representative, especially some provinces that were filtered out intentionally.
+Preparing these records for comparison was the main challenge. The analysis grouped fire type variants into broader categories, mapped response codes to readable labels and descriptions, and kept “other / administrative,” “unspecified / blank,” and “unknown” zones visible. [Data wrangling details](appendix-3.qmd#explanation-of-advanced-data-wrangling)
 
 ## Visualization Trade-offs
 
-### Chriscenci Susanto
+Fires lasted anywhere from hours to months across provinces with very different fire regimes. Plotting every event obscured patterns where points overlapped and let outliers dominate the scales. The [duration dashboards](lens4.qmd) illustrate the choices between individual events and averages, normalization by area or count, and how to display extreme variation.
 
-The dataset included fires ranging from hours to months, scattered across provinces with wildly different fire regimes. Simply plotting everything created visual chaos, overlapping points obscured patterns and outliers dominated scales. I had to choose: show individual events versus aggregated means, normalize by area or count, and how to handle extreme variation.
+**[Where and when fires burned](lens4.qmd#dashboard-1).** The map shows spatial hotspots, but circles overlap. The timeline shows the lifespan of each fire, though overlapping events can be hard to distinguish. Stacked bars make seasonal composition easier to compare across provinces while hiding absolute totals. Together, the three views show geographic clustering, timing, and seasonal composition at the cost of some precision.
 
-View 1 uses three complementary perspectives (map, timeline, stacked bars) because no single view captures geographic clustering, temporal sequencing, and seasonal composition simultaneously. The map shows spatial hotspots but accepts overlap. The timeline reveals individual lifespans but suffers from overplotting. Stacked bars enable comparison but lose absolute magnitude.
+**[How long fires burned](lens4.qmd#dashboard-2).** Small multiples use monthly means to make trends readable where raw counts would be difficult to follow. The bar chart shows which provinces have longer fires but hides the shape of each distribution. The scatter plot shows three dimensions, though dense clusters obscure individual events.
 
-View 2 prioritizes aggregated trends. Small multiples show monthly patterns through means, raw counts would be unreadable. The bar chart answers "which provinces have longer fires?" but hides distribution shape. The scatter plot encodes three dimensions but struggles with dense clusters.
-
-What I learned is that visualization is about choosing which questions to answer well and which tradeoffs to accept. View 1 prioritizes "where and when" with detail but sacrifices precision. View 2 prioritizes "how much" through aggregation but loses individual stories. If I started again, I'd explicitly communicate limitations, overlap indicators or sample size warnings. The dashboards reveal the inherent complexity of analyzing spatiotemporal data across heterogeneous regions.
+These choices reflect the difficulty of showing patterns across time and regions while preserving individual fire histories. The duration analysis identified overlap indicators and sample-size warnings as ways to make these trade-offs more explicit.
