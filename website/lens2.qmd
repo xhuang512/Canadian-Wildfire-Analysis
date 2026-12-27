@@ -1,0 +1,32 @@
+---
+title: "Lens 2: Understanding Fire Severity Across Canada"
+---
+
+<!-- TODO: Copy and Paste this template for other findings -->
+
+<script>
+  // TODO: Update the JSON file paths to match your exported Altair/Vega-Lite chart specifications
+  vegaEmbed('#dashboard1', './charts/Xinghao_dashboard1.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#dashboard2', './charts/Xinghao_dashboard2.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+</script>
+
+## Dashboard 1 title 
+<div id="dashboard1"></div>
+*Figure 1: TODO: Update the figure caption accordingly*
+
+ TODO: Explain the significance of the plot
+
+
+## Dashboard 2 title 
+<div id="dashboard2"></div>
+
+TODO: Explain the significance of the dashboard
+ 
+TODO: Explain the instructions of the dashboard
