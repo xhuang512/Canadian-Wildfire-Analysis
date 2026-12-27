@@ -1,3 +1,15 @@
+.dashboard-viewport {
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+/* Keep the chart at its native size without widening Quarto's article column. */
+main:has(.dashboard-viewport) {
+  min-width: 0;
+}
+
 .lens-sections {
   display: flex;
   flex-wrap: wrap;

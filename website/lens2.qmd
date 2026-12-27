@@ -15,7 +15,9 @@ Analytic Question 1 "How do wildfire frequency vary across regions and causes, a
 - Year Slider (Global Temporal Control)
 - Show All Years Checkbox (Global Override) — When unchecked, charts revert to year-specific filtering, making the year slider workable.
 
+<div class="dashboard-viewport" role="region" aria-label="View 1 interactive dashboard" tabindex="0">
 <div id="dashboard1"></div>
+</div>
 
 [Technical appendix · Dashboard 1](appendix-2.qmd#lens2-dashboard1)
 
@@ -30,7 +32,9 @@ Analytic Question 2: How does fire severity change across provinces and fire cau
 - Province Click Selection (Province/Agency Filters)
 - Severity Dropdown (Global Severity Filters). Changing severity updates all charts instantly to show only events of that class. “Overall” returns all events with no severity restriction.
 
+<div class="dashboard-viewport" role="region" aria-label="View 2 interactive dashboard" tabindex="0">
 <div id="dashboard2"></div>
+</div>
 
 [Technical appendix · Dashboard 2](appendix-2.qmd#lens2-dashboard2)
 

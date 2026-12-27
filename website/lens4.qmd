@@ -12,7 +12,9 @@ title: "Lens 4: Exploring Wildfire Duration Across Canada"
 - Single-click selection on map polygons
 - Click season in legend to toggle on/off
 
+<div class="dashboard-viewport" role="region" aria-label="View 1 interactive dashboard" tabindex="0">
 <div id="dashboard1"></div>
+</div>
 
 The map of Canada provides a clear spatial overview of wildfire locations, allowing users to recognize geographic clustering, regional fire patterns, and provincial differences in activity. The duration timeline offers a detailed temporal breakdown within the selected province, making it easy to see start–end dates, seasonal timing, and variation in fire length. The seasonal area-burned bar chart summarizes proportional fire impact across provinces, enabling comparison of how each region’s fire activity is distributed across spring, summer, fall, and winter.
 
@@ -34,7 +36,9 @@ The dataset has a some faulty reported fire start date `REP_DATE` and reported f
 - Radio button selection between "Selected Year" and "All Years"
 - Single-click selection on bar chart or small multiple panel
 
+<div class="dashboard-viewport" role="region" aria-label="View 2 interactive dashboard" tabindex="0">
 <div id="dashboard2"></div>
+</div>
 
 The horizontal bar chart  provides a clear quantitative comparison of average fire duration across provinces/agencies, with the red reference line showing the overall mean for the selected year. The scatter plot displays individual fire events throughout the year, encoding both duration (y-axis) and fire size (point size), allowing users to identify extreme events, observe seasonal clustering, and detect correlations between fire duration and severity. The small multiples line chart shows monthly mean duration patterns for each province/agency from January to December, making it easy to identify seasonal peaks and compare temporal trends across regions.
 

@@ -241,8 +241,10 @@ ul.task-list li input[type="checkbox"] {
 <li>Selecting a segment in the stacked bar highlights the corresponding heatmap cells and bars.</li>
 <li>Selecting a bar in the top-k view highlights its matching cells in the other visualizations.</li>
 </ul>
+<div class="dashboard-viewport" role="region" aria-label="View 1 interactive dashboard" tabindex="0">
 <div id="dashboard1">
 
+</div>
 </div>
 <p>The heatmap effectively shows within-type response composition (rows sum to 100%) and surfaces how dominated most types are by “unspecified / blank.” The normalized stacked bar chart gives a concise 1D summary of the same composition. The top-k bar chart grounds relative shares in raw counts, making the dominance of “Other/Admin → unspecified / blank” obvious.</p>
 <p>The dataset is heavily dominated by “unspecified / blank” response codes, especially for the “Other/Admin” fire type. The dashboard is intentionally designed to highlight that limitation rather than hide it.</p>
@@ -256,8 +258,10 @@ ul.task-list li input[type="checkbox"] {
 <li>Hide “Unspecified / Blank” Responses</li>
 <li>Hide “Unknown” Zone</li>
 </ul>
+<div class="dashboard-viewport" role="region" aria-label="View 2 interactive dashboard" tabindex="0">
 <div id="dashboard2">
 
+</div>
 </div>
 <p>The difference heatmap focuses directly on the zone-effect question by encoding Protected − Unprotected in percentage points. The Cleveland dot panels show the underlying shares by zone, revealing whether apparent differences are practically meaningful or just noise on top of an almost-all-unspecified distribution. The paired zone heatmaps provide a compact overview of the full zone × type × response composition.</p>
 <ul>

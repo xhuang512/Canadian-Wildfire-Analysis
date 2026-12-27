@@ -14,7 +14,9 @@ Analytic Question 1: "How have wildfire frequency and spatial distribution patte
 - Brush Selection (Line Chart) — Interval selection on X-axis
 - Month Click (Bar Chart)
 
+<div class="dashboard-viewport" role="region" aria-label="View 1 interactive dashboard" tabindex="0">
 <div id="dashboard1"></div>
+</div>
 
 The line chart effectively shows temporal trends and anomalies over 70+ years. The bar chart reveals seasonal patterns and supports comparison across months. The map of Canada enables spatial pattern recognition. Coordinated filtering across all three views supports complex multi-attribute exploration. Interactive selections allow users to drill down from overview to specific subsets of the data.
 
@@ -32,7 +34,9 @@ Analytic Question 2: "What is the relationship between fire size, seasonal timin
 - Decade Filter (Dropdown)
 - Heatmap Selection (Click) — Allows multiple cells to be selected
 
+<div class="dashboard-viewport" role="region" aria-label="View 2 interactive dashboard" tabindex="0">
 <div id="dashboard2"></div>
+</div>
 
 Users can immediately see that "Out" dates lag "Reported" dates.
 
