@@ -20,7 +20,7 @@ Analytic Question 1 "How do wildfire frequency vary across regions and causes, a
 
 <div id="dashboard1"></div>
 
-[Technical appendix · Dashboard 1](appendix.qmd#lens2-dashboard1)
+[Technical appendix · Dashboard 1](appendix-2.qmd#lens2-dashboard1)
 
 ## View 2: Average Wildfire Size by Severity: Regional and Cause-Based Comparisons {#dashboard-2}
 
@@ -35,7 +35,7 @@ Analytic Question 2: How does fire severity change across provinces and fire cau
 
 <div id="dashboard2"></div>
 
-[Technical appendix · Dashboard 2](appendix.qmd#lens2-dashboard2)
+[Technical appendix · Dashboard 2](appendix-2.qmd#lens2-dashboard2)
 
 ## Individual Summary
 

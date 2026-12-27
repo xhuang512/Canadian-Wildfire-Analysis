@@ -27,7 +27,7 @@ The dataset has a some faulty reported fire start date `REP_DATE` and reported f
 
 
 
-[Technical appendix · Dashboard 1](appendix.qmd#lens4-dashboard1)
+[Technical appendix · Dashboard 1](appendix-4.qmd#lens4-dashboard1)
 
 ## View 2: How does wildfire duration varies over years in each Province? {#dashboard-2}
 
@@ -47,7 +47,7 @@ The dataset has a some faulty reported fire start date `REP_DATE` and reported f
 
 
 
-[Technical appendix · Dashboard 2](appendix.qmd#lens4-dashboard2)
+[Technical appendix · Dashboard 2](appendix-4.qmd#lens4-dashboard2)
 
 ## Individual Summary
 

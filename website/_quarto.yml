@@ -27,8 +27,16 @@ website:
 
       - text: "Project Limitations"
         href: limitations.qmd
-      - text: "Technical Appendix"
-        href: appendix.qmd
+      - section: "Technical Appendix"
+        contents:
+          - text: "Blake Taylor"
+            href: appendix-1.qmd
+          - text: "Xinghao Huang"
+            href: appendix-2.qmd
+          - text: "Daphne Tian"
+            href: appendix-3.qmd
+          - text: "Chriscenci Susanto"
+            href: appendix-4.qmd
       - text: "References & Sources"
         href: reference.qmd
 
@@ -43,7 +51,7 @@ format:
           // Request the migrated pages even when the browser cached the template.
           for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
             if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-              link.search = '?v=lens-nav-1';
+              link.search = '?v=author-appendices-1';
             }
           }
           // Keep the same section links available when Quarto hides the right margin.

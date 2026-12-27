@@ -152,12 +152,38 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Project Limitations</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Technical Appendix</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./appendix.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Technical Appendix</span></a>
+  <a href="./appendix-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Blake Taylor</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Xinghao Huang</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Daphne Tian</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chriscenci Susanto</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./reference.html" class="sidebar-item-text sidebar-link">
@@ -218,7 +244,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Effective geographic encoding</strong>: The map with proportional circles immediately reveals hotspot regions (notably the western provinces and territories), making spatial patterns instantly recognizable.</p>
 <p><strong>Clear temporal patterns</strong>: The duration timeline effectively shows fire seasonality—the clustering of yellow (summer) fires in mid-year is immediately obvious, as is the relative scarcity of winter fires.</p>
 <p>The dataset has a some faulty reported fire start date <code>REP_DATE</code> and reported fire out date <code>OUT_DATE</code> that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.</p>
-<p><a href="./appendix.html#lens4-dashboard1">Technical appendix · Dashboard 1</a></p>
+<p><a href="./appendix-4.html#lens4-dashboard1">Technical appendix · Dashboard 1</a></p>
 </section>
 <section id="dashboard-2" class="level2">
 <h2 class="anchored" data-anchor-id="dashboard-2">View 2: How does wildfire duration varies over years in each Province?</h2>
@@ -234,7 +260,7 @@ ul.task-list li input[type="checkbox"] {
 <p>The horizontal bar chart provides a clear quantitative comparison of average fire duration across provinces/agencies, with the red reference line showing the overall mean for the selected year. The scatter plot displays individual fire events throughout the year, encoding both duration (y-axis) and fire size (point size), allowing users to identify extreme events, observe seasonal clustering, and detect correlations between fire duration and severity. The small multiples line chart shows monthly mean duration patterns for each province/agency from January to December, making it easy to identify seasonal peaks and compare temporal trends across regions.</p>
 <p><strong>Clear temporal patterns through small multiples</strong>: The faceted line charts effectively reveal monthly duration trends for each province/agency, making it easy to identify seasonal peaks (e.g., early summer in Alberta, late summer in Yukon) and compare timing patterns across regions at a glance.</p>
 <p>The dataset has a some faulty reported fire start date <code>REP_DATE</code> and reported fire out date <code>OUT_DATE</code> that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.</p>
-<p><a href="./appendix.html#lens4-dashboard2">Technical appendix · Dashboard 2</a></p>
+<p><a href="./appendix-4.html#lens4-dashboard2">Technical appendix · Dashboard 2</a></p>
 </section>
 <section id="individual-summary" class="level2">
 <h2 class="anchored" data-anchor-id="individual-summary">Individual Summary</h2>
@@ -740,7 +766,7 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=lens-nav-1';
+    link.search = '?v=author-appendices-1';
   }
 }
 // Keep the same section links available when Quarto hides the right margin.

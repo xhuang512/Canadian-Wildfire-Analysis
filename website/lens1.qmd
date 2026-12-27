@@ -23,7 +23,7 @@ The line chart effectively shows temporal trends and anomalies over 70+ years. T
 
 The far North of Canada was cut off due to there not being any points from that region. Cutting it off allows us to zoom closer into the central provinces/territories where fires are most prominent.
 
-[Technical appendix · Dashboard 1](appendix.qmd#lens1-dashboard1)
+[Technical appendix · Dashboard 1](appendix-1.qmd#lens1-dashboard1)
 
 ## View 2: Wildfire Size Distribution and Lifecycle Timing Analysis {#dashboard-2}
 
@@ -48,7 +48,7 @@ After filtering for valid fire sizes (`SIZE_HA`) the total fire count went from 
 
 Some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the "Reported vs. Out" area chart. While it may seem like a lot of fires haven't been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.
 
-[Technical appendix · Dashboard 2](appendix.qmd#lens1-dashboard2)
+[Technical appendix · Dashboard 2](appendix-1.qmd#lens1-dashboard2)
 
 ## Individual Summary
 

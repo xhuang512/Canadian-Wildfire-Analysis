@@ -152,12 +152,38 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Project Limitations</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Technical Appendix</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./appendix.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Technical Appendix</span></a>
+  <a href="./appendix-1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Blake Taylor</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Xinghao Huang</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Daphne Tian</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendix-4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chriscenci Susanto</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./reference.html" class="sidebar-item-text sidebar-link">
@@ -217,7 +243,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p>The line chart effectively shows temporal trends and anomalies over 70+ years. The bar chart reveals seasonal patterns and supports comparison across months. The map of Canada enables spatial pattern recognition. Coordinated filtering across all three views supports complex multi-attribute exploration. Interactive selections allow users to drill down from overview to specific subsets of the data.</p>
 <p>The far North of Canada was cut off due to there not being any points from that region. Cutting it off allows us to zoom closer into the central provinces/territories where fires are most prominent.</p>
-<p><a href="./appendix.html#lens1-dashboard1">Technical appendix · Dashboard 1</a></p>
+<p><a href="./appendix-1.html#lens1-dashboard1">Technical appendix · Dashboard 1</a></p>
 </section>
 <section id="dashboard-2" class="level2">
 <h2 class="anchored" data-anchor-id="dashboard-2">View 2: Wildfire Size Distribution and Lifecycle Timing Analysis</h2>
@@ -242,7 +268,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>After filtering for valid fire sizes (<code>SIZE_HA</code>) the total fire count went from 19835 rows to 18075. This means that 1760 fires were excluded from this analysis.</p>
 <p>Some fires reported / out dates were not collected properly. This is out of our control. I decided to keep ALL the fires in this visulization, despite them not having valid reported / out dates. This is important for the reader to understand before mis-interpreting the “Reported vs.&nbsp;Out” area chart. While it may seem like a lot of fires haven’t been successfully put out, it may be due to poor data collection. I believe this is still important to visualize, because it demonstrates the need for proper data collection when dealing with data as important as wildfires.</p>
-<p><a href="./appendix.html#lens1-dashboard2">Technical appendix · Dashboard 2</a></p>
+<p><a href="./appendix-1.html#lens1-dashboard2">Technical appendix · Dashboard 2</a></p>
 </section>
 <section id="individual-summary" class="level2">
 <h2 class="anchored" data-anchor-id="individual-summary">Individual Summary</h2>
@@ -747,7 +773,7 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=lens-nav-1';
+    link.search = '?v=author-appendices-1';
   }
 }
 // Keep the same section links available when Quarto hides the right margin.

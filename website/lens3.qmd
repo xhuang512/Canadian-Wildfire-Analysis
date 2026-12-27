@@ -27,7 +27,7 @@ The heatmap effectively shows within-type response composition (rows sum to 100%
 
 The dataset is heavily dominated by “unspecified / blank” response codes, especially for the “Other/Admin” fire type. The dashboard is intentionally designed to highlight that limitation rather than hide it.
 
-[Technical appendix · Dashboard 1](appendix.qmd#lens3-dashboard1)
+[Technical appendix · Dashboard 1](appendix-3.qmd#lens3-dashboard1)
 
 ## View 2: Response Patterns by Protection Zone and Fire Type {#dashboard-2}
 
@@ -52,7 +52,7 @@ The same data issues from Q1 persist:
 
 Because of this, these views should be read as descriptive of coding patterns and rough tendencies, not as strong causal evidence about operational strategy.
 
-[Technical appendix · Dashboard 2](appendix.qmd#lens3-dashboard2)
+[Technical appendix · Dashboard 2](appendix-3.qmd#lens3-dashboard2)
 
 ## Individual Summary
 

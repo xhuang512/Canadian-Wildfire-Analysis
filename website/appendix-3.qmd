@@ -1,0 +1,253 @@
+---
+title: "Technical Appendix · Daphne Tian"
+toc: true
+toc-depth: 2
+---
+
+**Lens 3: Wildfire Response Strategy by Canadian Wildfire Type**
+
+**Author:** Daphne Tian
+
+## Explanation of Advanced Data Wrangling
+The raw NFDB fields for fire type, response, and protection zone are a tangle of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. To make any coherent view, I had to:
+
+1. Standardize fire types (`FIRE_TYPE_CLEAN`)  
+   I normalized string case and whitespace, then collapsed multiple rare or jurisdiction-specific values into a smaller set of categories:
+   - Surface, Vegetation, Ground, and a few other operational types where we have at least modest counts.
+   - Everything ultra-rare or clearly administrative into a single “Other/Admin” bucket so the visuals are not dominated by single-digit categories.
+
+2. Standardize responses (`RESPONSE_CLEAN` → `RESPONSE_LABEL`)  
+   The raw `RESPONSE` field mixes codes like SUP, FUL, MON, local variants, and blanks. I:
+   - Mapped each code into a human-readable label, for example:  
+     SUP → “active suppression”; FUL → “full response”; MON → “monitoring only”; MOD → “modified response (limited action)”; PRO → “protection of values”; various admin codes → “other / administrative”; missing/empty → “unspecified / blank”.
+   - Created a present-only order so legends and filters only show labels that actually occur.
+   - Added a lookup table with short descriptions (for example, “frontline firefighting to contain or control the fire.”) used in tooltips.
+
+3. Standardize protection zones (`PROTZONE_SIMPLE`)  
+   I collapsed original zone codes into:
+   - Protected, Unprotected, Modified, Unknown  
+   and built per-type, per-zone totals to compute shares within each type × zone.
+
+4. Make missingness explicit  
+   For each fire type, I computed:
+   - `type_total` (total fires of that type)  
+   - `specified_total` (fires with non-blank responses)  
+   - `spec_pct` (`specified_total` / `type_total`)  
+
+   These are used in tooltips and for row sorting, and they motivated adding “other / administrative,” “unspecified / blank,” and “unknown” zones as explicit categories instead of silently dropping them.
+
+This wrangling is effectively a re-coding scheme: deciding what gets merged, what stays separate, and how missing or ambiguous values are surfaced in the visualization.
+
+## View 1: Response Patterns by Fire Type (National Overview) {#lens3-dashboard1}
+
+[Return to Dashboard 1](lens3.qmd#dashboard-1)
+
+### Low-Level Tasks
+
+- Tasks:
+    - Characterize Distribution (Within Type): How is the share of responses distributed within each fire type (rows summing to 100%)?
+    - Compare (Across Types): How do response mixes differ across fire types (for example, Other/Admin vs Surface vs Vegetation vs Ground)?
+    - Rank (Dominant Pairs): Which fire type → response pairs account for the most fires overall?
+    - Filter (Subset Focus): Focus on a single fire type or response and see how it behaves relative to others.
+    - Assess Data Quality: How much of each fire type is coded as “unspecified / blank,” and how does the picture change if those records are hidden?
+    - Find Anomalies / Patterns: Are there any fire types where a non-blank response (for example, full response, monitoring only) appears more often than expected relative to other types?
+
+Coordinated filtering and highlighting across the three views support multi-step reasoning: from overall composition → a single type or response → specific high-volume pairs.
+
+### View Description
+
+- The dashboard consists of three coordinated visualizations arranged in a 2×1 layout.
+- Chart 1 – Response Composition Heatmap (Top Left):
+    - Mark: Rectangles with overlaid text labels on larger shares.
+    - Channels Exploited:
+        - Position (X): `RESPONSE_LABEL` (nominal), ordered by a stable response order.
+        - Position (Y): y_label (nominal), which is the cleaned fire type name, ordered by overall frequency and dominant non-blank response when blanks are hidden.
+        - Color: share_within_type (0–1), using a sequential cividis scale to encode the share of fires within that type using that response.
+        - Text: share_within_type as a 0–100% label, shown only when the share is ≥ 15% to avoid clutter.
+        - Opacity: Full for selected cells/types/responses; reduced when not selected.
+    - Tooltips:
+        - Fire type
+        - Response label
+        - Share within fire type (row %)
+        - Cell count
+        - Type total
+- Chart 2 – Normalized Stacked Bar Chart (Top Right):
+    - Mark: Bars with stack="normalize".
+    - Channels Exploited:
+        - Position (X): `FIRE_TYPE_CLEAN` (nominal), ordered by frequency.
+        - Position (Y): share_within_type normalized to 100%.
+        - Color: `RESPONSE_LABEL` (nominal), tableau10 palette for categorical response identity.
+        - Opacity: Linked to selections on fire type and response.
+    - Tooltips:
+        - Fire type
+        - Response
+        - Response description
+        - Share within type
+        - Cell count
+        - Type total
+- Chart 3 – Top 12 Fire Type → Response Pairs (Bottom):
+    - Mark: Horizontal bars.
+    - Channels Exploited:
+        - Position (X): n (count of fires), quantitative.
+        - Position (Y): Concatenated label "`FIRE_TYPE_CLEAN` → `RESPONSE_LABEL`", sorted by count.
+        - Color: `RESPONSE_LABEL` (nominal), same palette as the stacked bars.
+        - Opacity: Linked to pair selection.
+    - Tooltips:
+        - Fire type
+        - Response
+        - Response description
+        - Count of fires
+
+### Interaction and Characteristics
+
+- Dropdown Filters:
+    - Response Filter (resp_pick):
+        - Type: Altair parameter bound to a select dropdown.
+        - Scope: Global—filters all three charts.
+        - Use: For example, focus only on “full response” or “monitoring only.”
+    - Fire Type Filter (type_pick):
+        - Type: Altair parameter bound to a select dropdown.
+        - Scope: Global—filters all charts to a particular fire type or to “all.”
+- Checkbox – Hide “Unspecified / Blank” (hide_unspec):
+    - Type: Parameter bound to a checkbox.
+    - Logic: Filters out rows where `RESPONSE_LABEL` == "unspecified / blank".
+    - Scope: Affects heatmap, stacked bars, and top-k chart.
+    - Purpose: Lets users see both the raw pattern (including missingness) and the conditional pattern when only coded responses are used.
+- Selections:
+    - sel_type: Point selection on `FIRE_TYPE_CLEAN`.
+    - sel_resp: Point selection on `RESPONSE_LABEL`.
+    - sel_pair: Point selection on the combination (`FIRE_TYPE_CLEAN`, `RESPONSE_LABEL`).
+    - Characteristics:
+        - Clicking a heatmap cell highlights that combination across the stacked bars and top-k chart.
+        - Selecting a segment in the stacked bar highlights the corresponding heatmap cells and bars.
+        - Selecting a bar in the top-k view highlights its matching cells in the other visualizations.
+- Interaction Characteristics:
+    - Coordinated Multiple Views: All three charts share filters and selections.
+    - Progressive Disclosure: Users can start with a global overview and progressively focus on a single type, response, or pair.
+    - Data-Quality Transparency: Missingness is surfaced in labels, tooltips, and the hide/keep toggle instead of being silently removed.
+
+### Important Note for Dashboard 1
+
+- AI assistance (ChatGPT) was used to:
+    - Help refactor the Altair code for clarity and reuse of label/description mappings.
+    - Implement coordinated selections and parameterized dropdown/checkbox controls.
+
+### Critique of Dashboard 1
+- Strengths:
+    1. Directly answers the main question: the heatmap plus normalized bar chart clearly show which responses are used for which fire types.
+    2. Honest about missingness: “unspecified / blank” is represented explicitly and can be toggled, so users see how much of the data is actually coded.
+    3. Coordinated interactions: dropdowns and selections support moving smoothly from overview to specific type/response pairs.
+    4. Low-ink design: the cividis heatmap and selective labeling of large cells keep the visualization readable.
+    5. Top-k view grounds proportions in raw counts and makes the dominance of “Other/Admin → unspecified / blank” immediately clear.
+- Weaknesses:
+    1. Limited meaningful variation: because most fire types are overwhelmingly “unspecified / blank,” patterns among the coded responses are relatively small.
+    2. 2. Data-quality information like percent coded is mostly in tooltips and in the background wrangling; it is not fully visible in the axes.
+    3. The view is non-temporal, so any change over time in response strategy or coding quality is invisible.
+    4. Small slivers of non-blank responses may still be difficult for some colour-blind users to distinguish, even with reasonable palettes.
+
+### Original demonstration
+
+*Note: The gif shows dropdown filters, the “hide ‘unspecified / blank’” checkbox, and linked highlighting across the three Q1 charts.*
+
+## View 2: Response Patterns by Protection Zone and Fire Type {#lens3-dashboard2}
+
+[Return to Dashboard 2](lens3.qmd#dashboard-2)
+
+### Low-Level Tasks
+
+- Tasks:
+    - Compare (Zone Effects): For each fire type, how does the share of responses differ between Protected and Unprotected fires?
+    - Quantify Differences: What is the percentage-point change in response share between Protected and Unprotected for each type × response combination?
+    - Characterize Distribution (Zone × Type): How are responses distributed within each fire type across all zones (Protected, Unprotected, Modified, Unknown)?
+    - Filter (Data Quality): Exclude “unspecified / blank” responses and/or “Unknown” zones to see patterns in the better-coded subset.
+    - Find Anomalies: Identify fire types where a particular response is much more common in one zone than another.
+    - Assess Data Coverage: See where zone categories are missing, extremely small, or dominated by missing response codes.
+
+### View Description
+
+- The dashboard consists of three coordinated visualizations in a 2×1 grid layout.
+- Chart 1 – Difference Heatmap (Top Left):
+    - Mark: Rectangle marks.
+    - Channels Exploited:
+        - Position (X): Response label (nominal).
+        - Position (Y): Fire type (nominal).
+        - Color: diff_pp = (Protected − Unprotected) × 100, using a diverging colour scale centered at 0:
+            - Positive values → higher share in Protected.
+            - Negative values → higher share in Unprotected.
+    - Tooltips:
+        - Fire type
+        - Response
+        - Δ share (Protected − Unprotected, percentage points)
+- Chart 2 – Cleveland Dot Panels by Fire Type (Top Right):
+    - Marks: Horizontal rules plus circle marks.
+    - Channels Exploited:
+        - Position (X): share_within_zone (0–1), formatted as percentages.
+        - Position (Y): Response label.
+        - Color: Zone category (Protected, Unprotected, Modified, Unknown).
+        - Facet: One small panel per fire type.
+    - Tooltips:
+        - Fire type
+        - Zone
+        - Response
+        - Share within fire type × zone
+        - Cell count
+        - Type × zone total
+- Chart 3 – Paired Heatmaps by Zone (Bottom):
+    - Mark: Rectangle marks.
+    - Channels Exploited:
+        - Column: Protection zone (Protected, Unprotected, Modified, Unknown).
+        - Position (X): Response label.
+        - Position (Y): Fire type.
+        - Color: share_within_zone (0–1), using a sequential cividis scale shared across panels.
+    - Tooltips:
+        - Fire type
+        - Zone
+        - Response
+        - Share within fire type × zone
+        - Cell count
+        - Type × zone total
+
+### Interaction and Characteristics
+
+- Checkbox Controls:
+    - Hide “Unspecified / Blank” Responses (hideUnspecResp):
+        - Type: Parameter bound to a checkbox.
+        - Scope: Filters out “unspecified / blank” in all three Q2 charts.
+        - Role: Lets users separate coding gaps from actual operational patterns.
+    - Hide “Unknown” Zone (hideUnknownZone):
+        - Type: Parameter bound to a checkbox.
+        - Scope: Filters out the Unknown zone category.
+        - Role: Focuses the view on fires where zone is meaningfully identified.
+- Interaction Characteristics:
+    - Coordinated Multiple Views: Shared filter expressions ensure that the difference heatmap, Cleveland panels, and zone heatmaps always reflect the same subset (for example, excluding blanks and Unknowns).
+    - Diagnostic Flow:
+        - Start at the difference heatmap to spot potential zone effects.
+        - Use the Cleveland panels to see the actual per-zone shares behind any noticeable differences.
+        - Use the zone heatmaps to understand the full composition of responses by zone and fire type.
+    - Data-Quality Awareness: The default view includes blanks and Unknown zones; the checkboxes explicitly acknowledge that turning these off narrows the analysis to a much smaller and potentially biased subset.
+
+### Important Note for Dashboard 2
+
+- AI assistance (ChatGPT) was used to:
+    - Refactor the Q2 code and reuse response/zone label mappings from Q1.
+    - Implement the difference-in-percentage-points computation and the combined filter logic driving the checkboxes.
+
+### Critique of View 2
+- Strengths:
+    - Direct zone-effect encoding: the difference heatmap is a clear, high-level summary of Protected − Unprotected differences.
+    - Contextualization: Cleveland panels and zone heatmaps reveal the absolute shares behind any visual differences.
+    - Clear role separation:
+        1. Difference heatmap → effect size.
+        2. Cleveland panels → per-zone shares.
+        3. Paired heatmaps → detailed zone-by-zone composition.
+    - Flexible handling of messy data: checkboxes provide two perspectives—the raw dataset and a cleaner, better-coded subset.
+    - Consistency with View 1: same response labels and colour encodings reduce cognitive load.
+- Weaknesses:
+    - Many type × zone cells are dominated by “unspecified / blank,” so differences often reflect missingness more than real operational strategy.
+    - Zeros or very small shares can be over-interpreted when they are driven by tiny sample sizes or missing codes.
+    - Faceted Cleveland panels can be dense and hard to read on smaller screens.
+    - The difference heatmap does not encode counts, so users must rely on tooltips and the other charts to judge reliability.
+
+### Original demonstration
+
+*Note: The gif shows toggling of “unspecified / blank” and “unknown” zone, plus how the three Q2 charts update together.*
