@@ -1,18 +1,24 @@
 .dashboard-viewport {
   max-width: 100%;
   min-width: 0;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
+  width: 100%;
 }
 
-/* Size Vega's SVG to the article column, leaving the HTML controls at native size.
-   Interval brushes need native pixel coordinates for pointer alignment. */
-.dashboard-viewport:not(.native-brush-size) :is(.vega-embed, .chart-wrapper, .chart-wrapper > svg) {
+/* Constrain each level of the embed, including Vega's inline-block wrappers. */
+.dashboard-viewport :is(.vega-embed, .vega-embed > div, .chart-wrapper, .vega-bindings, select, input) {
   max-width: 100%;
+  min-width: 0;
 }
 
-.dashboard-viewport:not(.native-brush-size) .chart-wrapper > svg {
+.dashboard-viewport svg.marks {
+  display: block;
+  max-width: 100%;
   height: auto;
+}
+
+.dashboard-viewport .vega-bindings {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 /* Keep the chart from widening Quarto's article column. */

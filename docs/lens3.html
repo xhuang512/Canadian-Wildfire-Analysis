@@ -77,6 +77,33 @@ ul.task-list li input[type="checkbox"] {
 <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
 <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
 <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+<script>
+// Vega 5 reads pointer positions in CSS pixels. Convert the difference
+// to SVG units before the interval brush applies its local group offset.
+vega.expressionFunction('dashboardOffset', (event, axis) => {
+  const svg = event.vega.view().container().querySelector('svg');
+  const bounds = svg.getBoundingClientRect();
+  if (!bounds.width) return 0;
+  const point = event.changedTouches?.[0] ?? event;
+  const distance = axis === 'x' ? point.clientX - bounds.left : point.clientY - bounds.top;
+  return distance * (svg.viewBox.baseVal.width / bounds.width - 1);
+});
+
+function fitBrushCoordinates(spec) {
+  for (const signal of spec.signals ?? []) {
+    for (const handler of signal.on ?? []) {
+      if (typeof handler.update === 'string') {
+        handler.update = handler.update.replace(/\b([xy])\(unit\)/g,
+          (_, axis) => `(${axis}(unit) + dashboardOffset(event, '${axis}'))`);
+      }
+    }
+  }
+  for (const mark of spec.marks ?? []) {
+    if (mark.type === 'group') fitBrushCoordinates(mark);
+  }
+  return spec;
+}
+</script>
 
 
 <link rel="stylesheet" href="article.css">
@@ -778,7 +805,7 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=section-menus-1';
+    link.search = '?v=fit-dashboards-2';
   }
 }
 // Keep the same section links available when Quarto hides the right margin.

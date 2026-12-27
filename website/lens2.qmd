@@ -32,7 +32,7 @@ Analytic Question 2: How does fire severity change across provinces and fire cau
 - Province Click Selection (Province/Agency Filters)
 - Severity Dropdown (Global Severity Filters). Changing severity updates all charts instantly to show only events of that class. “Overall” returns all events with no severity restriction.
 
-<div class="dashboard-viewport native-brush-size" role="region" aria-label="View 2 interactive dashboard" tabindex="0">
+<div class="dashboard-viewport" role="region" aria-label="View 2 interactive dashboard" tabindex="0">
 <div id="dashboard2"></div>
 </div>
 
@@ -53,6 +53,7 @@ A key takeaway from this milestone is that designing a visualization from scratc
   })
 
   vegaEmbed('#dashboard2', './charts/Xinghao_dashboard2.json', {
+    patch: fitBrushCoordinates,
     renderer: 'svg',
     actions: false,
   })
