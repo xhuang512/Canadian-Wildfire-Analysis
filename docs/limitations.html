@@ -79,6 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
 
 
+<link rel="stylesheet" href="article.css">
 </head>
 
 <body class="nav-sidebar docked fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -153,6 +154,12 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./appendix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Technical Appendix</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./reference.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References &amp; Sources</span></a>
   </div>
@@ -197,11 +204,11 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="chriscenci-susanto" class="level3">
 <h3 class="anchored" data-anchor-id="chriscenci-susanto">Chriscenci Susanto</h3>
-<p>The dataset has a some faulty reported fire start date<code>REP_DATE</code> and reported fire out date <code>OUT_DATE</code> that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.</p>
+<p>The dataset has a some faulty reported fire start date <code>REP_DATE</code> and reported fire out date <code>OUT_DATE</code> that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.</p>
 </section>
 <section id="daphne-tian" class="level3">
 <h3 class="anchored" data-anchor-id="daphne-tian">Daphne Tian</h3>
-<p>My theme was fire response strategy: which responses are used for which fire types, and how (if at all) that mix changes across protection zones. The hardest part wasn’t Altair, it was getting the dataset into a state where any of this meant anything. The raw FIRE_TYPE, RESPONSE, and PROTZONE fields were full of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. A huge fraction of records were blank or “unknown.” I ended up spending a lot of time building a small coding scheme: collapsing variants into a handful of fire types, mapping response codes into human-readable labels with descriptions, and explicitly tagging “other / administrative,” “unspecified / blank,” and “unknown” zones instead of pretending they didn’t exist.</p>
+<p>My theme was fire response strategy: which responses are used for which fire types, and how (if at all) that mix changes across protection zones. The hardest part wasn’t Altair, it was getting the dataset into a state where any of this meant anything. The raw <code>FIRE_TYPE</code>, <code>RESPONSE</code>, and <code>PROTZONE</code> fields were full of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. A huge fraction of records were blank or “unknown.” I ended up spending a lot of time building a small coding scheme: collapsing variants into a handful of fire types, mapping response codes into human-readable labels with descriptions, and explicitly tagging “other / administrative,” “unspecified / blank,” and “unknown” zones instead of pretending they didn’t exist.</p>
 </section>
 <section id="xinghao-huang" class="level3">
 <h3 class="anchored" data-anchor-id="xinghao-huang">Xinghao Huang</h3>
@@ -703,7 +710,7 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=9db7e46';
+    link.search = '?v=appendix-1';
   }
 }
 </script>

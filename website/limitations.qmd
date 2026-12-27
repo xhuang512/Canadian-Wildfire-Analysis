@@ -14,11 +14,11 @@ Some fires reported / out dates were not collected properly. This is out of our 
 
 ### Chriscenci Susanto
 
-The dataset has a some faulty reported fire start date`REP_DATE` and reported fire out date `OUT_DATE` that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.
+The dataset has a some faulty reported fire start date `REP_DATE` and reported fire out date `OUT_DATE` that produces negative duration. It was decided to assume that it was a misinput from the dataset and turned those values into positive values.
 
 ### Daphne Tian
 
-My theme was fire response strategy: which responses are used for which fire types, and how (if at all) that mix changes across protection zones. The hardest part wasn’t Altair, it was getting the dataset into a state where any of this meant anything. The raw FIRE_TYPE, RESPONSE, and PROTZONE fields were full of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. A huge fraction of records were blank or “unknown.” I ended up spending a lot of time building a small coding scheme: collapsing variants into a handful of fire types, mapping response codes into human-readable labels with descriptions, and explicitly tagging “other / administrative,” “unspecified / blank,” and “unknown” zones instead of pretending they didn’t exist.
+My theme was fire response strategy: which responses are used for which fire types, and how (if at all) that mix changes across protection zones. The hardest part wasn’t Altair, it was getting the dataset into a state where any of this meant anything. The raw `FIRE_TYPE`, `RESPONSE`, and `PROTZONE` fields were full of abbreviations, numeric codes, conflicting labels, and decades of inconsistent practice. A huge fraction of records were blank or “unknown.” I ended up spending a lot of time building a small coding scheme: collapsing variants into a handful of fire types, mapping response codes into human-readable labels with descriptions, and explicitly tagging “other / administrative,” “unspecified / blank,” and “unknown” zones instead of pretending they didn’t exist.
 
 ### Xinghao Huang
 

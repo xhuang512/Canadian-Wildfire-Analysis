@@ -27,12 +27,15 @@ website:
 
       - text: "Project Limitations"
         href: limitations.qmd
+      - text: "Technical Appendix"
+        href: appendix.qmd
       - text: "References & Sources"
         href: reference.qmd
 
 format:
   html:
     theme: [cosmo] 
+    css: article.css
     toc: false
     include-after-body:
       - text: |
@@ -40,7 +43,7 @@ format:
           // Request the migrated pages even when the browser cached the template.
           for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
             if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-              link.search = '?v=9db7e46';
+              link.search = '?v=appendix-1';
             }
           }
           </script>

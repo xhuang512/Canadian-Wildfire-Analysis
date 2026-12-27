@@ -1,0 +1,39 @@
+/* Scope reading typography to prose, outside Vega's SVG and control bindings. */
+main :is(p, li, table):not(.vega-embed *, nav *, .breadcrumb-item) {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+main p {
+  margin-bottom: 1em;
+}
+
+main li + li {
+  margin-top: 0.25em;
+}
+
+main :is(p, li, td) code {
+  font-family: var(--bs-font-monospace);
+  font-size: 0.88em;
+}
+
+main table.table {
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+main table.table :is(td, th) {
+  padding: 0.65em 0.75em;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+main table.table th {
+  font-family: var(--bs-body-font-family);
+  background: var(--bs-tertiary-bg, #f5f6f7);
+}
+
+main table.table tbody tr:nth-child(even) td {
+  background: var(--bs-tertiary-bg, #f5f6f7);
+}

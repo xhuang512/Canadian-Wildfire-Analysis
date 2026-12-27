@@ -24,32 +24,32 @@ The data tells a story of transformation in Canada's fire landscape. We are on a
 
 | **Attribute Name** | **Attribute Type** | **Data Semantics** | **Cardinality** |
 |--------------------|--------------------|--------------------|-----------------|
-| **NFDBFIREID** | Nominal | Constructed ID combining province-year-fire_id | 436,564 |
-| **SRC_AGENCY** | Nominal | Province/Territory/parks code | 13 (BC, AB, SK, MB, ON, QC, NS, NB, NL, YT, NT, PEI, PC) |
-| **NAT_PARK** | Nominal | National park identifier (if applicable) | 48 unique values |
-| **FIRE_ID** *(Recurring fire?)* | Ordinal | Constructed ID of year-fire_id. Fire identifier | 329,627 unique values |
-| **FIRENAME** | Nominal | Name or location description of fire (if applicable) | 28,913 unique values |
-| **YEAR** | Quantitative / Temporal | Calendar year of fire occurrence | 80 unique years [1950–2024] |
-| **MONTH** | Quantitative | Month of fire occurrence | 12 [1–12] |
-| **DAY** | Quantitative | Day of fire occurrence | ~31 [1–31] |
-| **LATITUDE** | Quantitative | Geographic coordinate (North–South) | Continuous [-16.03 – 90.00] |
-| **LONGITUDE** | Quantitative | Geographic coordinate (East–West) | Continuous [-180.00 – 180.00] |
-| **SIZE_HA** | Quantitative | Fire size in hectares | [0.001–44.5+] |
-| **CAUSE** | Nominal | Specific fire cause category <br> 5 unique values [H, H-PB, N, RE, U] <br> H = Human <br> H-PB = Human Prescribed Burn <br> N = Natural <br> RE = Reignition <br> U = Undetermined |  |
-| **FIRE_TYPE** | Ordinal / Nominal | Type of fire event (different from severity; if includes severity, then ordinal) <br> 27 unique values [Fire, IFR, PB, 4, 5, Grass, Forest, Other, Wildfire, Mutual Aid, Dump, 99, Type 3, Type 5, Type 4, Type 1, Type 2, Ground, Surface, Crown, Req For Assist, Request for Assist, 1, 2, 3, Prescribed Burn, OFR] |  |
-| **RESPONSE** | Nominal / Ordinal? | Response type to fire (might be ordinal as response can escalate in priority) <br> 10 unique values [FUL, MON, MOD, MNP, MDP, No Action, Actioned, Limited Action, SUP, PRO] <br> (Could split into another ordinal column) |  |
-| **PROTZONE** | Nominal | Protection zone classification | 37 unique values |
-| **PRESCRIBED** *(Filtered version of FIRE_TYPE)* | Ordinal | Whether fire was a prescribed burn <br> 3 unique values [N/A, No, PB] |  |
-| **REP_DATE** | Temporal | Date fire was reported (if applicable) | 18,212 unique values |
-| **OUT_DATE** | Temporal | Date fire was declared out | 12,393 unique values |
-| **ATTK_DATE** | Temporal | Date fire suppression began | 60 unique values |
+| `NFDBFIREID` | Nominal | Constructed ID combining province-year-fire_id | 436,564 |
+| `SRC_AGENCY` | Nominal | Province/Territory/parks code | 13 (BC, AB, SK, MB, ON, QC, NS, NB, NL, YT, NT, PEI, PC) |
+| `NAT_PARK` | Nominal | National park identifier (if applicable) | 48 unique values |
+| `FIRE_ID` *(Recurring fire?)* | Ordinal | Constructed ID of year-fire_id. Fire identifier | 329,627 unique values |
+| `FIRENAME` | Nominal | Name or location description of fire (if applicable) | 28,913 unique values |
+| `YEAR` | Quantitative / Temporal | Calendar year of fire occurrence | 80 unique years [1950–2024] |
+| `MONTH` | Quantitative | Month of fire occurrence | 12 [1–12] |
+| `DAY` | Quantitative | Day of fire occurrence | ~31 [1–31] |
+| `LATITUDE` | Quantitative | Geographic coordinate (North–South) | Continuous [-16.03 – 90.00] |
+| `LONGITUDE` | Quantitative | Geographic coordinate (East–West) | Continuous [-180.00 – 180.00] |
+| `SIZE_HA` | Quantitative | Fire size in hectares | [0.001–44.5+] |
+| `CAUSE` | Nominal | Specific fire cause category <br> 5 unique values [H, H-PB, N, RE, U] <br> H = Human <br> H-PB = Human Prescribed Burn <br> N = Natural <br> RE = Reignition <br> U = Undetermined |  |
+| `FIRE_TYPE` | Ordinal / Nominal | Type of fire event (different from severity; if includes severity, then ordinal) <br> 27 unique values [Fire, IFR, PB, 4, 5, Grass, Forest, Other, Wildfire, Mutual Aid, Dump, 99, Type 3, Type 5, Type 4, Type 1, Type 2, Ground, Surface, Crown, Req For Assist, Request for Assist, 1, 2, 3, Prescribed Burn, OFR] |  |
+| `RESPONSE` | Nominal / Ordinal? | Response type to fire (might be ordinal as response can escalate in priority) <br> 10 unique values [FUL, MON, MOD, MNP, MDP, No Action, Actioned, Limited Action, SUP, PRO] <br> (Could split into another ordinal column) |  |
+| `PROTZONE` | Nominal | Protection zone classification | 37 unique values |
+| `PRESCRIBED` *(Filtered version of `FIRE_TYPE`)* | Ordinal | Whether fire was a prescribed burn <br> 3 unique values [N/A, No, PB] |  |
+| `REP_DATE` | Temporal | Date fire was reported (if applicable) | 18,212 unique values |
+| `OUT_DATE` | Temporal | Date fire was declared out | 12,393 unique values |
+| `ATTK_DATE` | Temporal | Date fire suppression began | 60 unique values |
 
 ## Team Members
 
-- Blake Taylor: background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).
-- Xinghao Huang: background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.
-- Daphne Tian: background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.
-- Chriscenci Susanto: background in Statistics and Data Science. Particularly interested in duration and geographic patterns of wildfire distribution across Canadian Provinces/Territories.
+- [Blake Taylor](lens1.qmd): background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).
+- [Xinghao Huang](lens2.qmd): background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.
+- [Daphne Tian](lens3.qmd): background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.
+- [Chriscenci Susanto](lens4.qmd): background in Statistics and Data Science. Particularly interested in duration and geographic patterns of wildfire distribution across Canadian Provinces/Territories.
 
 ## Four Analytical Lenses
 

@@ -79,6 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
 
 
+<link rel="stylesheet" href="article.css">
 </head>
 
 <body class="nav-sidebar docked fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -153,6 +154,12 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./appendix.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Technical Appendix</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./reference.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References &amp; Sources</span></a>
   </div>
@@ -221,115 +228,115 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>NFDBFIREID</strong></td>
+<td><code>NFDBFIREID</code></td>
 <td>Nominal</td>
 <td>Constructed ID combining province-year-fire_id</td>
 <td>436,564</td>
 </tr>
 <tr class="even">
-<td><strong>SRC_AGENCY</strong></td>
+<td><code>SRC_AGENCY</code></td>
 <td>Nominal</td>
 <td>Province/Territory/parks code</td>
 <td>13 (BC, AB, SK, MB, ON, QC, NS, NB, NL, YT, NT, PEI, PC)</td>
 </tr>
 <tr class="odd">
-<td><strong>NAT_PARK</strong></td>
+<td><code>NAT_PARK</code></td>
 <td>Nominal</td>
 <td>National park identifier (if applicable)</td>
 <td>48 unique values</td>
 </tr>
 <tr class="even">
-<td><strong>FIRE_ID</strong> <em>(Recurring fire?)</em></td>
+<td><code>FIRE_ID</code> <em>(Recurring fire?)</em></td>
 <td>Ordinal</td>
 <td>Constructed ID of year-fire_id. Fire identifier</td>
 <td>329,627 unique values</td>
 </tr>
 <tr class="odd">
-<td><strong>FIRENAME</strong></td>
+<td><code>FIRENAME</code></td>
 <td>Nominal</td>
 <td>Name or location description of fire (if applicable)</td>
 <td>28,913 unique values</td>
 </tr>
 <tr class="even">
-<td><strong>YEAR</strong></td>
+<td><code>YEAR</code></td>
 <td>Quantitative / Temporal</td>
 <td>Calendar year of fire occurrence</td>
 <td>80 unique years [1950–2024]</td>
 </tr>
 <tr class="odd">
-<td><strong>MONTH</strong></td>
+<td><code>MONTH</code></td>
 <td>Quantitative</td>
 <td>Month of fire occurrence</td>
 <td>12 [1–12]</td>
 </tr>
 <tr class="even">
-<td><strong>DAY</strong></td>
+<td><code>DAY</code></td>
 <td>Quantitative</td>
 <td>Day of fire occurrence</td>
 <td>~31 [1–31]</td>
 </tr>
 <tr class="odd">
-<td><strong>LATITUDE</strong></td>
+<td><code>LATITUDE</code></td>
 <td>Quantitative</td>
 <td>Geographic coordinate (North–South)</td>
 <td>Continuous [-16.03 – 90.00]</td>
 </tr>
 <tr class="even">
-<td><strong>LONGITUDE</strong></td>
+<td><code>LONGITUDE</code></td>
 <td>Quantitative</td>
 <td>Geographic coordinate (East–West)</td>
 <td>Continuous [-180.00 – 180.00]</td>
 </tr>
 <tr class="odd">
-<td><strong>SIZE_HA</strong></td>
+<td><code>SIZE_HA</code></td>
 <td>Quantitative</td>
 <td>Fire size in hectares</td>
 <td>[0.001–44.5+]</td>
 </tr>
 <tr class="even">
-<td><strong>CAUSE</strong></td>
+<td><code>CAUSE</code></td>
 <td>Nominal</td>
 <td>Specific fire cause category <br> 5 unique values [H, H-PB, N, RE, U] <br> H = Human <br> H-PB = Human Prescribed Burn <br> N = Natural <br> RE = Reignition <br> U = Undetermined</td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><strong>FIRE_TYPE</strong></td>
+<td><code>FIRE_TYPE</code></td>
 <td>Ordinal / Nominal</td>
 <td>Type of fire event (different from severity; if includes severity, then ordinal) <br> 27 unique values [Fire, IFR, PB, 4, 5, Grass, Forest, Other, Wildfire, Mutual Aid, Dump, 99, Type 3, Type 5, Type 4, Type 1, Type 2, Ground, Surface, Crown, Req For Assist, Request for Assist, 1, 2, 3, Prescribed Burn, OFR]</td>
 <td></td>
 </tr>
 <tr class="even">
-<td><strong>RESPONSE</strong></td>
+<td><code>RESPONSE</code></td>
 <td>Nominal / Ordinal?</td>
 <td>Response type to fire (might be ordinal as response can escalate in priority) <br> 10 unique values [FUL, MON, MOD, MNP, MDP, No Action, Actioned, Limited Action, SUP, PRO] <br> (Could split into another ordinal column)</td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><strong>PROTZONE</strong></td>
+<td><code>PROTZONE</code></td>
 <td>Nominal</td>
 <td>Protection zone classification</td>
 <td>37 unique values</td>
 </tr>
 <tr class="even">
-<td><strong>PRESCRIBED</strong> <em>(Filtered version of FIRE_TYPE)</em></td>
+<td><code>PRESCRIBED</code> <em>(Filtered version of <code>FIRE_TYPE</code>)</em></td>
 <td>Ordinal</td>
 <td>Whether fire was a prescribed burn <br> 3 unique values [N/A, No, PB]</td>
 <td></td>
 </tr>
 <tr class="odd">
-<td><strong>REP_DATE</strong></td>
+<td><code>REP_DATE</code></td>
 <td>Temporal</td>
 <td>Date fire was reported (if applicable)</td>
 <td>18,212 unique values</td>
 </tr>
 <tr class="even">
-<td><strong>OUT_DATE</strong></td>
+<td><code>OUT_DATE</code></td>
 <td>Temporal</td>
 <td>Date fire was declared out</td>
 <td>12,393 unique values</td>
 </tr>
 <tr class="odd">
-<td><strong>ATTK_DATE</strong></td>
+<td><code>ATTK_DATE</code></td>
 <td>Temporal</td>
 <td>Date fire suppression began</td>
 <td>60 unique values</td>
@@ -340,10 +347,10 @@ ul.task-list li input[type="checkbox"] {
 <section id="team-members" class="level2">
 <h2 class="anchored" data-anchor-id="team-members">Team Members</h2>
 <ul>
-<li>Blake Taylor: background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).</li>
-<li>Xinghao Huang: background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.</li>
-<li>Daphne Tian: background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.</li>
-<li>Chriscenci Susanto: background in Statistics and Data Science. Particularly interested in duration and geographic patterns of wildfire distribution across Canadian Provinces/Territories.</li>
+<li><a href="./lens1.html">Blake Taylor</a>: background in mathematics and statistics, interested in the scale and impact wildfires have across Canada (specifically in BC).</li>
+<li><a href="./lens2.html">Xinghao Huang</a>: background in statistics and data science, interested in the severity of recent fires across Canada, and how the overall fire severity varies by different causes.</li>
+<li><a href="./lens3.html">Daphne Tian</a>: background in cognitive systems, computer science. Interested in exploring the types of fires occurring around Canada, and how fire response varies depending on the type of fire.</li>
+<li><a href="./lens4.html">Chriscenci Susanto</a>: background in Statistics and Data Science. Particularly interested in duration and geographic patterns of wildfire distribution across Canadian Provinces/Territories.</li>
 </ul>
 </section>
 <section id="four-analytical-lenses" class="level2">
@@ -848,7 +855,7 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=9db7e46';
+    link.search = '?v=appendix-1';
   }
 }
 </script>
