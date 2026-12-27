@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul class="collapse">
+  <ul>
   <li><a href="#dashboard-1" id="toc-dashboard-1" class="nav-link active" data-scroll-target="#dashboard-1">View 1: Canadian Wildfire Frequency and Geographic Distribution Explorer (1950-2023)</a></li>
   <li><a href="#dashboard-2" id="toc-dashboard-2" class="nav-link" data-scroll-target="#dashboard-2">View 2: Wildfire Size Distribution and Lifecycle Timing Analysis</a></li>
   <li><a href="#individual-summary" id="toc-individual-summary" class="nav-link" data-scroll-target="#individual-summary">Individual Summary</a></li>
@@ -773,22 +773,27 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=author-appendices-1';
+    link.search = '?v=section-menus-1';
   }
 }
 // Keep the same section links available when Quarto hides the right margin.
-const firstView = document.querySelector('main #dashboard-1');
-if (firstView) {
+const firstSection = document.querySelector('main section.level2');
+const pageToc = document.querySelector('#TOC');
+if (firstSection && pageToc) {
   const nav = document.createElement('nav');
   nav.className = 'lens-sections d-lg-none';
   nav.setAttribute('aria-label', 'On this page');
-  for (const item of document.querySelectorAll('#TOC a.nav-link')) {
-    const link = document.createElement('a');
-    link.href = item.getAttribute('href');
-    link.textContent = item.textContent.split(':')[0];
-    nav.append(link);
+  const menu = document.createElement('details');
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  menu.append(summary);
+  const sections = pageToc.querySelector('ul').cloneNode(true);
+  for (const element of sections.querySelectorAll('[id]')) {
+    element.removeAttribute('id');
   }
-  firstView.before(nav);
+  menu.append(sections);
+  nav.append(menu);
+  firstSection.before(nav);
 }
 </script>
 

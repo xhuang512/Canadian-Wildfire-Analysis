@@ -1,7 +1,5 @@
 ---
 title: "Technical Appendix · Daphne Tian"
-toc: true
-toc-depth: 2
 ---
 
 **Lens 3: Wildfire Response Strategy by Canadian Wildfire Type**

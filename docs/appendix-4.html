@@ -199,9 +199,24 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
+  <ul>
+  <li><a href="#lens4-dashboard1" id="toc-lens4-dashboard1" class="nav-link active" data-scroll-target="#lens4-dashboard1">View 1: “How have wildfire duration varies over the seasons by Provinces?”</a>
   <ul class="collapse">
-  <li><a href="#lens4-dashboard1" id="toc-lens4-dashboard1" class="nav-link active" data-scroll-target="#lens4-dashboard1">View 1: “How have wildfire duration varies over the seasons by Provinces?”</a></li>
-  <li><a href="#lens4-dashboard2" id="toc-lens4-dashboard2" class="nav-link" data-scroll-target="#lens4-dashboard2">View 2: “How does wildfire duration varies over years in each Province?”</a></li>
+  <li><a href="#low-level-tasks" id="toc-low-level-tasks" class="nav-link" data-scroll-target="#low-level-tasks">Low-Level Tasks</a></li>
+  <li><a href="#view-description" id="toc-view-description" class="nav-link" data-scroll-target="#view-description">View Description</a></li>
+  <li><a href="#coordination-and-interaction" id="toc-coordination-and-interaction" class="nav-link" data-scroll-target="#coordination-and-interaction">Coordination and Interaction</a></li>
+  <li><a href="#important-note-for-dashboard-2" id="toc-important-note-for-dashboard-2" class="nav-link" data-scroll-target="#important-note-for-dashboard-2">Important Note for Dashboard 2</a></li>
+  <li><a href="#critique-of-view-1" id="toc-critique-of-view-1" class="nav-link" data-scroll-target="#critique-of-view-1">Critique of View 1</a></li>
+  <li><a href="#original-demonstration" id="toc-original-demonstration" class="nav-link" data-scroll-target="#original-demonstration">Original demonstration</a></li>
+  </ul></li>
+  <li><a href="#lens4-dashboard2" id="toc-lens4-dashboard2" class="nav-link" data-scroll-target="#lens4-dashboard2">View 2: “How does wildfire duration varies over years in each Province?”</a>
+  <ul class="collapse">
+  <li><a href="#low-level-tasks-1" id="toc-low-level-tasks-1" class="nav-link" data-scroll-target="#low-level-tasks-1">Low-Level Tasks</a></li>
+  <li><a href="#view-description-1" id="toc-view-description-1" class="nav-link" data-scroll-target="#view-description-1">View Description</a></li>
+  <li><a href="#coordination-and-interaction-1" id="toc-coordination-and-interaction-1" class="nav-link" data-scroll-target="#coordination-and-interaction-1">Coordination and Interaction</a></li>
+  <li><a href="#important-note-for-dashboard-2-1" id="toc-important-note-for-dashboard-2-1" class="nav-link" data-scroll-target="#important-note-for-dashboard-2-1">Important Note for Dashboard 2</a></li>
+  <li><a href="#critique-of-view-1-1" id="toc-critique-of-view-1-1" class="nav-link" data-scroll-target="#critique-of-view-1-1">Critique of View 1</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -1059,22 +1074,27 @@ ul.task-list li input[type="checkbox"] {
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=author-appendices-1';
+    link.search = '?v=section-menus-1';
   }
 }
 // Keep the same section links available when Quarto hides the right margin.
-const firstView = document.querySelector('main #dashboard-1');
-if (firstView) {
+const firstSection = document.querySelector('main section.level2');
+const pageToc = document.querySelector('#TOC');
+if (firstSection && pageToc) {
   const nav = document.createElement('nav');
   nav.className = 'lens-sections d-lg-none';
   nav.setAttribute('aria-label', 'On this page');
-  for (const item of document.querySelectorAll('#TOC a.nav-link')) {
-    const link = document.createElement('a');
-    link.href = item.getAttribute('href');
-    link.textContent = item.textContent.split(':')[0];
-    nav.append(link);
+  const menu = document.createElement('details');
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  menu.append(summary);
+  const sections = pageToc.querySelector('ul').cloneNode(true);
+  for (const element of sections.querySelectorAll('[id]')) {
+    element.removeAttribute('id');
   }
-  firstView.before(nav);
+  menu.append(sections);
+  nav.append(menu);
+  firstSection.before(nav);
 }
 </script>
 

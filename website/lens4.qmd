@@ -1,8 +1,5 @@
 ---
 title: "Lens 4: Exploring Wildfire Duration Across Canada"
-toc: true
-toc-location: right
-toc-depth: 2
 ---
 
 **Author:** Chriscenci Susanto

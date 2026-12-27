@@ -199,10 +199,26 @@ ul.task-list li input[type="checkbox"] {
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
-  <ul class="collapse">
+  <ul>
   <li><a href="#explanation-of-advanced-data-wrangling" id="toc-explanation-of-advanced-data-wrangling" class="nav-link active" data-scroll-target="#explanation-of-advanced-data-wrangling">Explanation of Advanced Data Wrangling</a></li>
-  <li><a href="#lens3-dashboard1" id="toc-lens3-dashboard1" class="nav-link" data-scroll-target="#lens3-dashboard1">View 1: Response Patterns by Fire Type (National Overview)</a></li>
-  <li><a href="#lens3-dashboard2" id="toc-lens3-dashboard2" class="nav-link" data-scroll-target="#lens3-dashboard2">View 2: Response Patterns by Protection Zone and Fire Type</a></li>
+  <li><a href="#lens3-dashboard1" id="toc-lens3-dashboard1" class="nav-link" data-scroll-target="#lens3-dashboard1">View 1: Response Patterns by Fire Type (National Overview)</a>
+  <ul class="collapse">
+  <li><a href="#low-level-tasks" id="toc-low-level-tasks" class="nav-link" data-scroll-target="#low-level-tasks">Low-Level Tasks</a></li>
+  <li><a href="#view-description" id="toc-view-description" class="nav-link" data-scroll-target="#view-description">View Description</a></li>
+  <li><a href="#interaction-and-characteristics" id="toc-interaction-and-characteristics" class="nav-link" data-scroll-target="#interaction-and-characteristics">Interaction and Characteristics</a></li>
+  <li><a href="#important-note-for-dashboard-1" id="toc-important-note-for-dashboard-1" class="nav-link" data-scroll-target="#important-note-for-dashboard-1">Important Note for Dashboard 1</a></li>
+  <li><a href="#critique-of-dashboard-1" id="toc-critique-of-dashboard-1" class="nav-link" data-scroll-target="#critique-of-dashboard-1">Critique of Dashboard 1</a></li>
+  <li><a href="#original-demonstration" id="toc-original-demonstration" class="nav-link" data-scroll-target="#original-demonstration">Original demonstration</a></li>
+  </ul></li>
+  <li><a href="#lens3-dashboard2" id="toc-lens3-dashboard2" class="nav-link" data-scroll-target="#lens3-dashboard2">View 2: Response Patterns by Protection Zone and Fire Type</a>
+  <ul class="collapse">
+  <li><a href="#low-level-tasks-1" id="toc-low-level-tasks-1" class="nav-link" data-scroll-target="#low-level-tasks-1">Low-Level Tasks</a></li>
+  <li><a href="#view-description-1" id="toc-view-description-1" class="nav-link" data-scroll-target="#view-description-1">View Description</a></li>
+  <li><a href="#interaction-and-characteristics-1" id="toc-interaction-and-characteristics-1" class="nav-link" data-scroll-target="#interaction-and-characteristics-1">Interaction and Characteristics</a></li>
+  <li><a href="#important-note-for-dashboard-2" id="toc-important-note-for-dashboard-2" class="nav-link" data-scroll-target="#important-note-for-dashboard-2">Important Note for Dashboard 2</a></li>
+  <li><a href="#critique-of-view-2" id="toc-critique-of-view-2" class="nav-link" data-scroll-target="#critique-of-view-2">Critique of View 2</a></li>
+  <li><a href="#original-demonstration-1" id="toc-original-demonstration-1" class="nav-link" data-scroll-target="#original-demonstration-1">Original demonstration</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -1069,22 +1085,27 @@ These are used in tooltips and for row sorting, and they motivated adding “oth
 // Request the migrated pages even when the browser cached the template.
 for (const link of document.querySelectorAll('.sidebar-link, .breadcrumb-item a')) {
   if (/\/lens[1-4]\.html$/.test(link.pathname)) {
-    link.search = '?v=author-appendices-1';
+    link.search = '?v=section-menus-1';
   }
 }
 // Keep the same section links available when Quarto hides the right margin.
-const firstView = document.querySelector('main #dashboard-1');
-if (firstView) {
+const firstSection = document.querySelector('main section.level2');
+const pageToc = document.querySelector('#TOC');
+if (firstSection && pageToc) {
   const nav = document.createElement('nav');
   nav.className = 'lens-sections d-lg-none';
   nav.setAttribute('aria-label', 'On this page');
-  for (const item of document.querySelectorAll('#TOC a.nav-link')) {
-    const link = document.createElement('a');
-    link.href = item.getAttribute('href');
-    link.textContent = item.textContent.split(':')[0];
-    nav.append(link);
+  const menu = document.createElement('details');
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  menu.append(summary);
+  const sections = pageToc.querySelector('ul').cloneNode(true);
+  for (const element of sections.querySelectorAll('[id]')) {
+    element.removeAttribute('id');
   }
-  firstView.before(nav);
+  menu.append(sections);
+  nav.append(menu);
+  firstSection.before(nav);
 }
 </script>
 

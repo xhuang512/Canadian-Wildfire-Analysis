@@ -1,7 +1,5 @@
 ---
 title: "Technical Appendix · Chriscenci Susanto"
-toc: true
-toc-depth: 2
 ---
 
 **Lens 4: Exploring Wildfire Duration Across Canada**

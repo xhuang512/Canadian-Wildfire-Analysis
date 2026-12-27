@@ -1,7 +1,5 @@
 ---
 title: "Technical Appendix · Blake Taylor"
-toc: true
-toc-depth: 2
 ---
 
 **Lens 1: Temporal and Size Analysis of Canadian Wildfire's**

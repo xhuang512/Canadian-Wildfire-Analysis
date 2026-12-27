@@ -1,7 +1,5 @@
 ---
 title: "Technical Appendix · Xinghao Huang"
-toc: true
-toc-depth: 2
 ---
 
 **Lens 2: Understanding Fire Severity Across Canada**
