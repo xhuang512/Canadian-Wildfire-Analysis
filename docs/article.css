@@ -5,7 +5,17 @@
   overscroll-behavior-x: contain;
 }
 
-/* Keep the chart at its native size without widening Quarto's article column. */
+/* Size Vega's SVG to the article column, leaving the HTML controls at native size.
+   Interval brushes need native pixel coordinates for pointer alignment. */
+.dashboard-viewport:not(.native-brush-size) :is(.vega-embed, .chart-wrapper, .chart-wrapper > svg) {
+  max-width: 100%;
+}
+
+.dashboard-viewport:not(.native-brush-size) .chart-wrapper > svg {
+  height: auto;
+}
+
+/* Keep the chart from widening Quarto's article column. */
 main:has(.dashboard-viewport) {
   min-width: 0;
 }

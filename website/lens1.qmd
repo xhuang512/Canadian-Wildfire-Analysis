@@ -14,7 +14,7 @@ Analytic Question 1: "How have wildfire frequency and spatial distribution patte
 - Brush Selection (Line Chart) — Interval selection on X-axis
 - Month Click (Bar Chart)
 
-<div class="dashboard-viewport" role="region" aria-label="View 1 interactive dashboard" tabindex="0">
+<div class="dashboard-viewport native-brush-size" role="region" aria-label="View 1 interactive dashboard" tabindex="0">
 <div id="dashboard1"></div>
 </div>
 
