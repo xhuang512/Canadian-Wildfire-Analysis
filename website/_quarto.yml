@@ -1,6 +1,6 @@
 project:
   type: website
-  output-dir: docs
+  output-dir: ../docs
   resources:
     - charts/
 
@@ -19,13 +19,13 @@ website:
       - section: "Findings"
         contents:
           - text: "{{Page 1 Title}}"
-            href: finding-01.qmd
-          # - text: "{{Page 2 Title}}"
-          #   href: finding-02.qmd
-          # - text: "{{Page 3 Title}}"
-          #   href: finding-03.qmd
-          # - text: "{{Page 4 Title}}"
-          #   href: finding-04.qmd
+            href: lens1.qmd
+          - text: "{{Page 2 Title}}"
+            href: lens2.qmd
+          - text: "{{Page 3 Title}}"
+            href: lens3.qmd
+          - text: "{{Page 4 Title}}"
+            href: lens4.qmd
 
       - text: "{{Project Limitations}}"
         href: limitations.qmd

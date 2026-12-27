@@ -1,0 +1,184 @@
+[
+  {
+    "objectID": "lens3.html",
+    "href": "lens3.html",
+    "title": "Lens 3: Wildfire Response Strategy by Canadian Wildfire Type",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 3 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens3.html#dashboard-1-title",
+    "href": "lens3.html#dashboard-1-title",
+    "title": "Lens 3: Wildfire Response Strategy by Canadian Wildfire Type",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 3 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens3.html#dashboard-2-title",
+    "href": "lens3.html#dashboard-2-title",
+    "title": "Lens 3: Wildfire Response Strategy by Canadian Wildfire Type",
+    "section": "Dashboard 2 title",
+    "text": "Dashboard 2 title\n\n\n\nTODO: Explain the significance of the dashboard\nTODO: Explain the instructions of the dashboard",
+    "crumbs": [
+      "Findings",
+      "{{Page 3 Title}}"
+    ]
+  },
+  {
+    "objectID": "limitations.html",
+    "href": "limitations.html",
+    "title": "Limitations",
+    "section": "",
+    "text": "TODO: Address the limitations and trade-offs that were considered",
+    "crumbs": [
+      "{{Project Limitations}}"
+    ]
+  },
+  {
+    "objectID": "lens4.html",
+    "href": "lens4.html",
+    "title": "Lens 4: Exploring Wildfire Duration Across Canada",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 4 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens4.html#dashboard-1-title",
+    "href": "lens4.html#dashboard-1-title",
+    "title": "Lens 4: Exploring Wildfire Duration Across Canada",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 4 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens4.html#dashboard-2-title",
+    "href": "lens4.html#dashboard-2-title",
+    "title": "Lens 4: Exploring Wildfire Duration Across Canada",
+    "section": "Dashboard 2 title",
+    "text": "Dashboard 2 title\n\n\n\nTODO: Explain the significance of the dashboard\nTODO: Explain the instructions of the dashboard",
+    "crumbs": [
+      "Findings",
+      "{{Page 4 Title}}"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "TODO: 2–3 sentences framing the “hook” (the top of the Martini stem). What does the raw/unfiltered data seem to say at first glance, and why is that first impression misleading or incomplete? This sets up the central tension your guided narrative will resolve before handing control over to the reader.\nTODO: 2–3 sentences describing what dataset you’re using and how the Martini Glass structure unfolds (e.g., “This project explores X to uncover Y, beginning with a tightly guided, author-driven walkthrough of key findings along the stem before opening up into an interactive exploration tool at the bowl where you can test your own questions”).",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#the-dataset",
+    "href": "index.html#the-dataset",
+    "title": "Introduction",
+    "section": "The Dataset",
+    "text": "The Dataset\nTODO: 1 short paragraph. Where did this data come from, what does it capture, and over what scope/time window?\nTODO: List out the 2–4 attributes that matter most to your story, in the same style as below. Group them by theme if it helps (e.g. “Spatial attributes” vs. “Engineered/derived attributes”).\nfield_name_1: What it measures and why it matters to the story.\nfield_name_2: What it measures and why it matters to the story.\nfield_name_3: What it measures and why it matters to the story.",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#dataset-information",
+    "href": "index.html#dataset-information",
+    "title": "Introduction",
+    "section": "Dataset Information",
+    "text": "Dataset Information\nDataset: TODO — dataset name\nSource: TODO — organization/provider\nURL: TODO — link to raw data\nLicense: TODO\nDate Accessed: TODO\nTime Period: TODO\nTODO: List out all attributes in the dataset\n\n\n\n\n\n\n\n\n\nAttribute Name\nAttribute Type\nData Semantics\nCardinality\n\n\n\n\nTODO\nQuantitative / Categorical (Nominal/Ordinal)\nTODO description\nTODO\n\n\nTODO\nQuantitative / Categorical (Nominal/Ordinal)\nTODO description\nTODO\n\n\nTODO\nQuantitative / Categorical (Nominal/Ordinal)\nTODO description\nTODO",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "index.html#impact-and-utility",
+    "href": "index.html#impact-and-utility",
+    "title": "Introduction",
+    "section": "Impact and Utility",
+    "text": "Impact and Utility\nTODO: 1–2 sentences on who benefits from this analysis and why (e.g. planners, analysts, decision-makers in your domain).\nTo guide the reader down the stem of the Martini structure, this story addresses the following questions before opening up to free exploration:\n\nTODO: Research Question 1\nTODO: 2–3 sentences previewing what section 1 (chart1) will reveal.\n\n\nTODO: Research Question 2\nTODO: 2–3 sentences previewing what section 2 (chart2) will reveal.",
+    "crumbs": [
+      "Introduction"
+    ]
+  },
+  {
+    "objectID": "lens1.html",
+    "href": "lens1.html",
+    "title": "Lens 1: Temporal and Size Analysis of Canadian Wildfire’s",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 1 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens1.html#dashboard1-title",
+    "href": "lens1.html#dashboard1-title",
+    "title": "Lens 1: Temporal and Size Analysis of Canadian Wildfire’s",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 1 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens1.html#dashboard2-title",
+    "href": "lens1.html#dashboard2-title",
+    "title": "Lens 1: Temporal and Size Analysis of Canadian Wildfire’s",
+    "section": "Dashboard2 title",
+    "text": "Dashboard2 title\n\n\n\nTODO: Explain the significance of the dashboard\nTODO: Explain the instructions of the dashboard",
+    "crumbs": [
+      "Findings",
+      "{{Page 1 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens2.html",
+    "href": "lens2.html",
+    "title": "Lens 2: Understanding Fire Severity Across Canada",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 2 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens2.html#dashboard-1-title",
+    "href": "lens2.html#dashboard-1-title",
+    "title": "Lens 2: Understanding Fire Severity Across Canada",
+    "section": "",
+    "text": "Figure 1: TODO: Update the figure caption accordingly\nTODO: Explain the significance of the plot",
+    "crumbs": [
+      "Findings",
+      "{{Page 2 Title}}"
+    ]
+  },
+  {
+    "objectID": "lens2.html#dashboard-2-title",
+    "href": "lens2.html#dashboard-2-title",
+    "title": "Lens 2: Understanding Fire Severity Across Canada",
+    "section": "Dashboard 2 title",
+    "text": "Dashboard 2 title\n\n\n\nTODO: Explain the significance of the dashboard\nTODO: Explain the instructions of the dashboard",
+    "crumbs": [
+      "Findings",
+      "{{Page 2 Title}}"
+    ]
+  }
+]
