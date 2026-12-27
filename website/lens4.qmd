@@ -7,9 +7,7 @@ toc-depth: 2
 
 **Author:** Chriscenci Susanto
 
-## View 1 {#dashboard-1}
-
-Analytic Question 1: "How have wildfire duration varies over the seasons by Provinces?"
+## View 1: How have wildfire duration varies over the seasons by Provinces? {#dashboard-1}
 
 **How to interact**
 
@@ -31,9 +29,7 @@ The dataset has a some faulty reported fire start date `REP_DATE` and reported f
 
 [Technical appendix · Dashboard 1](appendix.qmd#lens4-dashboard1)
 
-## View 2 {#dashboard-2}
-
-Analytic Question 1: "How does wildfire duration varies over years in each Province?"
+## View 2: How does wildfire duration varies over years in each Province? {#dashboard-2}
 
 **How to interact**
 
