@@ -230,7 +230,7 @@ function fitBrushCoordinates(spec) {
   <li><a href="#project-background" id="toc-project-background" class="nav-link active" data-scroll-target="#project-background">Project Background</a></li>
   <li><a href="#dataset-description" id="toc-dataset-description" class="nav-link" data-scroll-target="#dataset-description">Dataset Description</a></li>
   <li><a href="#intended-audience" id="toc-intended-audience" class="nav-link" data-scroll-target="#intended-audience">Intended Audience</a></li>
-  <li><a href="#general-takaways" id="toc-general-takaways" class="nav-link" data-scroll-target="#general-takaways">General Takaways</a></li>
+  <li><a href="#general-takeaways" id="toc-general-takeaways" class="nav-link" data-scroll-target="#general-takeaways">General Takeaways</a></li>
   <li><a href="#dataset-attributes" id="toc-dataset-attributes" class="nav-link" data-scroll-target="#dataset-attributes">Dataset Attributes</a></li>
   <li><a href="#team-members" id="toc-team-members" class="nav-link" data-scroll-target="#team-members">Team Members</a></li>
   <li><a href="#four-analytical-lenses" id="toc-four-analytical-lenses" class="nav-link" data-scroll-target="#four-analytical-lenses">Four Analytical Lenses</a></li>
@@ -261,19 +261,20 @@ function fitBrushCoordinates(spec) {
 
 <section id="project-background" class="level2">
 <h2 class="anchored" data-anchor-id="project-background">Project Background</h2>
-<p>The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The dataset contains information pertaining to forest fires from 1930-2023, for the purposes of our analysis we are focusing on years 2000-2023.</p>
+<p>The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original file contains fire records from 1930 through 2023. The years included in each analysis depend on the sample and the filters used.</p>
 <p>The CNFDB is maintained through a collaborative effort involving all Canadian fire management agencies, with data compilation coordinated at the national level (accessible through https://cwfis.cfs.nrcan.gc.ca). Fire data is collected by individual provincial, territorial, and Parks Canada agencies, including field personnel, fire crews, pilots, and photo interpreters document fire locations and perimeters during and after fire events. This raw data is then processed by digitizers and analysts before being standardized and integrated into the national database. The database serves multiple critical purposes including national-scale mapping, statistical and spatial analysis, and research on natural disturbance patterns in Canadian forests. The compilation was partially funded by several Canadian government programs focused on energy, climate change, and environmental research (ENFOR, Program on Energy Research and Development, Climate Change Action Fund, and Action Plan 2000), reflecting its importance for understanding fire patterns in relation to broader environmental and resource management concerns.</p>
 </section>
 <section id="dataset-description" class="level2">
 <h2 class="anchored" data-anchor-id="dataset-description">Dataset Description</h2>
-<p>The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original dataset includes forest fire records from 1930–2023. Our analysis focuses on a sampled subset (n = 20,000) with observations between 1950 and 2023.</p>
+<p>The Canadian National Fire Database (CNFDB) is a comprehensive collection of forest fire locations and perimeters compiled from Canadian fire management agencies across provinces, territories, and Parks Canada. The database is standardized into a common format for Canada-wide analysis, though it contains only fires that agencies have chosen to report and map. The original file contains 436,564 records. Its <code>YEAR</code> field includes 1930 and every year from 1946 through 2023. Another 95 records have an unknown year (<code>-999</code>). The 20,000-record sample contains observations for every year from 1950 through 2023.</p>
+<p>The frequency and size dashboards (Lens 1) and severity dashboards (Lens 2) cover 1950–2023. The response strategy dashboards (Lens 3) aggregate the sample without filtering by year. After filtering for valid months and requiring both <code>REP_DATE</code> and <code>OUT_DATE</code>, the duration dashboards (Lens 4) cover 1952–2023. The second duration dashboard’s year slider covers 1970–2023, while “All Years” includes records back to 1952.</p>
 </section>
 <section id="intended-audience" class="level2">
 <h2 class="anchored" data-anchor-id="intended-audience">Intended Audience</h2>
 <p>Our intended audience is the general Canadian public. These are people who are curious about wildfires in their country or even concerned citizens wanting to understand fire patterns in their region. We expect this project will help Canadians visualize and understand where and when major wildfires have occurred across the country, turning complex national fire data into meaningful and interpretable plots. By presenting this information in an engaging, interactive format, we aim to increase public awareness of Canada’s fire history and patterns. This understanding is particularly relevant given increased public attention to wildfire seasons and their impact on communities, air quality, and ecosystems.</p>
 </section>
-<section id="general-takaways" class="level2">
-<h2 class="anchored" data-anchor-id="general-takaways">General Takaways</h2>
+<section id="general-takeaways" class="level2">
+<h2 class="anchored" data-anchor-id="general-takeaways">General Takeaways</h2>
 <p>The data tells a story of transformation in Canada’s fire landscape. We are on a downtrend with fewer fires are occurring, but when they do ignite, they’re burning with greater intensity across larger areas, with certain causes, such as human and natural, showing a stronger association with these more severe events. These findings reveal the need for fire management strategies that prioritize containment capabilities over frequency-based resource planning. Additionally, some crucial attributes were missing values, highlighting the imporance of proper data collection strategies when dealing with data that has real-world impacts.</p>
 </section>
 <section id="dataset-attributes" class="level2">
@@ -328,7 +329,7 @@ function fitBrushCoordinates(spec) {
 <td><code>YEAR</code></td>
 <td>Quantitative / Temporal</td>
 <td>Calendar year of fire occurrence</td>
-<td>80 unique years [1950–2024]</td>
+<td>79 recorded years (1930, 1946–2023) plus <code>-999</code> (unknown). Sample: 74 years (1950–2023)</td>
 </tr>
 <tr class="odd">
 <td><code>MONTH</code></td>
